@@ -1,0 +1,2953 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kanabaru | Commerce Growth Partner &amp; Agensi Website E-Commerce D2C</title>
+  <meta name="description" content="Bebas komisi marketplace 8-12%+, miliki toko online D2C mandiri. Kanabaru membangun, mengeksekusi, dan mendampingi website e-commerce untuk seller marketplace dan bisnis ritel offline." />
+  <link rel="icon" type="image/png" href="kanabaru_icon_full.png" />
+
+  <!-- Official Typography: Poppins (Display, UI, Headings) & IBM Plex Sans/Mono (Editorial & Data) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       1. KANABARU DESIGN TOKENS — LIGHT EDITION (MALANG SPECTRUM 60-30-10)
+       ========================================================================== */
+    :root {
+      /* 60% Light Surfaces */
+      --bg-surface: #FFFFFF;
+      --bg-ice: #F4F7FB;
+      --border-soft: #DCE6F2;
+      --border-strong: #C3D4E8;
+
+      /* 30% Primary Brand & Ink Typography */
+      --brand-navy: #34459A;
+      --brand-navy-hover: #29377D;
+      --brand-blue: #3E7DC2;
+      --text-ink: #0B1B34;
+      --text-slate: #5B6B8C;
+
+      /* 10% Brand Accents (Aqua reserved for graphics/highlights, never small text on white) */
+      --brand-cyan: #4FA6CC;
+      --brand-aqua: #7CCBCB;
+
+      /* Secondary Dark (Strictly Footer & Closing CTA Only per Slide 11) */
+      --bg-midnight: #061528;
+      --bg-midnight-card: #0D223D;
+
+      /* Semantic Status Colors */
+      --status-success: #10B981;
+      --status-success-bg: #ECFDF5;
+      --status-warning: #F59E0B;
+      --status-error: #EF4444;
+      --status-error-bg: #FEF2F2;
+
+      /* Typography System */
+      --font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-body: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+      /* Layout & Radii (Slide 14 UI Kit: 8px button radius, subtle surface elevation) */
+      --container-max: 1160px;
+      --radius-btn: 8px;
+      --radius-card: 12px;
+      --radius-lg: 16px;
+      --shadow-xs: 0 1px 2px rgba(11, 27, 52, 0.04);
+      --shadow-card: 0 8px 24px -6px rgba(11, 27, 52, 0.06), 0 2px 6px -1px rgba(11, 27, 52, 0.03);
+      --shadow-elevated: 0 16px 36px -8px rgba(52, 69, 154, 0.12), 0 4px 12px -2px rgba(11, 27, 52, 0.05);
+    }
+
+    /* ==========================================================================
+       2. RESET & BASE ERGONOMICS (SINGLE-VIEWPORT READABILITY)
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--text-ink);
+      background-color: var(--bg-surface);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    /* Strict Left-Align Rule for All Paragraphs (Slide 12) */
+    p {
+      text-align: left;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--brand-blue);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Compact section rhythm so each section's full message fits inside 1 screen */
+    .section {
+      padding: 60px 0;
+      position: relative;
+    }
+
+    .section--ice {
+      background-color: var(--bg-ice);
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    /* Typography Helpers */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand-navy);
+      margin-bottom: 10px;
+    }
+
+    .three-diamonds {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .diamond-dot {
+      width: 7px;
+      height: 7px;
+      transform: rotate(45deg);
+      border-radius: 1.5px;
+      display: inline-block;
+    }
+
+    .diamond-dot--navy { background-color: var(--brand-navy); }
+    .diamond-dot--blue { background-color: var(--brand-blue); }
+    .diamond-dot--aqua { background-color: var(--brand-aqua); }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 32px;
+    }
+
+    .section-title {
+      font-family: var(--font-sans);
+      font-weight: 600;
+      font-size: clamp(1.5rem, 2.4vw, 2.05rem);
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+      color: var(--text-ink);
+      margin-bottom: 10px;
+    }
+
+    .section-title .accent {
+      color: var(--brand-navy);
+    }
+
+    .section-title .accent-cyan {
+      color: var(--brand-blue);
+    }
+
+    .section-subtitle {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--text-slate);
+      max-width: 62ch;
+    }
+
+    .section-divider {
+      width: 48px;
+      height: 3px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--brand-navy) 0%, var(--brand-cyan) 100%);
+      margin-top: 14px;
+    }
+
+    /* ==========================================================================
+       3. BUTTONS & BADGES (SLIDE 14 DIGITAL UI KIT - 8PX RADIUS)
+       ========================================================================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 20px;
+      border-radius: var(--radius-btn);
+      font-family: var(--font-sans);
+      font-size: 14.5px;
+      font-weight: 600;
+      line-height: 1.2;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+      white-space: nowrap;
+    }
+
+    .btn--primary {
+      background-color: var(--brand-navy);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(52, 69, 154, 0.2);
+    }
+
+    .btn--primary:hover {
+      background-color: var(--brand-navy-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(52, 69, 154, 0.26);
+    }
+
+    .btn--secondary {
+      background-color: var(--bg-surface);
+      color: var(--brand-navy);
+      border-color: var(--brand-navy);
+    }
+
+    .btn--secondary:hover {
+      background-color: var(--bg-ice);
+    }
+
+    .btn--ghost-light {
+      background-color: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      border-color: rgba(220, 230, 242, 0.28);
+    }
+
+    .btn--ghost-light:hover {
+      background-color: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.5);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    .badge--dfy {
+      background-color: #E8EEF9;
+      color: var(--brand-navy);
+    }
+
+    .badge--dwy {
+      background-color: #E3F5F8;
+      color: #165B75;
+    }
+
+    .badge--capi {
+      background-color: var(--status-success-bg);
+      color: #065F46;
+    }
+
+    /* ==========================================================================
+       4. HEADER / NAVBAR (STICKY LIGHT SURFACE)
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 20px;
+    }
+
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .brand-logo svg {
+      width: 172px;
+      height: auto;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 14.5px;
+      font-weight: 500;
+      color: var(--text-slate);
+      padding: 8px 2px;
+      transition: color 160ms ease;
+      position: relative;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.is-active {
+      color: var(--brand-navy);
+    }
+
+    .nav-links a.is-active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      border-radius: 2px;
+      background-color: var(--brand-navy);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-btn);
+      border: 1px solid var(--border-soft);
+      background: var(--bg-surface);
+      color: var(--text-ink);
+      cursor: pointer;
+    }
+
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--border-soft);
+      background-color: var(--bg-surface);
+      padding: 16px 24px 20px;
+    }
+
+    .mobile-drawer.is-open {
+      display: block;
+    }
+
+    .mobile-drawer ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-bottom: 14px;
+    }
+
+    .mobile-drawer a {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text-ink);
+      border-bottom: 1px solid var(--bg-ice);
+    }
+
+    /* ==========================================================================
+       5. HERO SECTION (1-VIEWPORT FIT + NODE NETWORK + LIVE SAVINGS SIMULATOR)
+       ========================================================================== */
+    .hero {
+      position: relative;
+      padding: 44px 0 52px;
+      background:
+        radial-gradient(circle at 82% 24%, rgba(79, 166, 204, 0.10) 0%, rgba(244, 247, 251, 0) 52%),
+        linear-gradient(180deg, #FFFFFF 0%, #F7FAFD 100%);
+      overflow: hidden;
+    }
+
+    /* Subtle Constellation Node Network Supergraphic (Slide 14 & Current Site DNA) */
+    .hero-network-bg {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 58%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.85;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-grid > *,
+    .problem-grid > *,
+    .pillars-grid > *,
+    .work-grid > *,
+    .process-grid > *,
+    .fit-layout > *,
+    .fit-columns > *,
+    .audit-grid > *,
+    .footer-grid > * {
+      min-width: 0;
+    }
+
+    .hero-title {
+      font-family: var(--font-sans);
+      font-weight: 600;
+      font-size: clamp(1.85rem, 3.25vw, 2.75rem);
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+      color: var(--text-ink);
+      margin-bottom: 14px;
+    }
+
+    .hero-title .brand-highlight {
+      color: var(--brand-navy);
+    }
+
+    .hero-title .cyan-highlight {
+      color: var(--brand-blue);
+    }
+
+    .hero-lead {
+      font-size: 15.5px;
+      line-height: 1.62;
+      color: var(--text-slate);
+      margin-bottom: 22px;
+      max-width: 56ch;
+    }
+
+    .hero-lead strong {
+      color: var(--text-ink);
+      font-weight: 600;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .hero-segments {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-soft);
+      font-size: 13px;
+      color: var(--text-slate);
+    }
+
+    .hero-segment-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 500;
+    }
+
+    .hero-segment-check {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background-color: #E8EEF9;
+      color: var(--brand-navy);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* Right Hero Column: Official Slide 14 KPI Cards + Interactive Commission Simulator */
+    .hero-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .kpi-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .kpi-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-card);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-card);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .kpi-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3.5px;
+      background-color: var(--brand-navy);
+    }
+
+    .kpi-card--cyan::before {
+      background-color: var(--brand-cyan);
+    }
+
+    .kpi-label {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-slate);
+      margin-bottom: 4px;
+    }
+
+    .kpi-value {
+      font-family: var(--font-sans);
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--text-ink);
+      letter-spacing: -0.02em;
+      margin-bottom: 3px;
+    }
+
+    .kpi-meta {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--brand-navy);
+      font-weight: 500;
+    }
+
+    .simulator-card {
+      background-color: var(--bg-surface);
+      border: 1.5px solid #BFD2EA;
+      border-radius: var(--radius-card);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-elevated);
+    }
+
+    .simulator-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .simulator-tag {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--brand-navy);
+    }
+
+    .simulator-control {
+      margin-bottom: 14px;
+    }
+
+    .simulator-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 13px;
+      color: var(--text-slate);
+      margin-bottom: 6px;
+    }
+
+    .simulator-row strong {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      color: var(--text-ink);
+      font-weight: 600;
+    }
+
+    .sim-slider {
+      width: 100%;
+      accent-color: var(--brand-navy);
+      cursor: pointer;
+      height: 6px;
+    }
+
+    .sim-presets {
+      display: flex;
+      gap: 6px;
+      margin-top: 8px;
+      flex-wrap: wrap;
+    }
+
+    .sim-preset-btn {
+      padding: 4px 9px;
+      border-radius: 6px;
+      border: 1px solid var(--border-soft);
+      background-color: var(--bg-ice);
+      color: var(--text-slate);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 150ms ease;
+    }
+
+    .sim-preset-btn:hover,
+    .sim-preset-btn.is-active {
+      background-color: var(--brand-navy);
+      border-color: var(--brand-navy);
+      color: #FFFFFF;
+    }
+
+    .simulator-result {
+      background-color: var(--bg-ice);
+      border: 1px solid var(--border-soft);
+      border-radius: 9px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .sim-saving-amount {
+      font-family: var(--font-sans);
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--brand-navy);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    .sim-saving-caption {
+      font-size: 12px;
+      color: var(--text-slate);
+      margin-top: 2px;
+    }
+
+    .sim-mini-cta {
+      padding: 8px 13px;
+      min-height: 36px;
+      font-size: 12.5px;
+      border-radius: 7px;
+      background-color: var(--brand-navy);
+      color: #FFFFFF;
+      font-weight: 600;
+      flex-shrink: 0;
+      transition: background-color 150ms ease;
+    }
+
+    .sim-mini-cta:hover {
+      background-color: var(--brand-navy-hover);
+    }
+
+    /* ==========================================================================
+       6. SECTION 2: PROBLEM & DUAL TARGET MARKET (DIAMOND MOTIF + 2 SEGMENTS)
+       ========================================================================== */
+    .problem-grid {
+      display: grid;
+      grid-template-columns: 0.78fr 1.22fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .diamond-visual-box {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .diamond-svg-wrap {
+      width: 100%;
+      max-width: 250px;
+      margin: 0 auto 14px;
+    }
+
+    .channel-harmony-note {
+      width: 100%;
+      background-color: var(--bg-ice);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      color: var(--text-slate);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .channel-harmony-note strong {
+      color: var(--brand-navy);
+      font-weight: 600;
+    }
+
+    .segment-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .segment-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-left: 4px solid var(--brand-navy);
+      border-radius: 10px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .segment-card--retail {
+      border-left-color: var(--brand-cyan);
+    }
+
+    .segment-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--brand-navy);
+      margin-bottom: 4px;
+    }
+
+    .segment-card--retail .segment-tag {
+      color: #1B6B93;
+    }
+
+    .segment-card h3 {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--text-ink);
+      margin-bottom: 6px;
+    }
+
+    .segment-card p {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--text-slate);
+    }
+
+    /* ==========================================================================
+       7. SECTION 3: STATEMENT BANNER & TRUST-FIRST STRUCTURED FLOW
+       ========================================================================== */
+    .statement-wrap {
+      padding: 36px 0 12px;
+    }
+
+    .statement-banner {
+      position: relative;
+      background: linear-gradient(135deg, #162556 0%, var(--brand-navy) 58%, #2E68AD 100%);
+      border-radius: var(--radius-lg);
+      padding: 34px 36px;
+      color: #FFFFFF;
+      overflow: hidden;
+      box-shadow: var(--shadow-elevated);
+    }
+
+    .statement-waves {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.22;
+    }
+
+    .statement-content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .statement-quote {
+      font-family: var(--font-sans);
+      font-size: clamp(1.2rem, 2.05vw, 1.6rem);
+      font-weight: 600;
+      line-height: 1.38;
+      text-align: center;
+      max-width: 780px;
+      letter-spacing: -0.015em;
+    }
+
+    .statement-quote span {
+      color: #9EE6EA;
+    }
+
+    .ecosystem-flow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .flow-step {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+      padding: 5px 13px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: #F4F7FB;
+    }
+
+    .flow-step code {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: #9EE6EA;
+      font-weight: 600;
+    }
+
+    .flow-arrow {
+      color: rgba(255, 255, 255, 0.55);
+      font-size: 13px;
+    }
+
+    /* ==========================================================================
+       8. SECTION 4: KENAPA WEBSITE D2C SEPI (2x2 CONNECTED DIAGNOSTIC GRID)
+       ========================================================================== */
+    .pitfalls-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      background-color: var(--bg-surface);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+
+    .pitfall-item {
+      padding: 24px 28px;
+      border-bottom: 1px solid var(--border-soft);
+      border-right: 1px solid var(--border-soft);
+      transition: background-color 180ms ease;
+    }
+
+    .pitfall-item:nth-child(2n) {
+      border-right: none;
+    }
+
+    .pitfall-item:nth-last-child(-n+2) {
+      border-bottom: none;
+    }
+
+    .pitfall-item:hover {
+      background-color: #FAFBFD;
+    }
+
+    .pitfall-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .pitfall-diamond {
+      width: 9px;
+      height: 9px;
+      transform: rotate(45deg);
+      background-color: var(--brand-blue);
+      border-radius: 1.5px;
+    }
+
+    .pitfall-num {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-slate);
+    }
+
+    .pitfall-item h3 {
+      font-size: 16.5px;
+      font-weight: 600;
+      color: var(--text-ink);
+      margin-bottom: 6px;
+    }
+
+    .pitfall-item p {
+      font-size: 14px;
+      line-height: 1.58;
+      color: var(--text-slate);
+    }
+
+    /* ==========================================================================
+       9. SECTION 5: DARI STRATEGI SAMPAI OPERASIONAL (3 PILAR + 4 FUNGSI UTAMA)
+       ========================================================================== */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .pillar-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-card);
+      padding: 22px 22px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+
+    .pillar-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background-color: var(--brand-navy);
+    }
+
+    .pillar-card--execute::before {
+      background-color: var(--brand-blue);
+    }
+
+    .pillar-card--enable::before {
+      background-color: var(--brand-cyan);
+    }
+
+    .pillar-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .pillar-code {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      color: var(--brand-navy);
+    }
+
+    .pillar-card--execute .pillar-code { color: var(--brand-blue); }
+    .pillar-card--enable .pillar-code { color: #196D8C; }
+
+    .pillar-title-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .pillar-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      background-color: var(--bg-ice);
+      border: 1px solid var(--border-soft);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--brand-navy);
+      flex-shrink: 0;
+    }
+
+    .pillar-card h3 {
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--text-ink);
+    }
+
+    .pillar-desc {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--text-slate);
+      margin-bottom: 12px;
+    }
+
+    .pillar-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-bottom: 16px;
+      padding-top: 12px;
+      border-top: 1px solid var(--bg-ice);
+    }
+
+    .pillar-list li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--text-ink);
+    }
+
+    .pillar-list li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 7px;
+      width: 6px;
+      height: 6px;
+      border-radius: 1px;
+      transform: rotate(45deg);
+      background-color: var(--brand-blue);
+    }
+
+    .pillar-foot {
+      background-color: var(--bg-ice);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--brand-navy);
+      text-align: center;
+    }
+
+    /* Tech Integration Strip */
+    .tech-strip {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      padding: 12px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+    }
+
+    .tech-strip-label {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--text-slate);
+    }
+
+    .tech-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tech-pill {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-ink);
+      background-color: var(--bg-ice);
+      border: 1px solid var(--border-soft);
+      border-radius: 6px;
+      padding: 4px 10px;
+    }
+
+    /* ==========================================================================
+       10. SECTION 6: FEATURED WORK / PORTFOLIO (3 CLIENT CASE STUDIES)
+       ========================================================================== */
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .work-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .work-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-elevated);
+    }
+
+    .work-preview {
+      background: linear-gradient(180deg, var(--bg-ice) 0%, #E8EFF8 100%);
+      padding: 14px 14px 0;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .work-preview-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .work-stat-pill {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--brand-navy);
+      background-color: #FFFFFF;
+      border: 1px solid var(--border-soft);
+      border-radius: 999px;
+      padding: 3px 9px;
+    }
+
+    /* Crisp Browser Mockup Mini-UI */
+    .browser-frame {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border-strong);
+      border-bottom: none;
+      border-radius: 8px 8px 0 0;
+      overflow: hidden;
+      height: 152px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .browser-bar {
+      height: 22px;
+      background-color: #F8FAFC;
+      border-bottom: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      padding: 0 9px;
+      gap: 5px;
+    }
+
+    .browser-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: #CBD5E1;
+    }
+
+    .browser-url {
+      margin-left: 6px;
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      color: var(--text-slate);
+      background: #FFFFFF;
+      border: 1px solid var(--border-soft);
+      border-radius: 4px;
+      padding: 1px 8px;
+    }
+
+    .browser-screen {
+      flex: 1;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .browser-screen--sambhojo {
+      background: linear-gradient(125deg, #2D120D 0%, #521E14 65%, #7C2D12 100%);
+      color: #FFFFFF;
+    }
+
+    .browser-screen--snackey {
+      background: linear-gradient(125deg, #F7FEE7 0%, #ECFCCB 100%);
+      color: #1A2E05;
+    }
+
+    .browser-screen--shiny {
+      background: linear-gradient(180deg, #E0F2FE 0%, #FFFFFF 58%);
+      color: #0C4A6E;
+    }
+
+    .mock-copy {
+      max-width: 66%;
+    }
+
+    .mock-kicker {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      opacity: 0.85;
+      margin-bottom: 3px;
+    }
+
+    .mock-headline {
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 7px;
+    }
+
+    .mock-cta {
+      display: inline-block;
+      font-size: 9.5px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+
+    .mock-card-stack {
+      width: 72px;
+      background: rgba(255, 255, 255, 0.94);
+      border-radius: 6px;
+      padding: 6px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+      color: var(--text-ink);
+    }
+
+    .mock-thumb {
+      height: 36px;
+      border-radius: 4px;
+      margin-bottom: 5px;
+    }
+
+    .mock-lines {
+      height: 4px;
+      border-radius: 2px;
+      background: #CBD5E1;
+      margin-bottom: 3px;
+    }
+
+    .work-body {
+      padding: 18px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .work-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .work-title-row h3 {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--text-ink);
+    }
+
+    .work-type {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--brand-blue);
+      background-color: var(--bg-ice);
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    .work-summary {
+      font-size: 13.5px;
+      line-height: 1.56;
+      color: var(--text-slate);
+      margin-bottom: 14px;
+    }
+
+    .work-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--brand-navy);
+      transition: gap 160ms ease, color 160ms ease;
+    }
+
+    .work-link:hover {
+      color: var(--brand-blue);
+      gap: 9px;
+    }
+
+    /* ==========================================================================
+       11. SECTION 7: 4-STEP WORKFLOW (ASSESS • BUILD • EXECUTE • ENABLE IN 1 VIEW)
+       ========================================================================== */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .process-step {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-card);
+      padding: 20px;
+      position: relative;
+      box-shadow: var(--shadow-xs);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .process-step-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .process-diamond {
+      width: 12px;
+      height: 12px;
+      transform: rotate(45deg);
+      border-radius: 2px;
+      background-color: var(--brand-navy);
+    }
+
+    .process-step:nth-child(2) .process-diamond { background-color: var(--brand-blue); }
+    .process-step:nth-child(3) .process-diamond { background-color: var(--brand-cyan); }
+    .process-step:nth-child(4) .process-diamond { background-color: var(--brand-aqua); }
+
+    .process-index {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-slate);
+    }
+
+    .process-step h3 {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text-ink);
+      margin-bottom: 4px;
+    }
+
+    .process-role {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--brand-navy);
+      margin-bottom: 10px;
+    }
+
+    .process-step p {
+      font-size: 13.5px;
+      line-height: 1.56;
+      color: var(--text-slate);
+      margin-bottom: 12px;
+    }
+
+    .process-deliverable {
+      padding-top: 10px;
+      border-top: 1px dashed var(--border-soft);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-ink);
+    }
+
+    /* ==========================================================================
+       12. SECTION 8: COCOK UNTUK SIAPA (QUALIFICATION + 3-DIAMOND ARCHITECTURE)
+       ========================================================================== */
+    .fit-layout {
+      display: grid;
+      grid-template-columns: 1.28fr 0.72fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .fit-columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .fit-box {
+      border-radius: var(--radius-card);
+      padding: 20px;
+      border: 1px solid var(--border-soft);
+    }
+
+    .fit-box--yes {
+      background-color: var(--bg-ice);
+      border-color: #C7D9EE;
+    }
+
+    .fit-box--no {
+      background-color: var(--bg-surface);
+    }
+
+    .fit-heading {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .fit-box--yes .fit-heading { color: #065F46; }
+    .fit-box--no .fit-heading { color: var(--text-slate); }
+
+    .fit-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .fit-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 13.5px;
+      line-height: 1.52;
+      color: var(--text-ink);
+    }
+
+    .fit-box--no .fit-list li {
+      color: var(--text-slate);
+    }
+
+    .fit-mark {
+      font-weight: 700;
+      font-size: 13px;
+      line-height: 1.4;
+      flex-shrink: 0;
+    }
+
+    .fit-mark--yes { color: var(--status-success); }
+    .fit-mark--no { color: var(--status-error); }
+
+    /* Architectural 3-Diamond Card (Light Theme version of Page 5 visual) */
+    .synergy-card {
+      background: linear-gradient(180deg, var(--bg-ice) 0%, #E9F0FA 100%);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: var(--shadow-card);
+    }
+
+    .synergy-svg {
+      width: 100%;
+      max-width: 260px;
+      margin: auto 0;
+    }
+
+    .synergy-caption {
+      width: 100%;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-soft);
+      text-align: center;
+    }
+
+    .synergy-pillars-label {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--brand-navy);
+      margin-bottom: 4px;
+    }
+
+    .synergy-sub {
+      font-size: 12.5px;
+      color: var(--text-slate);
+      text-align: center;
+    }
+
+    /* ==========================================================================
+       13. SECTION 9 & 10: CLOSING CTA & FOOTER (MIDNIGHT ACCENT #061528)
+       ========================================================================== */
+    .closing-dark {
+      background-color: var(--bg-midnight);
+      color: #FFFFFF;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .closing-dots-bg {
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(79, 166, 204, 0.18) 1px, transparent 1px);
+      background-size: 22px 22px;
+      mask-image: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.7) 50%, rgba(0, 0, 0, 1) 100%);
+      -webkit-mask-image: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.7) 50%, rgba(0, 0, 0, 1) 100%);
+      pointer-events: none;
+    }
+
+    .audit-cta-section {
+      position: relative;
+      z-index: 1;
+      padding: 56px 0 48px;
+      border-bottom: 1px solid rgba(220, 230, 242, 0.12);
+    }
+
+    .audit-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .audit-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand-aqua);
+      margin-bottom: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .audit-title {
+      font-size: clamp(1.55rem, 2.5vw, 2.15rem);
+      font-weight: 600;
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+      margin-bottom: 12px;
+    }
+
+    .audit-title span {
+      color: var(--brand-aqua);
+    }
+
+    .audit-copy {
+      font-size: 14.5px;
+      line-height: 1.62;
+      color: #C7D5E8;
+      margin-bottom: 18px;
+    }
+
+    .audit-perks {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .audit-perks li {
+      position: relative;
+      padding-left: 22px;
+      font-size: 13.5px;
+      line-height: 1.52;
+      color: #E2ECF7;
+    }
+
+    .audit-perks li span {
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--brand-aqua);
+      font-weight: 700;
+    }
+
+    /* Quick Business Audit Form Card */
+    .audit-form-card {
+      background-color: var(--bg-midnight-card);
+      border: 1px solid rgba(220, 230, 242, 0.16);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.28);
+    }
+
+    .audit-form-title {
+      font-size: 16.5px;
+      font-weight: 600;
+      color: #FFFFFF;
+      margin-bottom: 4px;
+    }
+
+    .audit-form-sub {
+      font-size: 12.5px;
+      color: #9FB2CC;
+      margin-bottom: 16px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .form-field--full {
+      grid-column: 1 / -1;
+    }
+
+    .form-field label {
+      font-size: 12px;
+      font-weight: 500;
+      color: #DCE6F2;
+    }
+
+    .form-field input,
+    .form-field select {
+      width: 100%;
+      min-width: 0;
+      max-width: 100%;
+      min-height: 42px;
+      padding: 9px 12px;
+      border-radius: var(--radius-btn);
+      border: 1px solid rgba(220, 230, 242, 0.22);
+      background-color: rgba(6, 21, 40, 0.75);
+      color: #FFFFFF;
+      font-size: 13.5px;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .form-field input::placeholder {
+      color: #6E84A3;
+    }
+
+    .form-field input:focus,
+    .form-field select:focus {
+      outline: none;
+      border-color: var(--brand-cyan);
+      box-shadow: 0 0 0 2px rgba(79, 166, 204, 0.25);
+    }
+
+    .select-wrap {
+      position: relative;
+    }
+
+    .select-wrap::after {
+      content: '▾';
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #9FB2CC;
+      pointer-events: none;
+      font-size: 12px;
+    }
+
+    .form-submit-btn {
+      width: 100%;
+      margin-top: 14px;
+      background-color: var(--brand-blue);
+      color: #FFFFFF;
+      border: none;
+      min-height: 46px;
+      border-radius: var(--radius-btn);
+      font-weight: 600;
+      font-size: 14.5px;
+      cursor: pointer;
+      transition: background-color 160ms ease;
+    }
+
+    .form-submit-btn:hover {
+      background-color: var(--brand-cyan);
+    }
+
+    .form-note {
+      font-size: 11.5px;
+      color: #8EA3C0;
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    /* Footer */
+    .site-footer {
+      position: relative;
+      z-index: 1;
+      padding: 40px 0 32px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 0.7fr;
+      gap: 32px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(220, 230, 242, 0.12);
+    }
+
+    .footer-logo svg {
+      width: 168px;
+      height: auto;
+      margin-bottom: 12px;
+    }
+
+    .footer-tagline {
+      font-size: 14px;
+      color: #B6C6DC;
+      max-width: 38ch;
+      margin-bottom: 12px;
+    }
+
+    .footer-origin {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--brand-aqua);
+      letter-spacing: 0.04em;
+    }
+
+    .footer-col-title {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #FFFFFF;
+      margin-bottom: 12px;
+    }
+
+    .footer-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-list a,
+    .footer-list span {
+      font-size: 14px;
+      color: #B6C6DC;
+      transition: color 150ms ease;
+    }
+
+    .footer-list a:hover {
+      color: #FFFFFF;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12.5px;
+      color: #8EA3C0;
+    }
+
+    .footer-legal {
+      display: flex;
+      gap: 18px;
+    }
+
+    .footer-legal a:hover {
+      color: #FFFFFF;
+    }
+
+    /* ==========================================================================
+       14. RESPONSIVE BREAKPOINTS (TABLET & MOBILE SINGLE-VIEWPORT CLARITY)
+       ========================================================================== */
+    @media (max-width: 992px) {
+      .hero-grid,
+      .problem-grid,
+      .fit-layout,
+      .audit-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .pillars-grid,
+      .work-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero-network-bg {
+        width: 100%;
+        opacity: 0.45;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 18px;
+      }
+
+      .section {
+        padding: 42px 0;
+      }
+
+      .nav-inner {
+        height: 60px;
+      }
+
+      .nav-links,
+      .nav-actions .btn--desktop-only {
+        display: none;
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+
+      .brand-logo svg {
+        width: 144px;
+        height: auto;
+      }
+
+      .hero {
+        padding: 20px 0 32px;
+      }
+
+      .eyebrow {
+        font-size: 10.5px;
+        letter-spacing: 0.05em;
+        flex-wrap: wrap;
+      }
+
+      .hero-title {
+        font-size: 1.62rem;
+        line-height: 1.22;
+        margin-bottom: 10px;
+      }
+
+      .hero-lead {
+        font-size: 14px;
+        line-height: 1.56;
+        margin-bottom: 16px;
+      }
+
+      .hero-ctas {
+        flex-direction: column;
+        gap: 9px;
+        margin-bottom: 16px;
+      }
+
+      .hero-ctas .btn {
+        width: 100%;
+        min-height: 44px;
+      }
+
+      .hero-segments {
+        padding-top: 12px;
+        gap: 6px 14px;
+        font-size: 12.5px;
+      }
+
+      .kpi-pair {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+
+      .kpi-card {
+        padding: 12px 13px;
+      }
+
+      .kpi-value {
+        font-size: 21px;
+      }
+
+      .kpi-meta {
+        font-size: 10.5px;
+      }
+
+      .segment-cards,
+      .pitfalls-grid,
+      .process-grid,
+      .fit-columns,
+      .form-grid,
+      .footer-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .pitfall-item {
+        border-right: none;
+        padding: 20px;
+      }
+
+      .pitfall-item:nth-last-child(2) {
+        border-bottom: 1px solid var(--border-soft);
+      }
+
+      .statement-banner {
+        padding: 24px 20px;
+      }
+
+      .flow-arrow {
+        display: none;
+      }
+
+      .simulator-result {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .sim-mini-cta {
+        width: 100%;
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================================
+       HEADER / NAVBAR (PRIMARY LIGHT-BG LOCKUP)
+       ======================================================================== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand-logo" aria-label="Kanabaru - Commerce Growth Partner">
+        <!-- Official Kanabaru Primary Lockup SVG (Light Background) -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="64.0 32.0 699.6 216.0" role="img" aria-label="kanabaru commerce growth partner">
+          <defs>
+            <linearGradient id="nav-gk" gradientUnits="userSpaceOnUse" x1="0" y1="56" x2="0" y2="224">
+              <stop offset="0" stop-color="#34459A"/>
+              <stop offset="1" stop-color="#3A86C8"/>
+            </linearGradient>
+            <linearGradient id="nav-gb" gradientUnits="userSpaceOnUse" x1="0" y1="56" x2="0" y2="224">
+              <stop offset="0" stop-color="#3F8FC4"/>
+              <stop offset="1" stop-color="#7CCBCB"/>
+            </linearGradient>
+          </defs>
+          <g ><path fill="url(#nav-gk)" d="M167.1,60.9Q172,56 179.0,56.0L225.0,56.0Q232,56 227.1,60.9L152.9,135.1Q148,140 152.9,144.9L227.1,219.1Q232,224 225.0,224.0L179.0,224.0Q172,224 167.1,219.1L92.9,144.9Q88,140 92.9,135.1Z"/><path fill="#3E7DC2" d="M197.8,110.2Q202,106 206.2,110.2L231.8,135.8Q236,140 231.8,144.2L206.2,169.8Q202,174 197.8,169.8L172.2,144.2Q168,140 172.2,135.8Z"/><path fill="url(#nav-gb)" d="M247.1,60.9Q252,56 256.9,60.9L287.1,91.1Q292,96 287.1,100.9L256.9,131.1Q252,136 247.1,131.1L216.9,100.9Q212,96 216.9,91.1Z"/><path fill="url(#nav-gb)" d="M247.1,148.9Q252,144 256.9,148.9L287.1,179.1Q292,184 287.1,188.9L256.9,219.1Q252,224 247.1,219.1L216.9,188.9Q212,184 216.9,179.1Z"/></g>
+          <g ><path fill="#34459A" d="M348.612 126.9 369.948 150.0H357.012L339.876 130.09199999999998V150.0H330.3V87.84H339.876V123.96L356.676 103.716H369.948Z M395.484 102.96Q400.944 102.96 405.01800000000003 105.102Q409.092 107.244 411.528 110.436V103.716H421.188V150.0H411.528V143.112Q409.092 146.388 404.892 148.572Q400.692 150.756 395.31600000000003 150.756Q389.352 150.756 384.39599999999996 147.69Q379.44 144.624 376.54200000000003 139.122Q373.644 133.62 373.644 126.648Q373.644 119.676 376.54200000000003 114.30000000000001Q379.44 108.924 384.438 105.94200000000001Q389.436 102.96 395.484 102.96ZM397.5 111.276Q393.804 111.276 390.61199999999997 113.082Q387.42 114.888 385.446 118.374Q383.472 121.86 383.472 126.648Q383.472 131.436 385.446 135.048Q387.42 138.66 390.654 140.55Q393.888 142.44 397.5 142.44Q401.196 142.44 404.38800000000003 140.59199999999998Q407.58 138.744 409.554 135.17399999999998Q411.528 131.60399999999998 411.528 126.816Q411.528 122.02799999999999 409.554 118.5Q407.58 114.97200000000001 404.38800000000003 113.124Q401.196 111.276 397.5 111.276Z M476.124 122.7V150.0H466.632V124.128Q466.632 117.912 463.524 114.594Q460.416 111.276 455.04 111.276Q449.664 111.276 446.514 114.594Q443.364 117.912 443.364 124.128V150.0H433.788V103.716H443.364V109.008Q445.716 106.15199999999999 449.37 104.55599999999998Q453.024 102.96 457.14 102.96Q462.6 102.96 466.92600000000004 105.228Q471.252 107.496 473.688 111.94800000000001Q476.124 116.4 476.124 122.7Z M506.952 102.96Q512.412 102.96 516.4860000000001 105.102Q520.5600000000001 107.244 522.996 110.436V103.716H532.6560000000001V150.0H522.996V143.112Q520.5600000000001 146.388 516.36 148.572Q512.16 150.756 506.784 150.756Q500.82000000000005 150.756 495.86400000000003 147.69Q490.908 144.624 488.01 139.122Q485.112 133.62 485.112 126.648Q485.112 119.676 488.01 114.30000000000001Q490.908 108.924 495.906 105.94200000000001Q500.904 102.96 506.952 102.96ZM508.968 111.276Q505.27200000000005 111.276 502.08000000000004 113.082Q498.88800000000003 114.888 496.914 118.374Q494.94 121.86 494.94 126.648Q494.94 131.436 496.914 135.048Q498.88800000000003 138.66 502.122 140.55Q505.356 142.44 508.968 142.44Q512.664 142.44 515.856 140.59199999999998Q519.048 138.744 521.0219999999999 135.17399999999998Q522.996 131.60399999999998 522.996 126.816Q522.996 122.02799999999999 521.0219999999999 118.5Q519.048 114.97200000000001 515.856 113.124Q512.664 111.276 508.968 111.276Z"/><path fill="#4FA6CC" d="M570.96 102.96Q577.092 102.96 582.048 105.9Q587.004 108.84 589.86 114.25800000000001Q592.716 119.676 592.716 126.648Q592.716 133.62 589.86 139.122Q587.004 144.624 582.0060000000001 147.69Q577.008 150.756 570.96 150.756Q565.5840000000001 150.756 561.426 148.656Q557.268 146.556 554.832 143.28V150.0H545.256V87.84H554.832V110.604Q557.268 107.244 561.51 105.102Q565.7520000000001 102.96 570.96 102.96ZM568.86 111.276Q565.248 111.276 562.014 113.124Q558.78 114.97200000000001 556.806 118.5Q554.832 122.02799999999999 554.832 126.816Q554.832 131.60399999999998 556.806 135.17399999999998Q558.78 138.744 562.014 140.59199999999998Q565.248 142.44 568.86 142.44Q572.556 142.44 575.79 140.55Q579.024 138.66 580.998 135.048Q582.972 131.436 582.972 126.648Q582.972 121.86 580.998 118.374Q579.024 114.888 575.79 113.082Q572.556 111.276 568.86 111.276Z M620.856 102.96Q626.316 102.96 630.3900000000001 105.102Q634.464 107.244 636.9 110.436V103.716H646.5600000000001V150.0H636.9V143.112Q634.464 146.388 630.264 148.572Q626.064 150.756 620.688 150.756Q614.724 150.756 609.768 147.69Q604.812 144.624 601.914 139.122Q599.016 133.62 599.016 126.648Q599.016 119.676 601.914 114.30000000000001Q604.812 108.924 609.81 105.94200000000001Q614.808 102.96 620.856 102.96ZM622.8720000000001 111.276Q619.176 111.276 615.984 113.082Q612.792 114.888 610.818 118.374Q608.844 121.86 608.844 126.648Q608.844 131.436 610.818 135.048Q612.792 138.66 616.0260000000001 140.55Q619.26 142.44 622.8720000000001 142.44Q626.568 142.44 629.76 140.59199999999998Q632.952 138.744 634.9259999999999 135.17399999999998Q636.9 131.60399999999998 636.9 126.816Q636.9 122.02799999999999 634.9259999999999 118.5Q632.952 114.97200000000001 629.76 113.124Q626.568 111.276 622.8720000000001 111.276Z M682.596 102.96V112.872H680.16Q674.532 112.872 671.634 115.72800000000001Q668.736 118.584 668.736 125.64V150.0H659.16V103.716H668.736V110.436Q670.836 106.90799999999999 674.322 104.934Q677.808 102.96 682.596 102.96Z M733.332 103.716V150.0H723.756V144.54Q721.4879999999999 147.396 717.834 149.034Q714.18 150.672 710.064 150.672Q704.604 150.672 700.278 148.404Q695.952 146.136 693.4739999999999 141.684Q690.996 137.232 690.996 130.932V103.716H700.4879999999999V129.504Q700.4879999999999 135.72 703.596 139.038Q706.704 142.356 712.08 142.356Q717.456 142.356 720.606 139.038Q723.756 135.72 723.756 129.504V103.716Z"/></g>
+          <path fill="#5B6B8C" d="M335.52000000000004 176.176Q338.752 176.176 340.848 177.744Q342.944 179.312 343.61600000000004 182.096H340.48Q340.03200000000004 180.496 338.736 179.56799999999998Q337.44 178.64 335.52000000000004 178.64Q333.024 178.64 331.488 180.35199999999998Q329.952 182.064 329.952 185.2Q329.952 188.368 331.488 190.096Q333.024 191.824 335.52000000000004 191.824Q337.44 191.824 338.72 190.928Q340.0 190.032 340.48 188.368H343.61600000000004Q342.91200000000003 191.056 340.80000000000007 192.67200000000003Q338.68800000000005 194.288 335.52000000000004 194.288Q333.024 194.288 331.088 193.168Q329.15200000000004 192.048 328.064 190.0Q326.976 187.952 326.976 185.2Q326.976 182.48 328.064 180.44799999999998Q329.15200000000004 178.416 331.088 177.296Q333.024 176.176 335.52000000000004 176.176Z M345.95272727272726 185.2Q345.95272727272726 182.512 347.12072727272727 180.448Q348.2887272727273 178.38400000000001 350.3047272727273 177.28Q352.32072727272725 176.176 354.8167272727273 176.176Q357.3127272727273 176.176 359.3287272727273 177.28Q361.34472727272725 178.38400000000001 362.51272727272726 180.43200000000002Q363.68072727272727 182.48 363.68072727272727 185.2Q363.68072727272727 187.92 362.4807272727273 189.98399999999998Q361.2807272727273 192.048 359.2327272727273 193.168Q357.1847272727273 194.288 354.6887272727273 194.288Q352.2247272727273 194.288 350.2247272727273 193.168Q348.2247272727273 192.048 347.0887272727273 189.98399999999998Q345.95272727272726 187.92 345.95272727272726 185.2ZM360.70472727272727 185.2Q360.70472727272727 183.088 359.8727272727273 181.61599999999999Q359.0407272727273 180.144 357.6967272727273 179.424Q356.3527272727273 178.704 354.7847272727273 178.704Q353.1847272727273 178.704 351.8567272727273 179.424Q350.5287272727273 180.144 349.72872727272727 181.61599999999999Q348.92872727272726 183.088 348.92872727272726 185.2Q348.92872727272726 187.344 349.7127272727273 188.816Q350.4967272727273 190.288 351.8087272727273 191.008Q353.12072727272727 191.728 354.6887272727273 191.728Q356.2567272727273 191.728 357.63272727272727 190.99200000000002Q359.0087272727273 190.256 359.8567272727273 188.784Q360.70472727272727 187.312 360.70472727272727 185.2Z M395.2654545454546 183.664V194.0H392.3854545454546V184.08Q392.3854545454546 181.456 391.0894545454546 180.064Q389.7934545454546 178.672 387.5854545454546 178.672Q385.3134545454546 178.672 383.9694545454546 180.128Q382.6254545454546 181.584 382.6254545454546 184.336V194.0H379.7454545454546V184.08Q379.7454545454546 181.456 378.4494545454546 180.064Q377.15345454545457 178.672 374.9454545454546 178.672Q372.6734545454546 178.672 371.3294545454546 180.128Q369.98545454545456 181.584 369.98545454545456 184.336V194.0H367.0734545454546V176.464H369.98545454545456V178.992Q370.8494545454546 177.61599999999999 372.3054545454546 176.88Q373.76145454545457 176.144 375.52145454545456 176.144Q377.7294545454546 176.144 379.4254545454546 177.136Q381.1214545454546 178.128 381.9534545454546 180.048Q382.68945454545457 178.192 384.38545454545454 177.168Q386.08145454545456 176.144 388.1614545454546 176.144Q390.2094545454546 176.144 391.8094545454546 176.99200000000002Q393.4094545454546 177.84 394.3374545454546 179.536Q395.2654545454546 181.232 395.2654545454546 183.664Z M427.77818181818185 183.664V194.0H424.89818181818185V184.08Q424.89818181818185 181.456 423.60218181818186 180.064Q422.30618181818187 178.672 420.09818181818184 178.672Q417.82618181818185 178.672 416.48218181818186 180.128Q415.13818181818186 181.584 415.13818181818186 184.336V194.0H412.25818181818187V184.08Q412.25818181818187 181.456 410.9621818181819 180.064Q409.6661818181818 178.672 407.45818181818186 178.672Q405.18618181818186 178.672 403.84218181818187 180.128Q402.4981818181818 181.584 402.4981818181818 184.336V194.0H399.58618181818184V176.464H402.4981818181818V178.992Q403.36218181818185 177.61599999999999 404.81818181818187 176.88Q406.27418181818183 176.144 408.0341818181818 176.144Q410.24218181818185 176.144 411.9381818181819 177.136Q413.63418181818184 178.128 414.46618181818184 180.048Q415.2021818181818 178.192 416.8981818181818 177.168Q418.5941818181818 176.144 420.67418181818186 176.144Q422.72218181818187 176.144 424.3221818181819 176.99200000000002Q425.92218181818185 177.84 426.85018181818185 179.536Q427.77818181818185 181.232 427.77818181818185 183.664Z M448.0029090909091 186.32H433.9869090909091Q434.1469090909091 188.912 435.76290909090915 190.368Q437.37890909090913 191.824 439.6829090909091 191.824Q441.5709090909091 191.824 442.8349090909091 190.94400000000002Q444.0989090909091 190.064 444.6109090909091 188.592H447.7469090909091Q447.0429090909091 191.12 444.93090909090915 192.704Q442.81890909090913 194.288 439.6829090909091 194.288Q437.1869090909091 194.288 435.2189090909091 193.168Q433.2509090909091 192.048 432.1309090909091 189.98399999999998Q431.0109090909091 187.92 431.0109090909091 185.2Q431.0109090909091 182.48 432.0989090909091 180.43200000000002Q433.1869090909091 178.38400000000001 435.1549090909091 177.28Q437.1229090909091 176.176 439.6829090909091 176.176Q442.1789090909091 176.176 444.0989090909091 177.264Q446.0189090909091 178.352 447.0589090909091 180.256Q448.0989090909091 182.16 448.0989090909091 184.56Q448.0989090909091 185.392 448.0029090909091 186.32ZM439.5549090909091 178.64Q437.3469090909091 178.64 435.7949090909091 180.048Q434.2429090909091 181.456 434.0189090909091 183.952H445.0909090909091Q445.0909090909091 182.288 444.35490909090913 181.08800000000002Q443.6189090909091 179.888 442.35490909090913 179.264Q441.0909090909091 178.64 439.5549090909091 178.64Z M460.0676363636364 176.144V179.152H459.29963636363635Q454.40363636363634 179.152 454.40363636363634 184.464V194.0H451.49163636363636V176.464H454.40363636363634V179.312Q455.17163636363637 177.808 456.59563636363634 176.976Q458.0196363636364 176.144 460.0676363636364 176.144Z M470.43636363636364 176.176Q473.6683636363636 176.176 475.7643636363636 177.744Q477.8603636363636 179.312 478.53236363636364 182.096H475.3963636363636Q474.94836363636364 180.496 473.6523636363636 179.56799999999998Q472.3563636363636 178.64 470.43636363636364 178.64Q467.9403636363636 178.64 466.4043636363636 180.35199999999998Q464.8683636363636 182.064 464.8683636363636 185.2Q464.8683636363636 188.368 466.4043636363636 190.096Q467.9403636363636 191.824 470.43636363636364 191.824Q472.3563636363636 191.824 473.6363636363636 190.928Q474.9163636363636 190.032 475.3963636363636 188.368H478.53236363636364Q477.82836363636363 191.056 475.71636363636367 192.67200000000003Q473.60436363636364 194.288 470.43636363636364 194.288Q467.9403636363636 194.288 466.0043636363636 193.168Q464.06836363636364 192.048 462.9803636363636 190.0Q461.8923636363636 187.952 461.8923636363636 185.2Q461.8923636363636 182.48 462.9803636363636 180.44799999999998Q464.06836363636364 178.416 466.0043636363636 177.296Q467.9403636363636 176.176 470.43636363636364 176.176Z M497.8610909090909 186.32H483.84509090909086Q484.0050909090909 188.912 485.62109090909087 190.368Q487.23709090909085 191.824 489.5410909090909 191.824Q491.42909090909086 191.824 492.69309090909087 190.94400000000002Q493.9570909090909 190.064 494.4690909090909 188.592H497.6050909090909Q496.9010909090909 191.12 494.7890909090909 192.704Q492.6770909090909 194.288 489.5410909090909 194.288Q487.0450909090909 194.288 485.0770909090909 193.168Q483.10909090909087 192.048 481.98909090909086 189.98399999999998Q480.86909090909086 187.92 480.86909090909086 185.2Q480.86909090909086 182.48 481.9570909090909 180.43200000000002Q483.0450909090909 178.38400000000001 485.0130909090909 177.28Q486.9810909090909 176.176 489.5410909090909 176.176Q492.03709090909086 176.176 493.9570909090909 177.264Q495.8770909090909 178.352 496.9170909090909 180.256Q497.9570909090909 182.16 497.9570909090909 184.56Q497.9570909090909 185.392 497.8610909090909 186.32ZM489.4130909090909 178.64Q487.20509090909087 178.64 485.6530909090909 180.048Q484.1010909090909 181.456 483.8770909090909 183.952H494.9490909090909Q494.9490909090909 182.288 494.21309090909085 181.08800000000002Q493.47709090909086 179.888 492.21309090909085 179.264Q490.9490909090909 178.64 489.4130909090909 178.64Z  M523.2065454545454 179.664V176.464H526.1505454545454V194.384Q526.1505454545454 196.784 525.1265454545454 198.656Q524.1025454545454 200.528 522.1985454545454 201.584Q520.2945454545454 202.64 517.7665454545454 202.64Q514.3105454545454 202.64 512.0065454545454 201.00799999999998Q509.70254545454543 199.376 509.2865454545454 196.56H512.1665454545454Q512.6465454545454 198.16 514.1505454545454 199.136Q515.6545454545454 200.112 517.7665454545454 200.112Q520.1665454545454 200.112 521.6865454545455 198.608Q523.2065454545454 197.104 523.2065454545454 194.384V190.704Q522.3425454545454 192.24 520.6465454545454 193.264Q518.9505454545454 194.288 516.6785454545454 194.288Q514.3425454545454 194.288 512.4385454545454 193.13600000000002Q510.5345454545454 191.984 509.4465454545454 189.904Q508.3585454545454 187.824 508.3585454545454 185.168Q508.3585454545454 182.48 509.4465454545454 180.44799999999998Q510.5345454545454 178.416 512.4385454545454 177.296Q514.3425454545454 176.176 516.6785454545454 176.176Q518.9505454545454 176.176 520.6625454545454 177.168Q522.3745454545455 178.16 523.2065454545454 179.664ZM517.2545454545455 178.704Q515.6225454545454 178.704 514.2785454545453 179.472Q512.9345454545454 180.24 512.1345454545453 181.712Q511.3345454545454 183.184 511.3345454545454 185.168Q511.3345454545454 187.184 512.1345454545453 188.672Q512.9345454545454 190.16 514.2785454545453 190.94400000000002Q515.6225454545454 191.728 517.2545454545455 191.728Q518.8865454545454 191.728 520.2465454545454 190.94400000000002Q521.6065454545454 190.16 522.4065454545455 188.672Q523.2065454545454 187.184 523.2065454545454 185.2Q523.2065454545454 183.216 522.4065454545455 181.744Q521.6065454545454 180.272 520.2465454545454 179.488Q518.8865454545454 178.704 517.2545454545455 178.704Z M539.2072727272727 176.144V179.152H538.4392727272727Q533.5432727272727 179.152 533.5432727272727 184.464V194.0H530.6312727272727V176.464H533.5432727272727V179.312Q534.3112727272727 177.808 535.7352727272727 176.976Q537.1592727272727 176.144 539.2072727272727 176.144Z M541.0319999999999 185.2Q541.0319999999999 182.512 542.1999999999999 180.448Q543.3679999999999 178.38400000000001 545.384 177.28Q547.4 176.176 549.896 176.176Q552.3919999999999 176.176 554.4079999999999 177.28Q556.424 178.38400000000001 557.592 180.43200000000002Q558.76 182.48 558.76 185.2Q558.76 187.92 557.56 189.98399999999998Q556.3599999999999 192.048 554.3119999999999 193.168Q552.2639999999999 194.288 549.7679999999999 194.288Q547.304 194.288 545.304 193.168Q543.304 192.048 542.1679999999999 189.98399999999998Q541.0319999999999 187.92 541.0319999999999 185.2ZM555.784 185.2Q555.784 183.088 554.952 181.61599999999999Q554.12 180.144 552.776 179.424Q551.4319999999999 178.704 549.8639999999999 178.704Q548.2639999999999 178.704 546.9359999999999 179.424Q545.608 180.144 544.808 181.61599999999999Q544.0079999999999 183.088 544.0079999999999 185.2Q544.0079999999999 187.344 544.7919999999999 188.816Q545.5759999999999 190.288 546.8879999999999 191.008Q548.1999999999999 191.728 549.7679999999999 191.728Q551.3359999999999 191.728 552.712 190.99200000000002Q554.088 190.256 554.9359999999999 188.784Q555.784 187.312 555.784 185.2Z M585.5127272727271 176.464 580.0407272727272 194.0H577.0327272727272L572.8087272727272 180.08L568.5847272727272 194.0H565.5767272727272L560.0727272727272 176.464H563.0487272727272L567.0807272727272 191.184L571.4327272727272 176.464H574.4087272727272L578.6647272727272 191.216L582.6327272727272 176.464Z M591.4974545454544 178.864V189.2Q591.4974545454544 190.48 592.0414545454544 191.00799999999998Q592.5854545454545 191.536 593.9294545454544 191.536H596.0734545454544V194.0H593.4494545454544Q591.0174545454544 194.0 589.8014545454544 192.88Q588.5854545454545 191.76 588.5854545454545 189.2V178.864H586.3134545454544V176.464H588.5854545454545V172.048H591.4974545454544V176.464H596.0734545454544V178.864Z M614.8581818181817 183.664V194.0H611.9781818181817V184.08Q611.9781818181817 181.456 610.6661818181817 180.064Q609.3541818181817 178.672 607.0821818181817 178.672Q604.7781818181817 178.672 603.4181818181817 180.112Q602.0581818181817 181.552 602.0581818181817 184.304V194.0H599.1461818181817V170.32H602.0581818181817V178.96Q602.9221818181817 177.61599999999999 604.4421818181817 176.88Q605.9621818181816 176.144 607.8501818181817 176.144Q609.8341818181817 176.144 611.4341818181817 176.99200000000002Q613.0341818181817 177.84 613.9461818181817 179.536Q614.8581818181817 181.232 614.8581818181817 183.664Z  M636.7476363636363 176.176Q639.0836363636363 176.176 640.9876363636363 177.296Q642.8916363636363 178.416 643.9796363636362 180.44799999999998Q645.0676363636362 182.48 645.0676363636362 185.168Q645.0676363636362 187.824 643.9796363636362 189.904Q642.8916363636363 191.984 640.9876363636363 193.13600000000002Q639.0836363636363 194.288 636.7476363636363 194.288Q634.5076363636363 194.288 632.7956363636363 193.28Q631.0836363636363 192.272 630.1876363636362 190.768V202.32H627.2756363636363V176.464H630.1876363636362V179.696Q631.0516363636362 178.192 632.7636363636362 177.184Q634.4756363636362 176.176 636.7476363636363 176.176ZM636.1396363636362 178.704Q634.5396363636362 178.704 633.1796363636363 179.488Q631.8196363636363 180.272 631.0036363636362 181.76Q630.1876363636362 183.248 630.1876363636362 185.2Q630.1876363636362 187.184 631.0036363636362 188.672Q631.8196363636363 190.16 633.1796363636363 190.94400000000002Q634.5396363636362 191.728 636.1396363636362 191.728Q637.7716363636363 191.728 639.1316363636363 190.94400000000002Q640.4916363636362 190.16 641.2916363636361 188.672Q642.0916363636362 187.184 642.0916363636362 185.168Q642.0916363636362 183.184 641.2916363636361 181.712Q640.4916363636362 180.24 639.1316363636363 179.472Q637.7716363636363 178.704 636.1396363636362 178.704Z M655.6923636363636 176.176Q657.9963636363635 176.176 659.6923636363636 177.168Q661.3883636363636 178.16 662.2203636363636 179.664V176.464H665.1643636363635V194.0H662.2203636363636V190.736Q661.3563636363635 192.272 659.6443636363636 193.28Q657.9323636363636 194.288 655.6603636363635 194.288Q653.3243636363635 194.288 651.4363636363635 193.13600000000002Q649.5483636363635 191.984 648.4603636363636 189.904Q647.3723636363635 187.824 647.3723636363635 185.168Q647.3723636363635 182.48 648.4603636363636 180.44799999999998Q649.5483636363635 178.416 651.4523636363635 177.296Q653.3563636363635 176.176 655.6923636363636 176.176ZM656.2683636363636 178.704Q654.6363636363635 178.704 653.2923636363635 179.472Q651.9483636363635 180.24 651.1483636363635 181.712Q650.3483636363635 183.184 650.3483636363635 185.168Q650.3483636363635 187.184 651.1483636363635 188.672Q651.9483636363635 190.16 653.2923636363635 190.94400000000002Q654.6363636363635 191.728 656.2683636363636 191.728Q657.9003636363635 191.728 659.2603636363635 190.94400000000002Q660.6203636363635 190.16 661.4203636363636 188.672Q662.2203636363636 187.184 662.2203636363636 185.2Q662.2203636363636 183.216 661.4203636363636 181.744Q660.6203636363635 180.272 659.2603636363635 179.488Q657.9003636363635 178.704 656.2683636363636 178.704Z M678.2210909090908 176.144V179.152H677.4530909090909Q672.5570909090908 179.152 672.5570909090908 184.464V194.0H669.6450909090909V176.464H672.5570909090908V179.312Q673.3250909090908 177.808 674.7490909090908 176.976Q676.1730909090908 176.144 678.2210909090908 176.144Z M684.685818181818 178.864V189.2Q684.685818181818 190.48 685.229818181818 191.00799999999998Q685.7738181818181 191.536 687.117818181818 191.536H689.2618181818181V194.0H686.637818181818Q684.205818181818 194.0 682.989818181818 192.88Q681.7738181818181 191.76 681.7738181818181 189.2V178.864H679.5018181818181V176.464H681.7738181818181V172.048H684.685818181818V176.464H689.2618181818181V178.864Z M708.0465454545454 183.664V194.0H705.1665454545454V184.08Q705.1665454545454 181.456 703.8545454545454 180.064Q702.5425454545453 178.672 700.2705454545453 178.672Q697.9665454545453 178.672 696.6065454545453 180.112Q695.2465454545453 181.552 695.2465454545453 184.304V194.0H692.3345454545454V176.464H695.2465454545453V178.96Q696.1105454545453 177.61599999999999 697.5985454545453 176.88Q699.0865454545453 176.144 700.8785454545454 176.144Q704.0785454545453 176.144 706.0625454545453 178.07999999999998Q708.0465454545454 180.016 708.0465454545454 183.664Z M728.2712727272726 186.32H714.2552727272725Q714.4152727272726 188.912 716.0312727272726 190.368Q717.6472727272726 191.824 719.9512727272726 191.824Q721.8392727272726 191.824 723.1032727272726 190.94400000000002Q724.3672727272726 190.064 724.8792727272726 188.592H728.0152727272725Q727.3112727272726 191.12 725.1992727272725 192.704Q723.0872727272725 194.288 719.9512727272726 194.288Q717.4552727272726 194.288 715.4872727272725 193.168Q713.5192727272726 192.048 712.3992727272725 189.98399999999998Q711.2792727272725 187.92 711.2792727272725 185.2Q711.2792727272725 182.48 712.3672727272726 180.43200000000002Q713.4552727272726 178.38400000000001 715.4232727272727 177.28Q717.3912727272726 176.176 719.9512727272726 176.176Q722.4472727272725 176.176 724.3672727272726 177.264Q726.2872727272726 178.352 727.3272727272727 180.256Q728.3672727272726 182.16 728.3672727272726 184.56Q728.3672727272726 185.392 728.2712727272726 186.32ZM719.8232727272725 178.64Q717.6152727272726 178.64 716.0632727272725 180.048Q714.5112727272725 181.456 714.2872727272726 183.952H725.3592727272726Q725.3592727272726 182.288 724.6232727272726 181.08800000000002Q723.8872727272726 179.888 722.6232727272726 179.264Q721.3592727272726 178.64 719.8232727272725 178.64Z M740.3359999999998 176.144V179.152H739.5679999999999Q734.6719999999998 179.152 734.6719999999998 184.464V194.0H731.7599999999999V176.464H734.6719999999998V179.312Q735.4399999999998 177.808 736.8639999999998 176.976Q738.2879999999998 176.144 740.3359999999998 176.144Z"/>
+        </svg>
+      </a>
+
+      <nav aria-label="Navigasi Utama">
+        <ul class="nav-links">
+          <li><a href="#beranda" class="is-active">Beranda</a></li>
+          <li><a href="#layanan">Layanan</a></li>
+          <li><a href="#portofolio">Portofolio</a></li>
+          <li><a href="#cara-kerja">Cara Kerja</a></li>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#audit" class="btn btn--primary btn--desktop-only">Audit Bisnis Gratis</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Buka menu navigasi">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#layanan">Layanan (Build, Execute, Enable)</a></li>
+        <li><a href="#portofolio">Portofolio Klien</a></li>
+        <li><a href="#cara-kerja">Alur Kerja</a></li>
+        <li><a href="#tentang">Kriteria Klien</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+      <a href="#audit" class="btn btn--primary" style="width: 100%;">Klaim Audit Bisnis Gratis</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         1. HERO SECTION (FITS 1 VIEWPORT + OFFICIAL BRAND HEADLINE + SIMULATOR)
+         ====================================================================== -->
+    <section class="hero" id="beranda">
+      <!-- Subtle Light Constellation Network Supergraphic -->
+      <svg class="hero-network-bg" viewBox="0 0 700 540" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <g stroke="#3E7DC2" stroke-opacity="0.16" stroke-width="1">
+          <line x1="120" y1="40" x2="310" y2="120" />
+          <line x1="310" y1="120" x2="540" y2="75" />
+          <line x1="310" y1="120" x2="430" y2="270" />
+          <line x1="540" y1="75" x2="640" y2="230" />
+          <line x1="430" y1="270" x2="640" y2="230" />
+          <line x1="430" y1="270" x2="240" y2="390" />
+          <line x1="430" y1="270" x2="570" y2="440" />
+          <line x1="240" y1="390" x2="570" y2="440" />
+          <line x1="120" y1="220" x2="310" y2="120" />
+          <line x1="120" y1="220" x2="240" y2="390" />
+        </g>
+        <circle cx="310" cy="120" r="4" fill="#34459A" fill-opacity="0.35" />
+        <circle cx="540" cy="75" r="5" fill="#4FA6CC" fill-opacity="0.45" />
+        <circle cx="430" cy="270" r="4.5" fill="#3E7DC2" fill-opacity="0.35" />
+        <circle cx="640" cy="230" r="4" fill="#7CCBCB" fill-opacity="0.6" />
+        <circle cx="240" cy="390" r="4" fill="#34459A" fill-opacity="0.28" />
+        <circle cx="570" cy="440" r="5" fill="#4FA6CC" fill-opacity="0.35" />
+      </svg>
+
+      <div class="container hero-grid">
+        <!-- Left Copy Column -->
+        <div>
+          <div class="eyebrow">
+            <span class="three-diamonds" aria-hidden="true">
+              <span class="diamond-dot diamond-dot--navy"></span>
+              <span class="diamond-dot diamond-dot--blue"></span>
+              <span class="diamond-dot diamond-dot--aqua"></span>
+            </span>
+            COMMERCE GROWTH PARTNER • D2C E-COMMERCE
+          </div>
+
+          <h1 class="hero-title">
+            Bebas Komisi Marketplace,<br />
+            <span class="brand-highlight">Miliki Toko Online</span> <span class="cyan-highlight">Mandiri.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Kami membangun, mengoperasikan, dan mendampingi ekosistem website penjualan (D2C) milik brand Anda sendiri. Pangkas potongan komisi <strong>8–12%+</strong> menjadi biaya tetap yang terukur, perluas jangkauan toko fisik ke seluruh Indonesia, dan kuasai <strong>100% database pelanggan</strong> di WhatsApp CRM.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#audit" class="btn btn--primary">
+              Audit Bisnis Gratis
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#layanan" class="btn btn--secondary">Lihat Ekosistem Layanan</a>
+          </div>
+
+          <div class="hero-segments">
+            <span class="hero-segment-item">
+              <span class="hero-segment-check" aria-hidden="true">✓</span>
+              Seller Shopee, Tokopedia &amp; TikTok Shop
+            </span>
+            <span class="hero-segment-item">
+              <span class="hero-segment-check" aria-hidden="true">✓</span>
+              Bisnis Ritel &amp; Toko Fisik (Go-Digital Nasional)
+            </span>
+          </div>
+        </div>
+
+        <!-- Right UI Kit Column: KPI Cards + Interactive D2C Commission Savings Simulator -->
+        <div class="hero-panel">
+          <div class="kpi-pair">
+            <div class="kpi-card">
+              <div class="kpi-label">Efisiensi Komisi Platform</div>
+              <div class="kpi-value">8–12%+</div>
+              <div class="kpi-meta">Variable → Fixed Cost</div>
+            </div>
+            <div class="kpi-card kpi-card--cyan">
+              <div class="kpi-label">Kepemilikan Data Pembeli</div>
+              <div class="kpi-value">100%</div>
+              <div class="kpi-meta">Google Sheets &amp; WA CRM</div>
+            </div>
+          </div>
+
+          <div class="simulator-card" aria-label="Simulator Penghematan Komisi D2C">
+            <div class="simulator-top">
+              <span class="simulator-tag">Simulator Penghematan D2C</span>
+              <span class="badge badge--capi">✓ Server-Side CAPI Ready</span>
+            </div>
+
+            <div class="simulator-control">
+              <div class="simulator-row">
+                <label for="omzetSlider">Omzet penjualan per bulan:</label>
+                <strong id="omzetDisplay">Rp 100.000.000</strong>
+              </div>
+              <input type="range" id="omzetSlider" class="sim-slider" min="30" max="500" step="10" value="100" />
+              <div class="sim-presets" role="group" aria-label="Pilihan cepat omzet">
+                <button type="button" class="sim-preset-btn" data-val="50">Rp 50 Jt</button>
+                <button type="button" class="sim-preset-btn is-active" data-val="100">Rp 100 Jt</button>
+                <button type="button" class="sim-preset-btn" data-val="250">Rp 250 Jt</button>
+                <button type="button" class="sim-preset-btn" data-val="500">Rp 500 Jt</button>
+              </div>
+            </div>
+
+            <div class="simulator-result">
+              <div>
+                <div class="sim-saving-amount" id="savingDisplay">Rp 10.000.000 / bln</div>
+                <div class="sim-saving-caption">Estimasi potongan 10% komisi yang kembali menjadi margin &amp; budget akuisisi Anda</div>
+              </div>
+              <a href="#audit" class="sim-mini-cta">Hitung Detail</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. PROBLEM & DUAL TARGET MARKET (ICE SURFACE #F4F7FB)
+         ====================================================================== -->
+    <section class="section section--ice">
+      <div class="container problem-grid">
+        <!-- Left: Signature 45-Degree Isometric Diamond Visual (Light Edition) -->
+        <div class="diamond-visual-box">
+          <div class="diamond-svg-wrap">
+            <svg viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi Kanal Website Mandiri Kanabaru">
+              <rect x="130" y="16" width="161" height="161" rx="8" transform="rotate(45 130 16)" stroke="#DCE6F2" stroke-width="1.5" stroke-dasharray="4 4" fill="#F8FAFD"/>
+              <rect x="130" y="42" width="124" height="124" rx="8" transform="rotate(45 130 42)" stroke="#BFD2EA" stroke-width="1.5" fill="#FFFFFF"/>
+              <rect x="130" y="68" width="88" height="88" rx="8" transform="rotate(45 130 68)" fill="#EEF4FC" stroke="#3E7DC2" stroke-opacity="0.35" stroke-width="1.5"/>
+              <!-- Corner Accent Diamonds -->
+              <rect x="130" y="37" width="8" height="8" transform="rotate(45 130 37)" fill="#34459A"/>
+              <rect x="223" y="126" width="8" height="8" transform="rotate(45 223 126)" fill="#4FA6CC"/>
+              <rect x="130" y="215" width="8" height="8" transform="rotate(45 130 215)" fill="#7CCBCB"/>
+              <rect x="37" y="126" width="8" height="8" transform="rotate(45 37 126)" fill="#3E7DC2"/>
+              <!-- Storefront Icon (24px grid, 2px stroke Navy) -->
+              <g transform="translate(108, 108)" stroke="#34459A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 9L8 4H36L39 9" />
+                <path d="M5 9V13C5 15.2 6.8 17 9 17C11.2 17 13 15.2 13 13C13 15.2 14.8 17 17 17C19.2 17 21 15.2 21 13C21 15.2 22.8 17 25 17C27.2 17 29 15.2 29 13C29 15.2 30.8 17 33 17C35.2 17 37 15.2 37 13V9" fill="#E8EEF9"/>
+                <path d="M8 17V38H36V17" />
+                <rect x="17" y="25" width="10" height="13" fill="#4FA6CC" fill-opacity="0.22" />
+              </g>
+            </svg>
+          </div>
+          <div class="channel-harmony-note">
+            <span>Marketplace &amp; Toko Fisik</span>
+            <strong>+ Rumah Aman D2C</strong>
+          </div>
+        </div>
+
+        <!-- Right: Concrete Financial & Operational Narrative -->
+        <div>
+          <div class="eyebrow">REALITA PERTUMBUHAN BISNIS</div>
+          <h2 class="section-title">
+            Potongan platform terus naik. <span class="accent">Toko fisik terbatas jarak.</span>
+          </h2>
+          <p class="section-subtitle">
+            Memiliki website toko online sendiri bukan berarti menutup akun marketplace atau meninggalkan toko fisik Anda. Website D2C adalah kanal tambahan sekaligus aset <strong>"rumah aman"</strong> yang bebas komisi per transaksi, bebas risiko akun ditutup sepihak, dan 100% berada dalam kendali bisnis Anda.
+          </p>
+
+          <div class="segment-cards">
+            <div class="segment-card">
+              <div class="segment-tag">01 • Seller Marketplace &amp; UMKM</div>
+              <h3>Selamatkan Margin 8–12%+</h3>
+              <p>
+                Setiap Rp 100 juta omzet di marketplace memotong Rp 8–12 juta lebih untuk biaya admin dan promo wajib, tanpa akses ke nomor kontak pembeli untuk <em>repeat order</em>.
+              </p>
+            </div>
+            <div class="segment-card segment-card--retail">
+              <div class="segment-tag">02 • Bisnis Ritel &amp; Toko Fisik</div>
+              <h3>Jangkau Pasar Nasional Mandiri</h3>
+              <p>
+                Produk dan reputasi toko fisik Anda sudah terbukti. Kini saatnya melayani pengiriman luar kota dan <em>local pickup</em> langsung lewat website resmi tanpa perang harga.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. PHILOSOPHY STATEMENT BANNER (TRUST-FIRST STRUCTURED ECOSYSTEM)
+         ====================================================================== -->
+    <div class="statement-wrap">
+      <div class="container">
+        <div class="statement-banner">
+          <svg class="statement-waves" viewBox="0 0 1100 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M-40 160 C 220 60, 480 220, 760 100 C 920 35, 1040 90, 1160 60" stroke="#7CCBCB" stroke-width="1.5" />
+            <path d="M-40 190 C 240 90, 510 240, 790 130 C 950 65, 1060 115, 1160 85" stroke="#FFFFFF" stroke-width="1" />
+            <path d="M-40 120 C 190 30, 450 180, 730 70 C 890 10, 1020 65, 1160 35" stroke="#4FA6CC" stroke-width="1.2" />
+          </svg>
+          <div class="statement-content">
+            <div class="statement-quote">
+              “Saatnya beralih dari sekadar menyewa lapak ke <span>memiliki aset penjualan sendiri</span> dengan sistem yang terukur dari trafik pertama hingga pembelian berulang.”
+            </div>
+            <div class="ecosystem-flow" aria-label="Alur Filosofi Trust-First Structured Ecosystem">
+              <span class="flow-step"><code>01</code> Fondasi Web D2C</span>
+              <span class="flow-arrow" aria-hidden="true">→</span>
+              <span class="flow-step"><code>02</code> Server-Side Tracking</span>
+              <span class="flow-arrow" aria-hidden="true">→</span>
+              <span class="flow-step"><code>03</code> Organik &amp; SEO</span>
+              <span class="flow-arrow" aria-hidden="true">→</span>
+              <span class="flow-step"><code>04</code> Meta &amp; Google Ads</span>
+              <span class="flow-arrow" aria-hidden="true">→</span>
+              <span class="flow-step"><code>05</code> Retensi WhatsApp CRM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======================================================================
+         4. DIAGNOSTIC 2x2: KENAPA BANYAK WEBSITE D2C AKHIRNYA SEPI
+         ====================================================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">DIAGNOSA UMUM</div>
+          <h2 class="section-title">
+            Kenapa banyak website toko online <span class="accent-cyan">berakhir sepi pembeli?</span>
+          </h2>
+          <p class="section-subtitle">
+            Masalahnya jarang terletak pada kualitas produk Anda. Mayoritas website gagal menghasilkan omzet karena hanya dibuat seperti brosur profil, bukan dibangun sebagai ekosistem penjualan utuh.
+          </p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="pitfalls-grid">
+          <article class="pitfall-item">
+            <div class="pitfall-top">
+              <span class="pitfall-diamond" aria-hidden="true"></span>
+              <span class="pitfall-num">01</span>
+            </div>
+            <h3>Desain cantik, tapi alur checkout menghambat</h3>
+            <p>
+              Website dirancang tanpa riset konversi <em>mobile-first</em>. Halaman lambat dimuat di layar HP dan langkah pengisian alamat berbelit, sehingga pengunjung batal membayar.
+            </p>
+          </article>
+
+          <article class="pitfall-item">
+            <div class="pitfall-top">
+              <span class="pitfall-diamond" aria-hidden="true"></span>
+              <span class="pitfall-num">02</span>
+            </div>
+            <h3>Pelacakan iklan (Tracking) jadi urusan belakangan</h3>
+            <p>
+              Tanpa pemasangan GA4, GTM, dan <em>Meta Conversions API (Server-Side)</em> sejak awal, anggaran iklan terbuang untuk algoritma yang salah membaca data pembeli asli.
+            </p>
+          </article>
+
+          <article class="pitfall-item">
+            <div class="pitfall-top">
+              <span class="pitfall-diamond" aria-hidden="true"></span>
+              <span class="pitfall-num">03</span>
+            </div>
+            <h3>Pembeli lama tidak punya alasan pindah ke web</h3>
+            <p>
+              Tidak ada strategi penawaran eksklusif, penangkap kontak pengunjung yang batal <em>checkout</em>, maupun alur automasi ke WhatsApp CRM untuk memicu pembelian ulang.
+            </p>
+          </article>
+
+          <article class="pitfall-item">
+            <div class="pitfall-top">
+              <span class="pitfall-diamond" aria-hidden="true"></span>
+              <span class="pitfall-num">04</span>
+            </div>
+            <h3>Pembayaran, ongkir, dan operasional belum menyatu</h3>
+            <p>
+              QRIS, Virtual Account, hitung ongkir otomatis se-Indonesia, serta SOP sinkronisasi stok toko fisik belum tersambung rapi, membuat tim admin kewalahan memproses pesanan.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. EKOSISTEM LAYANAN: DARI STRATEGI SAMPAI OPERASIONAL (BUILD • EXECUTE • ENABLE)
+         ====================================================================== -->
+    <section class="section section--ice" id="layanan">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">
+            <span class="three-diamonds" aria-hidden="true">
+              <span class="diamond-dot diamond-dot--navy"></span>
+              <span class="diamond-dot diamond-dot--blue"></span>
+              <span class="diamond-dot diamond-dot--aqua"></span>
+            </span>
+            EKOSISTEM LAYANAN KANABARU
+          </div>
+          <h2 class="section-title">
+            Dari fondasi website <span class="accent">sampai mesin omzet harian.</span>
+          </h2>
+          <p class="section-subtitle">
+            Kami menyediakan layanan end-to-end yang fleksibel: terima beres dikerjakan tim spesialis kami (<em>Done-For-You</em>) atau pendampingan strategis bagi tim internal Anda (<em>Done-With-You</em>).
+          </p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="pillars-grid">
+          <!-- PILAR 01: BUILD -->
+          <article class="pillar-card">
+            <div>
+              <div class="pillar-header">
+                <span class="pillar-code">PILAR 01 • BUILD</span>
+                <span class="badge badge--dfy">Done-For-You</span>
+              </div>
+              <div class="pillar-title-row">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                  </svg>
+                </span>
+                <h3>Website D2C &amp; Integrasi Operasional</h3>
+              </div>
+              <p class="pillar-desc">
+                Pembangunan toko online resmi berbasis WordPress/WooCommerce yang cepat, aman, dan langsung siap menerima transaksi.
+              </p>
+              <ul class="pillar-list">
+                <li>Desain UI/UX <em>mobile-first</em> berfokus kelancaran checkout</li>
+                <li>Payment Gateway lokal (QRIS, Virtual Account, E-Wallet, COD)</li>
+                <li>Kalkulasi ongkir otomatis se-Indonesia &amp; opsi <em>local pickup</em></li>
+                <li>Migrasi data toko lama &amp; digitalisasi katalog ritel fisik</li>
+                <li>Pemeliharaan rutin (<em>maintenance</em>), backup &amp; keamanan SSL</li>
+              </ul>
+            </div>
+            <div class="pillar-foot">Fondasi aset digital milik Anda 100%</div>
+          </article>
+
+          <!-- PILAR 02: EXECUTE -->
+          <article class="pillar-card pillar-card--execute">
+            <div>
+              <div class="pillar-header">
+                <span class="pillar-code">PILAR 02 • EXECUTE</span>
+                <span class="badge badge--dfy">Done-For-You</span>
+              </div>
+              <div class="pillar-title-row">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                    <polyline points="17 6 23 6 23 12"></polyline>
+                  </svg>
+                </span>
+                <h3>Organic SEO, Paid Ads &amp; Data CRM</h3>
+              </div>
+              <p class="pillar-desc">
+                Tim lintas disiplin kami mengelola akuisisi trafik, akurasi pelacakan konversi, hingga retensi pelanggan setiap bulan.
+              </p>
+              <ul class="pillar-list">
+                <li><em>Server-Side Tracking</em> akurat (GA4, GTM, Meta CAPI)</li>
+                <li><em>Organic Growth Engine</em>: Technical SEO &amp; artikel pencari beli</li>
+                <li><em>Performance Scaling</em>: kampanye Meta Ads &amp; Google Ads</li>
+                <li>Aliran data checkout otomatis ke Google Sheets &amp; WhatsApp CRM</li>
+                <li>Paket <em>360° Commerce Partner</em> dengan laporan ROAS &amp; margin</li>
+              </ul>
+            </div>
+            <div class="pillar-foot">Eksekusi aktif pencetak penjualan &amp; ROAS</div>
+          </article>
+
+          <!-- PILAR 03: ENABLE -->
+          <article class="pillar-card pillar-card--enable">
+            <div>
+              <div class="pillar-header">
+                <span class="pillar-code">PILAR 03 • ENABLE</span>
+                <span class="badge badge--dwy">Done-With-You</span>
+              </div>
+              <div class="pillar-title-row">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                  </svg>
+                </span>
+                <h3>Mentorship &amp; Fractional CMO</h3>
+              </div>
+              <p class="pillar-desc">
+                Pendampingan terarah bagi perusahaan yang sudah memiliki admin, programmer, atau tim iklan internal namun butuh arahan ahli.
+              </p>
+              <ul class="pillar-list">
+                <li>Asistensi teknis arsitektur web &amp; setup tracking tingkat lanjut</li>
+                <li>Bimbingan strategi <em>content pillar</em>, kalender konten &amp; riset SEO</li>
+                <li>Audit akun iklan (Meta &amp; Google Ads) agar tidak boncos saat scaling</li>
+                <li>Peran <em>Fractional CMO</em> penyelarasan tim web, konten, dan iklan</li>
+                <li>Pelatihan admin &amp; SOP pemrosesan order dari toko fisik ke online</li>
+              </ul>
+            </div>
+            <div class="pillar-foot">Kemandirian tim internal jangka panjang</div>
+          </article>
+        </div>
+
+        <!-- Integrated Tech Ecosystem Bar -->
+        <div class="tech-strip">
+          <span class="tech-strip-label">Ekosistem Integrasi Resmi:</span>
+          <div class="tech-pills">
+            <span class="tech-pill">WordPress &amp; WooCommerce</span>
+            <span class="tech-pill">Midtrans &amp; Xendit (QRIS / VA)</span>
+            <span class="tech-pill">Biteship &amp; Ekspedisi Nasional</span>
+            <span class="tech-pill">Meta CAPI &amp; GA4 Server-Side</span>
+            <span class="tech-pill">Google Sheets &amp; WhatsApp CRM</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. FEATURED WORK / PORTOFOLIO KLIEN
+         ====================================================================== -->
+    <section class="section" id="portofolio">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">FEATURED WORK</div>
+          <h2 class="section-title">
+            Implementasi nyata <span class="accent">tim founder kami.</span>
+          </h2>
+          <p class="section-subtitle">
+            Contoh website penjualan yang dirancang sesuai karakter bisnis klien, mulai dari brand kuliner ratusan ribu pembeli di marketplace hingga supplier ritel daerah.
+          </p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="work-grid">
+          <!-- Case 1: SamBhojo -->
+          <article class="work-card">
+            <div class="work-preview">
+              <div class="work-preview-meta">
+                <span class="work-stat-pill">300 rb+ pembeli marketplace</span>
+              </div>
+              <div class="browser-frame" aria-hidden="true">
+                <div class="browser-bar">
+                  <span class="browser-dot"></span>
+                  <span class="browser-dot"></span>
+                  <span class="browser-dot"></span>
+                  <span class="browser-url">sambhojo.com</span>
+                </div>
+                <div class="browser-screen browser-screen--sambhojo">
+                  <div class="mock-copy">
+                    <div class="mock-kicker">Kuliner Nusantara</div>
+                    <div class="mock-headline">Sensasi Sambal Asli Nusantara, Praktis Tanpa Repot Ngulek.</div>
+                    <span class="mock-cta" style="background:#DC2626;color:#FFF;">Pesan Sekarang</span>
+                  </div>
+                  <div class="mock-card-stack">
+                    <div class="mock-thumb" style="background:linear-gradient(135deg,#991B1B,#F97316);"></div>
+                    <div class="mock-lines" style="width:85%;"></div>
+                    <div class="mock-lines" style="width:55%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-body">
+              <div>
+                <div class="work-title-row">
+                  <h3>SamBhojo</h3>
+                  <span class="work-type">D2C STORE</span>
+                </div>
+                <p class="work-summary">
+                  Membangun rumah transaksi resmi bagi brand sambal populer di marketplace agar pembelian paket bundling dan data pelanggan loyal terkumpul langsung.
+                </p>
+              </div>
+              <a href="#audit" class="work-link">↗ Pelajari studi kasus serupa</a>
+            </div>
+          </article>
+
+          <!-- Case 2: Batu Snackey -->
+          <article class="work-card">
+            <div class="work-preview">
+              <div class="work-preview-meta">
+                <span class="work-stat-pill">1.000 kg kapasitas / bulan</span>
+              </div>
+              <div class="browser-frame" aria-hidden="true">
+                <div class="browser-bar">
+                  <span class="browser-dot"></span>
+                  <span class="browser-dot"></span>
+                  <span class="browser-dot"></span>
+                  <span class="browser-url">batusnackey.com</span>
+                </div>
+                <div class="browser-screen browser-screen--snackey">
+                  <div class="mock-copy">
+                    <div class="mock-kicker">Oleh-Oleh Khas Batu</div>
+                    <div class="mock-headline">Cara Baru Menikmati Camilan Buah dan Sayur Asli.</div>
+                    <span class="mock-cta" style="background:#65A30D;color:#FFF;">Lihat Katalog</span>
+                  </div>
+                  <div class="mock-card-stack">
+                    <div class="mock-thumb" style="background:linear-gradient(135deg,#84CC16,#FACC15);"></div>
+                    <div class="mock-lines" style="width:80%;"></div>
+                    <div class="mock-lines" style="width:60%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-body">
+              <div>
+                <div class="work-title-row">
+                  <h3>Batu Snackey</h3>
+                  <span class="work-type">D2C &amp; SUPPLIER</span>
+                </div>
+                <p class="work-summary">
+                  Digitalisasi katalog produsen keripik buah dan oleh-oleh untuk melayani pesanan eceran maupun grosir luar kota secara otomatis tanpa perantara.
+                </p>
+              </div>
+              <a href="#audit" class="work-link">↗ Pelajari studi kasus serupa</a>
+            </div>
+          </article>
+
+          <!-- Case 3: Shiny Frozen -->
+          <article class="work-card">
+            <div class="work-preview">
+              <div class="work-preview-meta">
+                <span class="work-stat-pill">Ritel Frozen Food Go-Digital</span>
+              </div>
+              <div class="browser-frame" aria-hidden="true">
+                <div class="browser-bar">
+                  <span class="browser-dot"></span>
+                  <span class="browser-dot"></span>
+                  <span class="browser-dot"></span>
+                  <span class="browser-url">shinyfrozen.com</span>
+                </div>
+                <div class="browser-screen browser-screen--shiny">
+                  <div class="mock-copy">
+                    <div class="mock-kicker">Ritel Lokal</div>
+                    <div class="mock-headline">Katalog Frozen Food Lengkap, Pesan Instan &amp; Kurir Lokal.</div>
+                    <span class="mock-cta" style="background:#0284C7;color:#FFF;">Checkout WA</span>
+                  </div>
+                  <div class="mock-card-stack">
+                    <div class="mock-thumb" style="background:linear-gradient(135deg,#38BDF8,#818CF8);"></div>
+                    <div class="mock-lines" style="width:90%;"></div>
+                    <div class="mock-lines" style="width:50%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-body">
+              <div>
+                <div class="work-title-row">
+                  <h3>Shiny Frozen</h3>
+                  <span class="work-type">WHATSAPP C/O</span>
+                </div>
+                <p class="work-summary">
+                  Memudahkan toko frozen food fisik menerima pesanan online harian dengan katalog rapi dan ringkasan keranjang belanja otomatis ke WhatsApp admin.
+                </p>
+              </div>
+              <a href="#audit" class="work-link">↗ Pelajari studi kasus serupa</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. 4-STEP WORKFLOW: ASSESS • BUILD • EXECUTE • ENABLE (SINGLE VIEWPORT)
+         ====================================================================== -->
+    <section class="section section--ice" id="cara-kerja">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">ALUR KERJA TERSTRUKTUR</div>
+          <h2 class="section-title">
+            Empat tahap membangun <span class="accent">kanal penjualan yang mandiri.</span>
+          </h2>
+          <p class="section-subtitle">
+            Setiap proyek diawali dari hitungan unit economics yang jujur, bukan sekadar langsung membuat tampilan website.
+          </p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-step">
+            <div>
+              <div class="process-step-head">
+                <span class="process-diamond" aria-hidden="true"></span>
+                <span class="process-index">TAHAP 01</span>
+              </div>
+              <h3>Assess</h3>
+              <div class="process-role">Audit &amp; Simulasi Margin</div>
+              <p>
+                Kami membedah struktur komisi, margin produk (COGS &amp; AOV), serta kesiapan katalog atau stok toko fisik Anda untuk menghitung proyeksi efisiensi D2C.
+              </p>
+            </div>
+            <div class="process-deliverable">Output: Roadmap &amp; Kalkulasi Biaya</div>
+          </article>
+
+          <article class="process-step">
+            <div>
+              <div class="process-step-head">
+                <span class="process-diamond" aria-hidden="true"></span>
+                <span class="process-index">TAHAP 02</span>
+              </div>
+              <h3>Build</h3>
+              <div class="process-role">Infrastruktur &amp; Tracking</div>
+              <p>
+                Website D2C diluncurkan lengkap dengan pembayaran QRIS/VA, ekspedisi otomatis, <em>Server-Side Tracking</em> (Meta CAPI &amp; GA4), dan koneksi WhatsApp CRM.
+              </p>
+            </div>
+            <div class="process-deliverable">Output: Website Siap Transaksi &amp; QA</div>
+          </article>
+
+          <article class="process-step">
+            <div>
+              <div class="process-step-head">
+                <span class="process-diamond" aria-hidden="true"></span>
+                <span class="process-index">TAHAP 03</span>
+              </div>
+              <h3>Execute</h3>
+              <div class="process-role">Akuisisi &amp; Retensi</div>
+              <p>
+                Tim kami mengaktifkan konten SEO organik untuk membangun kepercayaan, menjalankan iklan Meta &amp; Google Ads terukur, serta mengelola alur <em>repeat order</em>.
+              </p>
+            </div>
+            <div class="process-deliverable">Output: Laporan ROAS, CPA &amp; Database</div>
+          </article>
+
+          <article class="process-step">
+            <div>
+              <div class="process-step-head">
+                <span class="process-diamond" aria-hidden="true"></span>
+                <span class="process-index">TAHAP 04</span>
+              </div>
+              <h3>Enable</h3>
+              <div class="process-role">SOP &amp; Serah Terima Tim</div>
+              <p>
+                Kami melatih tim admin dan CS internal Anda menggunakan dashboard pesanan, sinkronisasi stok, serta SOP pengemasan agar operasional berjalan mandiri.
+              </p>
+            </div>
+            <div class="process-deliverable">Output: SOP Operasional &amp; Training</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         8. COCOK UNTUK SIAPA (TRANSPARENT QUALIFICATION + 3-DIAMOND MOTIF)
+         ====================================================================== -->
+    <section class="section" id="tentang">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">KESESUAIAN KOLABORASI</div>
+          <h2 class="section-title">
+            Cocok untuk <span class="accent">siapa?</span>
+          </h2>
+          <p class="section-subtitle">
+            Sebagai mitra pertumbuhan bisnis, kami menyeleksi kesiapan klien di awal agar investasi yang Anda keluarkan menghasilkan pertumbuhan profit yang masuk akal.
+          </p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="fit-layout">
+          <div class="fit-columns">
+            <!-- COCOK -->
+            <div class="fit-box fit-box--yes">
+              <div class="fit-heading">
+                <span aria-hidden="true">✓</span> TEPAT UNTUK BISNIS ANDA JIKA
+              </div>
+              <ul class="fit-list">
+                <li>
+                  <span class="fit-mark fit-mark--yes" aria-hidden="true">✓</span>
+                  <span>Penjualan sudah berjalan stabil, baik di marketplace (Shopee, Tokopedia, TikTok Shop) maupun di toko ritel fisik.</span>
+                </li>
+                <li>
+                  <span class="fit-mark fit-mark--yes" aria-hidden="true">✓</span>
+                  <span>Ingin memangkas potongan komisi berulang serta memegang 100% data kontak pembeli untuk hubungan jangka panjang.</span>
+                </li>
+                <li>
+                  <span class="fit-mark fit-mark--yes" aria-hidden="true">✓</span>
+                  <span>Memiliki produk yang sudah teruji kualitasnya, stok terjaga, dan siap melakukan digitalisasi katalog produk.</span>
+                </li>
+                <li>
+                  <span class="fit-mark fit-mark--yes" aria-hidden="true">✓</span>
+                  <span>Siap bertumbuh secara bertahap dan terukur sambil tetap menjaga saluran penjualan yang sudah berjalan saat ini.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- BELUM COCOK -->
+            <div class="fit-box fit-box--no">
+              <div class="fit-heading">
+                <span aria-hidden="true">✕</span> BELUM TEPAT JIKA SAAT INI
+              </div>
+              <ul class="fit-list">
+                <li>
+                  <span class="fit-mark fit-mark--no" aria-hidden="true">✕</span>
+                  <span>Hanya mencari jasa pembuat tampilan website termurah tanpa kebutuhan integrasi pembayaran, data tracking, dan pemasaran.</span>
+                </li>
+                <li>
+                  <span class="fit-mark fit-mark--no" aria-hidden="true">✕</span>
+                  <span>Mengharapkan lonjakan penjualan instan dalam hitungan hari tanpa proses pembangunan kepercayaan brand dan optimasi data.</span>
+                </li>
+                <li>
+                  <span class="fit-mark fit-mark--no" aria-hidden="true">✕</span>
+                  <span>Berharap kanal D2C berjalan otomatis tanpa kesediaan tim admin memproses pesanan dan pengiriman pelanggan.</span>
+                </li>
+                <li>
+                  <span class="fit-mark fit-mark--no" aria-hidden="true">✕</span>
+                  <span>Belum memiliki produk nyata yang terbukti diminati pasar.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right Visual: 3-Diamond Architecture Card (Light Isometric Grid) -->
+          <aside class="synergy-card" aria-label="Filosofi Tiga Pilar Kanabaru">
+            <svg class="synergy-svg" viewBox="0 0 280 230" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram Sinergi Build Execute Enable">
+              <rect x="140" y="10" width="142" height="142" transform="rotate(45 140 10)" stroke="#C3D4E8" stroke-width="1.2" stroke-dasharray="3 3" />
+              <rect x="140" y="34" width="108" height="108" transform="rotate(45 140 34)" stroke="#9FB8D9" stroke-width="1.2" />
+              <rect x="140" y="58" width="74" height="74" transform="rotate(45 140 58)" stroke="#3E7DC2" stroke-opacity="0.4" stroke-width="1.2" fill="#FFFFFF" fill-opacity="0.7" />
+              <!-- 3 Signature Malang Spectrum Diamonds -->
+              <rect x="140" y="132" width="22" height="22" rx="3" transform="rotate(45 140 132)" fill="#34459A" />
+              <rect x="118" y="154" width="22" height="22" rx="3" transform="rotate(45 118 154)" fill="#3E7DC2" />
+              <rect x="162" y="154" width="22" height="22" rx="3" transform="rotate(45 162 154)" fill="#7CCBCB" />
+            </svg>
+            <div class="synergy-caption">
+              <div class="synergy-pillars-label">BUILD • EXECUTE • ENABLE</div>
+              <p class="synergy-sub">Sinergi teknis, pemasaran berbasis data, dan operasional dari Malang untuk bisnis lokal Indonesia.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       9 & 10. CLOSING AUDIT CTA & FOOTER (MIDNIGHT ACCENT #061528 + REVERSED LOGO)
+       ======================================================================== -->
+  <div class="closing-dark" id="audit">
+    <div class="closing-dots-bg" aria-hidden="true"></div>
+
+    <!-- Conversion Audit Section -->
+    <section class="audit-cta-section" aria-labelledby="auditHeading">
+      <div class="container audit-grid">
+        <div>
+          <div class="audit-eyebrow">
+            <span class="three-diamonds" aria-hidden="true">
+              <span class="diamond-dot" style="background:#4FA6CC;"></span>
+              <span class="diamond-dot" style="background:#7CCBCB;"></span>
+              <span class="diamond-dot" style="background:#FFFFFF;"></span>
+            </span>
+            LANGKAH BERIKUTNYA • TANPA KOMITMEN AWAL
+          </div>
+          <h2 class="audit-title" id="auditHeading">
+            Saatnya brand Anda meraih <span>kemandirian saluran penjualan.</span>
+          </h2>
+          <p class="audit-copy">
+            Jadwalkan sesi <strong>Discovery &amp; Audit Bisnis Gratis (30 menit)</strong> bersama konsultan Kanabaru. Cukup bagikan link toko marketplace, akun Instagram, atau profil Google Maps toko fisik Anda.
+          </p>
+          <ul class="audit-perks">
+            <li><span>✓</span> Simulasi perbandingan komisi marketplace vs biaya tetap website D2C</li>
+            <li><span>✓</span> Evaluasi potensi ekspansi pasar online nasional &amp; kesiapan katalog</li>
+            <li><span>✓</span> Rekomendasi paket <em>Done-For-You</em> atau <em>Done-With-You</em> paling efisien</li>
+          </ul>
+          <a href="https://wa.me/6285335862929?text=Halo%20Tim%20Kanabaru%2C%20saya%20ingin%20berkonsultasi%20untuk%20Audit%20Bisnis%20%26%20Website%20D2C%20Gratis." target="_blank" rel="noopener noreferrer" class="btn btn--ghost-light">
+            Atau Chat Langsung via WhatsApp →
+          </a>
+        </div>
+
+        <!-- High-Converting Audit Request Form -->
+        <div class="audit-form-card">
+          <div class="audit-form-title">Klaim Sesi Audit Bisnis Gratis</div>
+          <p class="audit-form-sub">Tim kami akan menyiapkan draf hitungan efisiensi sebelum sesi diskusi.</p>
+
+          <form id="auditForm">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="clientName">Nama Lengkap</label>
+                <input type="text" id="clientName" name="clientName" placeholder="Contoh: Budi Santoso" required />
+              </div>
+              <div class="form-field">
+                <label for="brandName">Nama Brand / Toko</label>
+                <input type="text" id="brandName" name="brandName" placeholder="Contoh: Kopi Arjuna" required />
+              </div>
+              <div class="form-field">
+                <label for="businessType">Kondisi Bisnis Saat Ini</label>
+                <div class="select-wrap">
+                  <select id="businessType" name="businessType">
+                    <option value="Seller Marketplace (Shopee/Tokopedia/TikTok)">Seller Marketplace Aktif</option>
+                    <option value="Bisnis Ritel / Toko Fisik (Ingin Go-Digital)">Bisnis Ritel / Toko Fisik</option>
+                    <option value="Marketplace + Toko Fisik">Marketplace + Toko Fisik</option>
+                    <option value="Sudah Punya Website (Butuh Optimasi Ads/CAPI)">Sudah Punya Web (Optimasi)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="whatsappNum">Nomor WhatsApp Aktif</label>
+                <input type="tel" id="whatsappNum" name="whatsappNum" placeholder="0812xxxx" required />
+              </div>
+              <div class="form-field form-field--full">
+                <label for="storeLink">Link Toko Marketplace / Instagram / Google Maps</label>
+                <input type="text" id="storeLink" name="storeLink" placeholder="https://shopee.co.id/namatoko atau @namabrand" />
+              </div>
+            </div>
+            <button type="submit" class="form-submit-btn">Kirim &amp; Jadwalkan Audit Gratis →</button>
+            <p class="form-note">Data Anda 100% rahasia (dilindungi standar NDA Kanabaru).</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer (Secondary Reversed Lockup per Slide 6 & Slide 9 Rule #04) -->
+    <footer class="site-footer" id="kontak">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="#beranda" class="footer-logo" aria-label="Kanabaru Beranda">
+              <!-- Official Secondary Reversed Lockup (Dark BG: wordmark 'kana' pure white) -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="64.0 32.0 699.6 216.0" role="img" aria-label="kanabaru commerce growth partner">
+                <defs>
+                  <linearGradient id="ft-gk" gradientUnits="userSpaceOnUse" x1="0" y1="56" x2="0" y2="224">
+                    <stop offset="0" stop-color="#4A63C8"/>
+                    <stop offset="1" stop-color="#3E8ED0"/>
+                  </linearGradient>
+                  <linearGradient id="ft-gb" gradientUnits="userSpaceOnUse" x1="0" y1="56" x2="0" y2="224">
+                    <stop offset="0" stop-color="#4FA6CC"/>
+                    <stop offset="1" stop-color="#7CCBCB"/>
+                  </linearGradient>
+                </defs>
+                <g ><path fill="url(#ft-gk)" d="M167.1,60.9Q172,56 179.0,56.0L225.0,56.0Q232,56 227.1,60.9L152.9,135.1Q148,140 152.9,144.9L227.1,219.1Q232,224 225.0,224.0L179.0,224.0Q172,224 167.1,219.1L92.9,144.9Q88,140 92.9,135.1Z"/><path fill="#3E7DC2" d="M197.8,110.2Q202,106 206.2,110.2L231.8,135.8Q236,140 231.8,144.2L206.2,169.8Q202,174 197.8,169.8L172.2,144.2Q168,140 172.2,135.8Z"/><path fill="url(#ft-gb)" d="M247.1,60.9Q252,56 256.9,60.9L287.1,91.1Q292,96 287.1,100.9L256.9,131.1Q252,136 247.1,131.1L216.9,100.9Q212,96 216.9,91.1Z"/><path fill="url(#ft-gb)" d="M247.1,148.9Q252,144 256.9,148.9L287.1,179.1Q292,184 287.1,188.9L256.9,219.1Q252,224 247.1,219.1L216.9,188.9Q212,184 216.9,179.1Z"/></g>
+                <g ><path fill="#FFFFFF" d="M348.612 126.9 369.948 150.0H357.012L339.876 130.09199999999998V150.0H330.3V87.84H339.876V123.96L356.676 103.716H369.948Z M395.484 102.96Q400.944 102.96 405.01800000000003 105.102Q409.092 107.244 411.528 110.436V103.716H421.188V150.0H411.528V143.112Q409.092 146.388 404.892 148.572Q400.692 150.756 395.31600000000003 150.756Q389.352 150.756 384.39599999999996 147.69Q379.44 144.624 376.54200000000003 139.122Q373.644 133.62 373.644 126.648Q373.644 119.676 376.54200000000003 114.30000000000001Q379.44 108.924 384.438 105.94200000000001Q389.436 102.96 395.484 102.96ZM397.5 111.276Q393.804 111.276 390.61199999999997 113.082Q387.42 114.888 385.446 118.374Q383.472 121.86 383.472 126.648Q383.472 131.436 385.446 135.048Q387.42 138.66 390.654 140.55Q393.888 142.44 397.5 142.44Q401.196 142.44 404.38800000000003 140.59199999999998Q407.58 138.744 409.554 135.17399999999998Q411.528 131.60399999999998 411.528 126.816Q411.528 122.02799999999999 409.554 118.5Q407.58 114.97200000000001 404.38800000000003 113.124Q401.196 111.276 397.5 111.276Z M476.124 122.7V150.0H466.632V124.128Q466.632 117.912 463.524 114.594Q460.416 111.276 455.04 111.276Q449.664 111.276 446.514 114.594Q443.364 117.912 443.364 124.128V150.0H433.788V103.716H443.364V109.008Q445.716 106.15199999999999 449.37 104.55599999999998Q453.024 102.96 457.14 102.96Q462.6 102.96 466.92600000000004 105.228Q471.252 107.496 473.688 111.94800000000001Q476.124 116.4 476.124 122.7Z M506.952 102.96Q512.412 102.96 516.4860000000001 105.102Q520.5600000000001 107.244 522.996 110.436V103.716H532.6560000000001V150.0H522.996V143.112Q520.5600000000001 146.388 516.36 148.572Q512.16 150.756 506.784 150.756Q500.82000000000005 150.756 495.86400000000003 147.69Q490.908 144.624 488.01 139.122Q485.112 133.62 485.112 126.648Q485.112 119.676 488.01 114.30000000000001Q490.908 108.924 495.906 105.94200000000001Q500.904 102.96 506.952 102.96ZM508.968 111.276Q505.27200000000005 111.276 502.08000000000004 113.082Q498.88800000000003 114.888 496.914 118.374Q494.94 121.86 494.94 126.648Q494.94 131.436 496.914 135.048Q498.88800000000003 138.66 502.122 140.55Q505.356 142.44 508.968 142.44Q512.664 142.44 515.856 140.59199999999998Q519.048 138.744 521.0219999999999 135.17399999999998Q522.996 131.60399999999998 522.996 126.816Q522.996 122.02799999999999 521.0219999999999 118.5Q519.048 114.97200000000001 515.856 113.124Q512.664 111.276 508.968 111.276Z"/><path fill="#4FA6CC" d="M570.96 102.96Q577.092 102.96 582.048 105.9Q587.004 108.84 589.86 114.25800000000001Q592.716 119.676 592.716 126.648Q592.716 133.62 589.86 139.122Q587.004 144.624 582.0060000000001 147.69Q577.008 150.756 570.96 150.756Q565.5840000000001 150.756 561.426 148.656Q557.268 146.556 554.832 143.28V150.0H545.256V87.84H554.832V110.604Q557.268 107.244 561.51 105.102Q565.7520000000001 102.96 570.96 102.96ZM568.86 111.276Q565.248 111.276 562.014 113.124Q558.78 114.97200000000001 556.806 118.5Q554.832 122.02799999999999 554.832 126.816Q554.832 131.60399999999998 556.806 135.17399999999998Q558.78 138.744 562.014 140.59199999999998Q565.248 142.44 568.86 142.44Q572.556 142.44 575.79 140.55Q579.024 138.66 580.998 135.048Q582.972 131.436 582.972 126.648Q582.972 121.86 580.998 118.374Q579.024 114.888 575.79 113.082Q572.556 111.276 568.86 111.276Z M620.856 102.96Q626.316 102.96 630.3900000000001 105.102Q634.464 107.244 636.9 110.436V103.716H646.5600000000001V150.0H636.9V143.112Q634.464 146.388 630.264 148.572Q626.064 150.756 620.688 150.756Q614.724 150.756 609.768 147.69Q604.812 144.624 601.914 139.122Q599.016 133.62 599.016 126.648Q599.016 119.676 601.914 114.30000000000001Q604.812 108.924 609.81 105.94200000000001Q614.808 102.96 620.856 102.96ZM622.8720000000001 111.276Q619.176 111.276 615.984 113.082Q612.792 114.888 610.818 118.374Q608.844 121.86 608.844 126.648Q608.844 131.436 610.818 135.048Q612.792 138.66 616.0260000000001 140.55Q619.26 142.44 622.8720000000001 142.44Q626.568 142.44 629.76 140.59199999999998Q632.952 138.744 634.9259999999999 135.17399999999998Q636.9 131.60399999999998 636.9 126.816Q636.9 122.02799999999999 634.9259999999999 118.5Q632.952 114.97200000000001 629.76 113.124Q626.568 111.276 622.8720000000001 111.276Z M682.596 102.96V112.872H680.16Q674.532 112.872 671.634 115.72800000000001Q668.736 118.584 668.736 125.64V150.0H659.16V103.716H668.736V110.436Q670.836 106.90799999999999 674.322 104.934Q677.808 102.96 682.596 102.96Z M733.332 103.716V150.0H723.756V144.54Q721.4879999999999 147.396 717.834 149.034Q714.18 150.672 710.064 150.672Q704.604 150.672 700.278 148.404Q695.952 146.136 693.4739999999999 141.684Q690.996 137.232 690.996 130.932V103.716H700.4879999999999V129.504Q700.4879999999999 135.72 703.596 139.038Q706.704 142.356 712.08 142.356Q717.456 142.356 720.606 139.038Q723.756 135.72 723.756 129.504V103.716Z"/></g>
+                <path fill="#B6C6DC" d="M335.52000000000004 176.176Q338.752 176.176 340.848 177.744Q342.944 179.312 343.61600000000004 182.096H340.48Q340.03200000000004 180.496 338.736 179.56799999999998Q337.44 178.64 335.52000000000004 178.64Q333.024 178.64 331.488 180.35199999999998Q329.952 182.064 329.952 185.2Q329.952 188.368 331.488 190.096Q333.024 191.824 335.52000000000004 191.824Q337.44 191.824 338.72 190.928Q340.0 190.032 340.48 188.368H343.61600000000004Q342.91200000000003 191.056 340.80000000000007 192.67200000000003Q338.68800000000005 194.288 335.52000000000004 194.288Q333.024 194.288 331.088 193.168Q329.15200000000004 192.048 328.064 190.0Q326.976 187.952 326.976 185.2Q326.976 182.48 328.064 180.44799999999998Q329.15200000000004 178.416 331.088 177.296Q333.024 176.176 335.52000000000004 176.176Z M345.95272727272726 185.2Q345.95272727272726 182.512 347.12072727272727 180.448Q348.2887272727273 178.38400000000001 350.3047272727273 177.28Q352.32072727272725 176.176 354.8167272727273 176.176Q357.3127272727273 176.176 359.3287272727273 177.28Q361.34472727272725 178.38400000000001 362.51272727272726 180.43200000000002Q363.68072727272727 182.48 363.68072727272727 185.2Q363.68072727272727 187.92 362.4807272727273 189.98399999999998Q361.2807272727273 192.048 359.2327272727273 193.168Q357.1847272727273 194.288 354.6887272727273 194.288Q352.2247272727273 194.288 350.2247272727273 193.168Q348.2247272727273 192.048 347.0887272727273 189.98399999999998Q345.95272727272726 187.92 345.95272727272726 185.2ZM360.70472727272727 185.2Q360.70472727272727 183.088 359.8727272727273 181.61599999999999Q359.0407272727273 180.144 357.6967272727273 179.424Q356.3527272727273 178.704 354.7847272727273 178.704Q353.1847272727273 178.704 351.8567272727273 179.424Q350.5287272727273 180.144 349.72872727272727 181.61599999999999Q348.92872727272726 183.088 348.92872727272726 185.2Q348.92872727272726 187.344 349.7127272727273 188.816Q350.4967272727273 190.288 351.8087272727273 191.008Q353.12072727272727 191.728 354.6887272727273 191.728Q356.2567272727273 191.728 357.63272727272727 190.99200000000002Q359.0087272727273 190.256 359.8567272727273 188.784Q360.70472727272727 187.312 360.70472727272727 185.2Z M395.2654545454546 183.664V194.0H392.3854545454546V184.08Q392.3854545454546 181.456 391.0894545454546 180.064Q389.7934545454546 178.672 387.5854545454546 178.672Q385.3134545454546 178.672 383.9694545454546 180.128Q382.6254545454546 181.584 382.6254545454546 184.336V194.0H379.7454545454546V184.08Q379.7454545454546 181.456 378.4494545454546 180.064Q377.15345454545457 178.672 374.9454545454546 178.672Q372.6734545454546 178.672 371.3294545454546 180.128Q369.98545454545456 181.584 369.98545454545456 184.336V194.0H367.0734545454546V176.464H369.98545454545456V178.992Q370.8494545454546 177.61599999999999 372.3054545454546 176.88Q373.76145454545457 176.144 375.52145454545456 176.144Q377.7294545454546 176.144 379.4254545454546 177.136Q381.1214545454546 178.128 381.9534545454546 180.048Q382.68945454545457 178.192 384.38545454545454 177.168Q386.08145454545456 176.144 388.1614545454546 176.144Q390.2094545454546 176.144 391.8094545454546 176.99200000000002Q393.4094545454546 177.84 394.3374545454546 179.536Q395.2654545454546 181.232 395.2654545454546 183.664Z M427.77818181818185 183.664V194.0H424.89818181818185V184.08Q424.89818181818185 181.456 423.60218181818186 180.064Q422.30618181818187 178.672 420.09818181818184 178.672Q417.82618181818185 178.672 416.48218181818186 180.128Q415.13818181818186 181.584 415.13818181818186 184.336V194.0H412.25818181818187V184.08Q412.25818181818187 181.456 410.9621818181819 180.064Q409.6661818181818 178.672 407.45818181818186 178.672Q405.18618181818186 178.672 403.84218181818187 180.128Q402.4981818181818 181.584 402.4981818181818 184.336V194.0H399.58618181818184V176.464H402.4981818181818V178.992Q403.36218181818185 177.61599999999999 404.81818181818187 176.88Q406.27418181818183 176.144 408.0341818181818 176.144Q410.24218181818185 176.144 411.9381818181819 177.136Q413.63418181818184 178.128 414.46618181818184 180.048Q415.2021818181818 178.192 416.8981818181818 177.168Q418.5941818181818 176.144 420.67418181818186 176.144Q422.72218181818187 176.144 424.3221818181819 176.99200000000002Q425.92218181818185 177.84 426.85018181818185 179.536Q427.77818181818185 181.232 427.77818181818185 183.664Z M448.0029090909091 186.32H433.9869090909091Q434.1469090909091 188.912 435.76290909090915 190.368Q437.37890909090913 191.824 439.6829090909091 191.824Q441.5709090909091 191.824 442.8349090909091 190.94400000000002Q444.0989090909091 190.064 444.6109090909091 188.592H447.7469090909091Q447.0429090909091 191.12 444.93090909090915 192.704Q442.81890909090913 194.288 439.6829090909091 194.288Q437.1869090909091 194.288 435.2189090909091 193.168Q433.2509090909091 192.048 432.1309090909091 189.98399999999998Q431.0109090909091 187.92 431.0109090909091 185.2Q431.0109090909091 182.48 432.0989090909091 180.43200000000002Q433.1869090909091 178.38400000000001 435.1549090909091 177.28Q437.1229090909091 176.176 439.6829090909091 176.176Q442.1789090909091 176.176 444.0989090909091 177.264Q446.0189090909091 178.352 447.0589090909091 180.256Q448.0989090909091 182.16 448.0989090909091 184.56Q448.0989090909091 185.392 448.0029090909091 186.32ZM439.5549090909091 178.64Q437.3469090909091 178.64 435.7949090909091 180.048Q434.2429090909091 181.456 434.0189090909091 183.952H445.0909090909091Q445.0909090909091 182.288 444.35490909090913 181.08800000000002Q443.6189090909091 179.888 442.35490909090913 179.264Q441.0909090909091 178.64 439.5549090909091 178.64Z M460.0676363636364 176.144V179.152H459.29963636363635Q454.40363636363634 179.152 454.40363636363634 184.464V194.0H451.49163636363636V176.464H454.40363636363634V179.312Q455.17163636363637 177.808 456.59563636363634 176.976Q458.0196363636364 176.144 460.0676363636364 176.144Z M470.43636363636364 176.176Q473.6683636363636 176.176 475.7643636363636 177.744Q477.8603636363636 179.312 478.53236363636364 182.096H475.3963636363636Q474.94836363636364 180.496 473.6523636363636 179.56799999999998Q472.3563636363636 178.64 470.43636363636364 178.64Q467.9403636363636 178.64 466.4043636363636 180.35199999999998Q464.8683636363636 182.064 464.8683636363636 185.2Q464.8683636363636 188.368 466.4043636363636 190.096Q467.9403636363636 191.824 470.43636363636364 191.824Q472.3563636363636 191.824 473.6363636363636 190.928Q474.9163636363636 190.032 475.3963636363636 188.368H478.53236363636364Q477.82836363636363 191.056 475.71636363636367 192.67200000000003Q473.60436363636364 194.288 470.43636363636364 194.288Q467.9403636363636 194.288 466.0043636363636 193.168Q464.06836363636364 192.048 462.9803636363636 190.0Q461.8923636363636 187.952 461.8923636363636 185.2Q461.8923636363636 182.48 462.9803636363636 180.44799999999998Q464.06836363636364 178.416 466.0043636363636 177.296Q467.9403636363636 176.176 470.43636363636364 176.176Z M497.8610909090909 186.32H483.84509090909086Q484.0050909090909 188.912 485.62109090909087 190.368Q487.23709090909085 191.824 489.5410909090909 191.824Q491.42909090909086 191.824 492.69309090909087 190.94400000000002Q493.9570909090909 190.064 494.4690909090909 188.592H497.6050909090909Q496.9010909090909 191.12 494.7890909090909 192.704Q492.6770909090909 194.288 489.5410909090909 194.288Q487.0450909090909 194.288 485.0770909090909 193.168Q483.10909090909087 192.048 481.98909090909086 189.98399999999998Q480.86909090909086 187.92 480.86909090909086 185.2Q480.86909090909086 182.48 481.9570909090909 180.43200000000002Q483.0450909090909 178.38400000000001 485.0130909090909 177.28Q486.9810909090909 176.176 489.5410909090909 176.176Q492.03709090909086 176.176 493.9570909090909 177.264Q495.8770909090909 178.352 496.9170909090909 180.256Q497.9570909090909 182.16 497.9570909090909 184.56Q497.9570909090909 185.392 497.8610909090909 186.32ZM489.4130909090909 178.64Q487.20509090909087 178.64 485.6530909090909 180.048Q484.1010909090909 181.456 483.8770909090909 183.952H494.9490909090909Q494.9490909090909 182.288 494.21309090909085 181.08800000000002Q493.47709090909086 179.888 492.21309090909085 179.264Q490.9490909090909 178.64 489.4130909090909 178.64Z  M523.2065454545454 179.664V176.464H526.1505454545454V194.384Q526.1505454545454 196.784 525.1265454545454 198.656Q524.1025454545454 200.528 522.1985454545454 201.584Q520.2945454545454 202.64 517.7665454545454 202.64Q514.3105454545454 202.64 512.0065454545454 201.00799999999998Q509.70254545454543 199.376 509.2865454545454 196.56H512.1665454545454Q512.6465454545454 198.16 514.1505454545454 199.136Q515.6545454545454 200.112 517.7665454545454 200.112Q520.1665454545454 200.112 521.6865454545455 198.608Q523.2065454545454 197.104 523.2065454545454 194.384V190.704Q522.3425454545454 192.24 520.6465454545454 193.264Q518.9505454545454 194.288 516.6785454545454 194.288Q514.3425454545454 194.288 512.4385454545454 193.13600000000002Q510.5345454545454 191.984 509.4465454545454 189.904Q508.3585454545454 187.824 508.3585454545454 185.168Q508.3585454545454 182.48 509.4465454545454 180.44799999999998Q510.5345454545454 178.416 512.4385454545454 177.296Q514.3425454545454 176.176 516.6785454545454 176.176Q518.9505454545454 176.176 520.6625454545454 177.168Q522.3745454545455 178.16 523.2065454545454 179.664ZM517.2545454545455 178.704Q515.6225454545454 178.704 514.2785454545453 179.472Q512.9345454545454 180.24 512.1345454545453 181.712Q511.3345454545454 183.184 511.3345454545454 185.168Q511.3345454545454 187.184 512.1345454545453 188.672Q512.9345454545454 190.16 514.2785454545453 190.94400000000002Q515.6225454545454 191.728 517.2545454545455 191.728Q518.8865454545454 191.728 520.2465454545454 190.94400000000002Q521.6065454545454 190.16 522.4065454545455 188.672Q523.2065454545454 187.184 523.2065454545454 185.2Q523.2065454545454 183.216 522.4065454545455 181.744Q521.6065454545454 180.272 520.2465454545454 179.488Q518.8865454545454 178.704 517.2545454545455 178.704Z M539.2072727272727 176.144V179.152H538.4392727272727Q533.5432727272727 179.152 533.5432727272727 184.464V194.0H530.6312727272727V176.464H533.5432727272727V179.312Q534.3112727272727 177.808 535.7352727272727 176.976Q537.1592727272727 176.144 539.2072727272727 176.144Z M541.0319999999999 185.2Q541.0319999999999 182.512 542.1999999999999 180.448Q543.3679999999999 178.38400000000001 545.384 177.28Q547.4 176.176 549.896 176.176Q552.3919999999999 176.176 554.4079999999999 177.28Q556.424 178.38400000000001 557.592 180.43200000000002Q558.76 182.48 558.76 185.2Q558.76 187.92 557.56 189.98399999999998Q556.3599999999999 192.048 554.3119999999999 193.168Q552.2639999999999 194.288 549.7679999999999 194.288Q547.304 194.288 545.304 193.168Q543.304 192.048 542.1679999999999 189.98399999999998Q541.0319999999999 187.92 541.0319999999999 185.2ZM555.784 185.2Q555.784 183.088 554.952 181.61599999999999Q554.12 180.144 552.776 179.424Q551.4319999999999 178.704 549.8639999999999 178.704Q548.2639999999999 178.704 546.9359999999999 179.424Q545.608 180.144 544.808 181.61599999999999Q544.0079999999999 183.088 544.0079999999999 185.2Q544.0079999999999 187.344 544.7919999999999 188.816Q545.5759999999999 190.288 546.8879999999999 191.008Q548.1999999999999 191.728 549.7679999999999 191.728Q551.3359999999999 191.728 552.712 190.99200000000002Q554.088 190.256 554.9359999999999 188.784Q555.784 187.312 555.784 185.2Z M585.5127272727271 176.464 580.0407272727272 194.0H577.0327272727272L572.8087272727272 180.08L568.5847272727272 194.0H565.5767272727272L560.0727272727272 176.464H563.0487272727272L567.0807272727272 191.184L571.4327272727272 176.464H574.4087272727272L578.6647272727272 191.216L582.6327272727272 176.464Z M591.4974545454544 178.864V189.2Q591.4974545454544 190.48 592.0414545454544 191.00799999999998Q592.5854545454545 191.536 593.9294545454544 191.536H596.0734545454544V194.0H593.4494545454544Q591.0174545454544 194.0 589.8014545454544 192.88Q588.5854545454545 191.76 588.5854545454545 189.2V178.864H586.3134545454544V176.464H588.5854545454545V172.048H591.4974545454544V176.464H596.0734545454544V178.864Z M614.8581818181817 183.664V194.0H611.9781818181817V184.08Q611.9781818181817 181.456 610.6661818181817 180.064Q609.3541818181817 178.672 607.0821818181817 178.672Q604.7781818181817 178.672 603.4181818181817 180.112Q602.0581818181817 181.552 602.0581818181817 184.304V194.0H599.1461818181817V170.32H602.0581818181817V178.96Q602.9221818181817 177.61599999999999 604.4421818181817 176.88Q605.9621818181816 176.144 607.8501818181817 176.144Q609.8341818181817 176.144 611.4341818181817 176.99200000000002Q613.0341818181817 177.84 613.9461818181817 179.536Q614.8581818181817 181.232 614.8581818181817 183.664Z  M636.7476363636363 176.176Q639.0836363636363 176.176 640.9876363636363 177.296Q642.8916363636363 178.416 643.9796363636362 180.44799999999998Q645.0676363636362 182.48 645.0676363636362 185.168Q645.0676363636362 187.824 643.9796363636362 189.904Q642.8916363636363 191.984 640.9876363636363 193.13600000000002Q639.0836363636363 194.288 636.7476363636363 194.288Q634.5076363636363 194.288 632.7956363636363 193.28Q631.0836363636363 192.272 630.1876363636362 190.768V202.32H627.2756363636363V176.464H630.1876363636362V179.696Q631.0516363636362 178.192 632.7636363636362 177.184Q634.4756363636362 176.176 636.7476363636363 176.176ZM636.1396363636362 178.704Q634.5396363636362 178.704 633.1796363636363 179.488Q631.8196363636363 180.272 631.0036363636362 181.76Q630.1876363636362 183.248 630.1876363636362 185.2Q630.1876363636362 187.184 631.0036363636362 188.672Q631.8196363636363 190.16 633.1796363636363 190.94400000000002Q634.5396363636362 191.728 636.1396363636362 191.728Q637.7716363636363 191.728 639.1316363636363 190.94400000000002Q640.4916363636362 190.16 641.2916363636361 188.672Q642.0916363636362 187.184 642.0916363636362 185.168Q642.0916363636362 183.184 641.2916363636361 181.712Q640.4916363636362 180.24 639.1316363636363 179.472Q637.7716363636363 178.704 636.1396363636362 178.704Z M655.6923636363636 176.176Q657.9963636363635 176.176 659.6923636363636 177.168Q661.3883636363636 178.16 662.2203636363636 179.664V176.464H665.1643636363635V194.0H662.2203636363636V190.736Q661.3563636363635 192.272 659.6443636363636 193.28Q657.9323636363636 194.288 655.6603636363635 194.288Q653.3243636363635 194.288 651.4363636363635 193.13600000000002Q649.5483636363635 191.984 648.4603636363636 189.904Q647.3723636363635 187.824 647.3723636363635 185.168Q647.3723636363635 182.48 648.4603636363636 180.44799999999998Q649.5483636363635 178.416 651.4523636363635 177.296Q653.3563636363635 176.176 655.6923636363636 176.176ZM656.2683636363636 178.704Q654.6363636363635 178.704 653.2923636363635 179.472Q651.9483636363635 180.24 651.1483636363635 181.712Q650.3483636363635 183.184 650.3483636363635 185.168Q650.3483636363635 187.184 651.1483636363635 188.672Q651.9483636363635 190.16 653.2923636363635 190.94400000000002Q654.6363636363635 191.728 656.2683636363636 191.728Q657.9003636363635 191.728 659.2603636363635 190.94400000000002Q660.6203636363635 190.16 661.4203636363636 188.672Q662.2203636363636 187.184 662.2203636363636 185.2Q662.2203636363636 183.216 661.4203636363636 181.744Q660.6203636363635 180.272 659.2603636363635 179.488Q657.9003636363635 178.704 656.2683636363636 178.704Z M678.2210909090908 176.144V179.152H677.4530909090909Q672.5570909090908 179.152 672.5570909090908 184.464V194.0H669.6450909090909V176.464H672.5570909090908V179.312Q673.3250909090908 177.808 674.7490909090908 176.976Q676.1730909090908 176.144 678.2210909090908 176.144Z M684.685818181818 178.864V189.2Q684.685818181818 190.48 685.229818181818 191.00799999999998Q685.7738181818181 191.536 687.117818181818 191.536H689.2618181818181V194.0H686.637818181818Q684.205818181818 194.0 682.989818181818 192.88Q681.7738181818181 191.76 681.7738181818181 189.2V178.864H679.5018181818181V176.464H681.7738181818181V172.048H684.685818181818V176.464H689.2618181818181V178.864Z M708.0465454545454 183.664V194.0H705.1665454545454V184.08Q705.1665454545454 181.456 703.8545454545454 180.064Q702.5425454545453 178.672 700.2705454545453 178.672Q697.9665454545453 178.672 696.6065454545453 180.112Q695.2465454545453 181.552 695.2465454545453 184.304V194.0H692.3345454545454V176.464H695.2465454545453V178.96Q696.1105454545453 177.61599999999999 697.5985454545453 176.88Q699.0865454545453 176.144 700.8785454545454 176.144Q704.0785454545453 176.144 706.0625454545453 178.07999999999998Q708.0465454545454 180.016 708.0465454545454 183.664Z M728.2712727272726 186.32H714.2552727272725Q714.4152727272726 188.912 716.0312727272726 190.368Q717.6472727272726 191.824 719.9512727272726 191.824Q721.8392727272726 191.824 723.1032727272726 190.94400000000002Q724.3672727272726 190.064 724.8792727272726 188.592H728.0152727272725Q727.3112727272726 191.12 725.1992727272725 192.704Q723.0872727272725 194.288 719.9512727272726 194.288Q717.4552727272726 194.288 715.4872727272725 193.168Q713.5192727272726 192.048 712.3992727272725 189.98399999999998Q711.2792727272725 187.92 711.2792727272725 185.2Q711.2792727272725 182.48 712.3672727272726 180.43200000000002Q713.4552727272726 178.38400000000001 715.4232727272727 177.28Q717.3912727272726 176.176 719.9512727272726 176.176Q722.4472727272725 176.176 724.3672727272726 177.264Q726.2872727272726 178.352 727.3272727272727 180.256Q728.3672727272726 182.16 728.3672727272726 184.56Q728.3672727272726 185.392 728.2712727272726 186.32ZM719.8232727272725 178.64Q717.6152727272726 178.64 716.0632727272725 180.048Q714.5112727272725 181.456 714.2872727272726 183.952H725.3592727272726Q725.3592727272726 182.288 724.6232727272726 181.08800000000002Q723.8872727272726 179.888 722.6232727272726 179.264Q721.3592727272726 178.64 719.8232727272725 178.64Z M740.3359999999998 176.144V179.152H739.5679999999999Q734.6719999999998 179.152 734.6719999999998 184.464V194.0H731.7599999999999V176.464H734.6719999999998V179.312Q735.4399999999998 177.808 736.8639999999998 176.976Q738.2879999999998 176.144 740.3359999999998 176.144Z"/>
+              </svg>
+            </a>
+            <p class="footer-tagline">
+              Mitra pertumbuhan e-commerce D2C yang membantu bisnis lokal dan ritel Indonesia membangun aset penjualan mandiri, efisien, dan berdaulat data.
+            </p>
+            <div class="footer-origin">BUILD • EXECUTE • ENABLE | Malang, Jawa Timur</div>
+          </div>
+
+          <div>
+            <div class="footer-col-title">Kontak</div>
+            <ul class="footer-list">
+              <li><a href="mailto:kontak@kanabaru.com">kontak@kanabaru.com</a></li>
+              <li><a href="mailto:halo@kanabaru.com">halo@kanabaru.com</a></li>
+              <li><a href="https://wa.me/6285335862929" target="_blank" rel="noopener noreferrer">+62 853-3586-2929 (WhatsApp)</a></li>
+              <li><span>Malang, Jawa Timur, Indonesia</span></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="footer-col-title">Tautan</div>
+            <ul class="footer-list">
+              <li><a href="#beranda">Beranda</a></li>
+              <li><a href="#layanan">Layanan</a></li>
+              <li><a href="#portofolio">Portofolio</a></li>
+              <li><a href="#cara-kerja">Cara Kerja</a></li>
+              <li><a href="#tentang">Tentang</a></li>
+              <li><a href="#audit">Audit Gratis</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 Kanabaru • Commerce Growth Partner. Seluruh hak cipta dilindungi.</span>
+          <div class="footer-legal">
+            <a href="#audit">Kebijakan Privasi</a>
+            <a href="#audit">Syarat &amp; Ketentuan</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ========================================================================
+       MINIMAL VANILLA JS (MOBILE MENU, D2C SAVINGS SIMULATOR, AUDIT FORM WA)
+       ======================================================================== -->
+  <script>
+    (function () {
+      // 1. Mobile Navigation Drawer
+      var menuBtn = document.getElementById('mobileMenuBtn');
+      var drawer = document.getElementById('mobileDrawer');
+      if (menuBtn && drawer) {
+        menuBtn.addEventListener('click', function () {
+          var isOpen = drawer.classList.toggle('is-open');
+          menuBtn.setAttribute('aria-expanded', String(isOpen));
+        });
+        drawer.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            drawer.classList.remove('is-open');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // 2. Interactive D2C Commission Savings Simulator (Avg 10% Marketplace Take Rate)
+      var slider = document.getElementById('omzetSlider');
+      var omzetDisplay = document.getElementById('omzetDisplay');
+      var savingDisplay = document.getElementById('savingDisplay');
+      var presetBtns = document.querySelectorAll('.sim-preset-btn');
+
+      function formatIDR(millions) {
+        var amount = millions * 1000000;
+        return 'Rp ' + amount.toLocaleString('id-ID');
+      }
+
+      function updateSimulator(valMillions) {
+        var omzetM = Number(valMillions);
+        var savingM = Math.round(omzetM * 0.10 * 10) / 10;
+        omzetDisplay.textContent = formatIDR(omzetM);
+        savingDisplay.textContent = formatIDR(savingM) + ' / bln';
+        presetBtns.forEach(function (btn) {
+          btn.classList.toggle('is-active', Number(btn.getAttribute('data-val')) === omzetM);
+        });
+      }
+
+      if (slider) {
+        slider.addEventListener('input', function (e) {
+          updateSimulator(e.target.value);
+        });
+        presetBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var val = btn.getAttribute('data-val');
+            slider.value = val;
+            updateSimulator(val);
+          });
+        });
+      }
+
+      // 3. Consultative Business Audit Form -> Pre-filled WhatsApp Consultation
+      var auditForm = document.getElementById('auditForm');
+      if (auditForm) {
+        auditForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = document.getElementById('clientName').value.trim();
+          var brand = document.getElementById('brandName').value.trim();
+          var type = document.getElementById('businessType').value;
+          var wa = document.getElementById('whatsappNum').value.trim();
+          var link = document.getElementById('storeLink').value.trim() || '-';
+
+          var message =
+            'Halo Tim Kanabaru, saya ingin klaim sesi *Audit Bisnis & Website D2C Gratis*.\n\n' +
+            '• Nama: ' + name + '\n' +
+            '• Brand/Toko: ' + brand + '\n' +
+            '• Kategori: ' + type + '\n' +
+            '• WhatsApp: ' + wa + '\n' +
+            '• Link Toko/IG/Maps: ' + link;
+
+          var waUrl = 'https://wa.me/6285335862929?text=' + encodeURIComponent(message);
+          window.open(waUrl, '_blank', 'noopener,noreferrer');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
