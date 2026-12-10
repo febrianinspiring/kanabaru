@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kanabaru | Commerce Growth Partner &amp; Agensi Website E-Commerce D2C</title>
-  <meta name="description" content="Bebas komisi marketplace 8-12%+, miliki toko online D2C mandiri. Kanabaru membangun, mengeksekusi, dan mendampingi website e-commerce untuk seller marketplace dan bisnis ritel offline." />
+  <title>Kanabaru | Jasa Pembuatan &amp; Kelola Toko Online Sendiri</title>
+  <meta name="description" content="Bebas potongan komisi marketplace, punya website toko online sendiri. Kanabaru membantu penjual online dan pemilik toko fisik membangun serta mengelola toko online resmi yang siap terima pesanan." />
   <link rel="icon" type="image/png" href="kanabaru_icon_full.png" />
 
-  <!-- Official Typography: Poppins (Display, UI, Headings) & IBM Plex Sans/Mono (Editorial & Data) -->
+  <!-- Official Brand Typography: Poppins & IBM Plex Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <style>
     /* ==========================================================================
@@ -30,38 +30,33 @@
       --text-ink: #0B1B34;
       --text-slate: #5B6B8C;
 
-      /* 10% Brand Accents (Aqua reserved for graphics/highlights, never small text on white) */
+      /* 10% Brand Accents (Never use Aqua for small text on white per Slide 11) */
       --brand-cyan: #4FA6CC;
       --brand-aqua: #7CCBCB;
 
-      /* Secondary Dark (Strictly Footer & Closing CTA Only per Slide 11) */
+      /* Secondary Dark (Footer & Closing CTA Only) */
       --bg-midnight: #061528;
       --bg-midnight-card: #0D223D;
 
-      /* Semantic Status Colors */
+      /* Semantic Colors */
       --status-success: #10B981;
-      --status-success-bg: #ECFDF5;
-      --status-warning: #F59E0B;
       --status-error: #EF4444;
-      --status-error-bg: #FEF2F2;
 
-      /* Typography System */
+      /* Typography */
       --font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      --font-body: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-      /* Layout & Radii (Slide 14 UI Kit: 8px button radius, subtle surface elevation) */
-      --container-max: 1160px;
+      /* Spacing & Radii */
+      --container-max: 1120px;
       --radius-btn: 8px;
       --radius-card: 12px;
       --radius-lg: 16px;
       --shadow-xs: 0 1px 2px rgba(11, 27, 52, 0.04);
-      --shadow-card: 0 8px 24px -6px rgba(11, 27, 52, 0.06), 0 2px 6px -1px rgba(11, 27, 52, 0.03);
-      --shadow-elevated: 0 16px 36px -8px rgba(52, 69, 154, 0.12), 0 4px 12px -2px rgba(11, 27, 52, 0.05);
+      --shadow-card: 0 6px 20px -6px rgba(11, 27, 52, 0.06), 0 2px 6px -1px rgba(11, 27, 52, 0.03);
     }
 
     /* ==========================================================================
-       2. RESET & BASE ERGONOMICS (SINGLE-VIEWPORT READABILITY)
+       2. RESET & BASE
        ========================================================================== */
     *, *::before, *::after {
       box-sizing: border-box;
@@ -77,7 +72,7 @@
     body {
       font-family: var(--font-sans);
       font-size: 15px;
-      line-height: 1.6;
+      line-height: 1.55;
       color: var(--text-ink);
       background-color: var(--bg-surface);
       overflow-x: hidden;
@@ -99,7 +94,6 @@
       font-size: inherit;
     }
 
-    /* Strict Left-Align Rule for All Paragraphs (Slide 12) */
     p {
       text-align: left;
     }
@@ -116,9 +110,8 @@
       padding: 0 24px;
     }
 
-    /* Compact section rhythm so each section's full message fits inside 1 screen */
     .section {
-      padding: 60px 0;
+      padding: 52px 0;
       position: relative;
     }
 
@@ -128,7 +121,7 @@
       border-bottom: 1px solid var(--border-soft);
     }
 
-    /* Typography Helpers */
+    /* Section Headers */
     .eyebrow {
       display: inline-flex;
       align-items: center;
@@ -136,10 +129,10 @@
       font-family: var(--font-mono);
       font-size: 12px;
       font-weight: 600;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
       color: var(--brand-navy);
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .three-diamonds {
@@ -161,18 +154,17 @@
     .diamond-dot--aqua { background-color: var(--brand-aqua); }
 
     .section-head {
-      max-width: 680px;
-      margin-bottom: 32px;
+      max-width: 640px;
+      margin-bottom: 26px;
     }
 
     .section-title {
-      font-family: var(--font-sans);
       font-weight: 600;
-      font-size: clamp(1.5rem, 2.4vw, 2.05rem);
+      font-size: clamp(1.45rem, 2.3vw, 1.95rem);
       line-height: 1.24;
       letter-spacing: -0.02em;
       color: var(--text-ink);
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .section-title .accent {
@@ -184,109 +176,59 @@
     }
 
     .section-subtitle {
-      font-size: 15px;
-      line-height: 1.6;
+      font-size: 14.5px;
+      line-height: 1.55;
       color: var(--text-slate);
-      max-width: 62ch;
     }
 
     .section-divider {
-      width: 48px;
+      width: 44px;
       height: 3px;
       border-radius: 2px;
       background: linear-gradient(90deg, var(--brand-navy) 0%, var(--brand-cyan) 100%);
-      margin-top: 14px;
+      margin-top: 12px;
     }
 
     /* ==========================================================================
-       3. BUTTONS & BADGES (SLIDE 14 DIGITAL UI KIT - 8PX RADIUS)
+       3. BUTTONS (SINGLE CLEAR CONVERSION ACTION, 8PX RADIUS)
        ========================================================================== */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      min-height: 44px;
-      padding: 10px 20px;
+      min-height: 46px;
+      padding: 11px 22px;
       border-radius: var(--radius-btn);
-      font-family: var(--font-sans);
       font-size: 14.5px;
       font-weight: 600;
       line-height: 1.2;
       cursor: pointer;
       border: 1.5px solid transparent;
-      transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+      transition: background-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
       white-space: nowrap;
     }
 
     .btn--primary {
       background-color: var(--brand-navy);
       color: #FFFFFF;
-      box-shadow: 0 4px 12px rgba(52, 69, 154, 0.2);
+      box-shadow: 0 4px 12px rgba(52, 69, 154, 0.18);
     }
 
     .btn--primary:hover {
       background-color: var(--brand-navy-hover);
       transform: translateY(-1px);
-      box-shadow: 0 6px 16px rgba(52, 69, 154, 0.26);
-    }
-
-    .btn--secondary {
-      background-color: var(--bg-surface);
-      color: var(--brand-navy);
-      border-color: var(--brand-navy);
-    }
-
-    .btn--secondary:hover {
-      background-color: var(--bg-ice);
-    }
-
-    .btn--ghost-light {
-      background-color: rgba(255, 255, 255, 0.08);
-      color: #FFFFFF;
-      border-color: rgba(220, 230, 242, 0.28);
-    }
-
-    .btn--ghost-light:hover {
-      background-color: rgba(255, 255, 255, 0.14);
-      border-color: rgba(255, 255, 255, 0.5);
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      font-weight: 600;
-      line-height: 1.3;
-    }
-
-    .badge--dfy {
-      background-color: #E8EEF9;
-      color: var(--brand-navy);
-    }
-
-    .badge--dwy {
-      background-color: #E3F5F8;
-      color: #165B75;
-    }
-
-    .badge--capi {
-      background-color: var(--status-success-bg);
-      color: #065F46;
+      box-shadow: 0 6px 16px rgba(52, 69, 154, 0.24);
     }
 
     /* ==========================================================================
-       4. HEADER / NAVBAR (STICKY LIGHT SURFACE)
+       4. HEADER / NAVBAR
        ========================================================================== */
     .site-header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background-color: rgba(255, 255, 255, 0.94);
+      background-color: rgba(255, 255, 255, 0.95);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border-soft);
     }
@@ -295,7 +237,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 68px;
+      height: 66px;
       gap: 20px;
     }
 
@@ -306,7 +248,7 @@
     }
 
     .brand-logo svg {
-      width: 172px;
+      width: 170px;
       height: auto;
     }
 
@@ -323,23 +265,10 @@
       color: var(--text-slate);
       padding: 8px 2px;
       transition: color 160ms ease;
-      position: relative;
     }
 
-    .nav-links a:hover,
-    .nav-links a.is-active {
+    .nav-links a:hover {
       color: var(--brand-navy);
-    }
-
-    .nav-links a.is-active::after {
-      content: '';
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      height: 2px;
-      border-radius: 2px;
-      background-color: var(--brand-navy);
     }
 
     .nav-actions {
@@ -365,7 +294,7 @@
       display: none;
       border-top: 1px solid var(--border-soft);
       background-color: var(--bg-surface);
-      padding: 16px 24px 20px;
+      padding: 14px 20px 18px;
     }
 
     .mobile-drawer.is-open {
@@ -376,8 +305,7 @@
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 4px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .mobile-drawer a {
@@ -391,34 +319,19 @@
     }
 
     /* ==========================================================================
-       5. HERO SECTION (1-VIEWPORT FIT + NODE NETWORK + LIVE SAVINGS SIMULATOR)
+       5. HERO SECTION (ULTRA-CLEAN, SKIMMABLE BULLETS, NO SIMULATOR BLOAT)
        ========================================================================== */
     .hero {
       position: relative;
       padding: 44px 0 52px;
-      background:
-        radial-gradient(circle at 82% 24%, rgba(79, 166, 204, 0.10) 0%, rgba(244, 247, 251, 0) 52%),
-        linear-gradient(180deg, #FFFFFF 0%, #F7FAFD 100%);
+      background: linear-gradient(180deg, #FFFFFF 0%, #F7FAFD 100%);
       overflow: hidden;
     }
 
-    /* Subtle Constellation Node Network Supergraphic (Slide 14 & Current Site DNA) */
-    .hero-network-bg {
-      position: absolute;
-      top: 0;
-      right: 0;
-      width: 58%;
-      height: 100%;
-      pointer-events: none;
-      opacity: 0.85;
-    }
-
     .hero-grid {
-      position: relative;
-      z-index: 1;
       display: grid;
-      grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
-      gap: 40px;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 36px;
       align-items: center;
     }
 
@@ -435,13 +348,12 @@
     }
 
     .hero-title {
-      font-family: var(--font-sans);
       font-weight: 600;
-      font-size: clamp(1.85rem, 3.25vw, 2.75rem);
+      font-size: clamp(1.85rem, 3.2vw, 2.65rem);
       line-height: 1.18;
       letter-spacing: -0.025em;
       color: var(--text-ink);
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .hero-title .brand-highlight {
@@ -454,244 +366,77 @@
 
     .hero-lead {
       font-size: 15.5px;
-      line-height: 1.62;
+      line-height: 1.55;
       color: var(--text-slate);
-      margin-bottom: 22px;
-      max-width: 56ch;
+      margin-bottom: 16px;
+      max-width: 52ch;
     }
 
-    .hero-lead strong {
+    .hero-points {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-bottom: 24px;
+    }
+
+    .hero-points li {
+      position: relative;
+      padding-left: 26px;
+      font-size: 14.5px;
+      line-height: 1.48;
       color: var(--text-ink);
-      font-weight: 600;
     }
 
-    .hero-ctas {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 22px;
-    }
-
-    .hero-segments {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px 18px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border-soft);
-      font-size: 13px;
-      color: var(--text-slate);
-    }
-
-    .hero-segment-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      font-weight: 500;
-    }
-
-    .hero-segment-check {
+    .hero-points li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      top: 1px;
       width: 18px;
       height: 18px;
       border-radius: 50%;
       background-color: #E8EEF9;
       color: var(--brand-navy);
+      font-size: 11px;
+      font-weight: 700;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 11px;
-      font-weight: 700;
-      flex-shrink: 0;
     }
 
-    /* Right Hero Column: Official Slide 14 KPI Cards + Interactive Commission Simulator */
-    .hero-panel {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .kpi-pair {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-    }
-
-    .kpi-card {
-      background-color: var(--bg-surface);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-card);
-      padding: 16px 18px;
-      box-shadow: var(--shadow-card);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .kpi-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 3.5px;
-      background-color: var(--brand-navy);
-    }
-
-    .kpi-card--cyan::before {
-      background-color: var(--brand-cyan);
-    }
-
-    .kpi-label {
-      font-size: 12.5px;
-      font-weight: 500;
-      color: var(--text-slate);
-      margin-bottom: 4px;
-    }
-
-    .kpi-value {
-      font-family: var(--font-sans);
-      font-size: 26px;
-      font-weight: 700;
-      line-height: 1.15;
-      color: var(--text-ink);
-      letter-spacing: -0.02em;
-      margin-bottom: 3px;
-    }
-
-    .kpi-meta {
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      color: var(--brand-navy);
-      font-weight: 500;
-    }
-
-    .simulator-card {
-      background-color: var(--bg-surface);
-      border: 1.5px solid #BFD2EA;
-      border-radius: var(--radius-card);
-      padding: 18px 20px;
-      box-shadow: var(--shadow-elevated);
-    }
-
-    .simulator-top {
+    .hero-cta-row {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 12px;
+      flex-wrap: wrap;
+      gap: 14px;
     }
 
-    .simulator-tag {
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      font-weight: 600;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--brand-navy);
-    }
-
-    .simulator-control {
-      margin-bottom: 14px;
-    }
-
-    .simulator-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
+    .hero-cta-note {
       font-size: 13px;
       color: var(--text-slate);
-      margin-bottom: 6px;
     }
 
-    .simulator-row strong {
-      font-family: var(--font-mono);
-      font-size: 14px;
-      color: var(--text-ink);
-      font-weight: 600;
-    }
-
-    .sim-slider {
-      width: 100%;
-      accent-color: var(--brand-navy);
-      cursor: pointer;
-      height: 6px;
-    }
-
-    .sim-presets {
-      display: flex;
-      gap: 6px;
-      margin-top: 8px;
-      flex-wrap: wrap;
-    }
-
-    .sim-preset-btn {
-      padding: 4px 9px;
-      border-radius: 6px;
-      border: 1px solid var(--border-soft);
-      background-color: var(--bg-ice);
-      color: var(--text-slate);
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 150ms ease;
-    }
-
-    .sim-preset-btn:hover,
-    .sim-preset-btn.is-active {
-      background-color: var(--brand-navy);
-      border-color: var(--brand-navy);
-      color: #FFFFFF;
-    }
-
-    .simulator-result {
-      background-color: var(--bg-ice);
-      border: 1px solid var(--border-soft);
-      border-radius: 9px;
-      padding: 12px 14px;
+    /* Clean Desktop Visual (Original Kanabaru Node Network + 3 Store Icons, Light Theme) */
+    .hero-visual {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+      justify-content: center;
     }
 
-    .sim-saving-amount {
-      font-family: var(--font-sans);
-      font-size: 21px;
-      font-weight: 700;
-      color: var(--brand-navy);
-      line-height: 1.2;
-      letter-spacing: -0.01em;
-    }
-
-    .sim-saving-caption {
-      font-size: 12px;
-      color: var(--text-slate);
-      margin-top: 2px;
-    }
-
-    .sim-mini-cta {
-      padding: 8px 13px;
-      min-height: 36px;
-      font-size: 12.5px;
-      border-radius: 7px;
-      background-color: var(--brand-navy);
-      color: #FFFFFF;
-      font-weight: 600;
-      flex-shrink: 0;
-      transition: background-color 150ms ease;
-    }
-
-    .sim-mini-cta:hover {
-      background-color: var(--brand-navy-hover);
+    .hero-visual svg {
+      width: 100%;
+      max-width: 430px;
+      height: auto;
     }
 
     /* ==========================================================================
-       6. SECTION 2: PROBLEM & DUAL TARGET MARKET (DIAMOND MOTIF + 2 SEGMENTS)
+       6. SECTION 2: MASALAH & SOLUSI (DIAMOND GRAPHIC + BULLET POINTS)
        ========================================================================== */
     .problem-grid {
       display: grid;
-      grid-template-columns: 0.78fr 1.22fr;
-      gap: 44px;
+      grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+      gap: 40px;
       align-items: center;
     }
 
@@ -699,7 +444,7 @@
       background-color: var(--bg-surface);
       border: 1px solid var(--border-soft);
       border-radius: var(--radius-lg);
-      padding: 28px 24px;
+      padding: 24px 20px;
       box-shadow: var(--shadow-card);
       display: flex;
       flex-direction: column;
@@ -708,8 +453,8 @@
 
     .diamond-svg-wrap {
       width: 100%;
-      max-width: 250px;
-      margin: 0 auto 14px;
+      max-width: 220px;
+      margin: 0 auto 12px;
     }
 
     .channel-harmony-note {
@@ -717,13 +462,10 @@
       background-color: var(--bg-ice);
       border: 1px solid var(--border-soft);
       border-radius: 8px;
-      padding: 10px 12px;
+      padding: 9px 12px;
       font-size: 12.5px;
       color: var(--text-slate);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
+      text-align: center;
     }
 
     .channel-harmony-note strong {
@@ -735,7 +477,7 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 14px;
-      margin-top: 20px;
+      margin-top: 18px;
     }
 
     .segment-card {
@@ -743,7 +485,7 @@
       border: 1px solid var(--border-soft);
       border-left: 4px solid var(--brand-navy);
       border-radius: 10px;
-      padding: 16px 18px;
+      padding: 16px;
       box-shadow: var(--shadow-xs);
     }
 
@@ -751,117 +493,42 @@
       border-left-color: var(--brand-cyan);
     }
 
-    .segment-tag {
-      font-family: var(--font-mono);
-      font-size: 11px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--brand-navy);
-      margin-bottom: 4px;
-    }
-
-    .segment-card--retail .segment-tag {
-      color: #1B6B93;
-    }
-
     .segment-card h3 {
-      font-size: 15.5px;
+      font-size: 15px;
       font-weight: 600;
       color: var(--text-ink);
-      margin-bottom: 6px;
+      margin-bottom: 10px;
     }
 
-    .segment-card p {
+    .clean-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .clean-bullets li {
+      position: relative;
+      padding-left: 15px;
       font-size: 13.5px;
-      line-height: 1.55;
+      line-height: 1.48;
       color: var(--text-slate);
     }
 
-    /* ==========================================================================
-       7. SECTION 3: STATEMENT BANNER & TRUST-FIRST STRUCTURED FLOW
-       ========================================================================== */
-    .statement-wrap {
-      padding: 36px 0 12px;
-    }
-
-    .statement-banner {
-      position: relative;
-      background: linear-gradient(135deg, #162556 0%, var(--brand-navy) 58%, #2E68AD 100%);
-      border-radius: var(--radius-lg);
-      padding: 34px 36px;
-      color: #FFFFFF;
-      overflow: hidden;
-      box-shadow: var(--shadow-elevated);
-    }
-
-    .statement-waves {
+    .clean-bullets li::before {
+      content: '';
       position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      opacity: 0.22;
-    }
-
-    .statement-content {
-      position: relative;
-      z-index: 1;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 18px;
-    }
-
-    .statement-quote {
-      font-family: var(--font-sans);
-      font-size: clamp(1.2rem, 2.05vw, 1.6rem);
-      font-weight: 600;
-      line-height: 1.38;
-      text-align: center;
-      max-width: 780px;
-      letter-spacing: -0.015em;
-    }
-
-    .statement-quote span {
-      color: #9EE6EA;
-    }
-
-    .ecosystem-flow {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-
-    .flow-step {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background-color: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      border-radius: 999px;
-      padding: 5px 13px;
-      font-size: 12.5px;
-      font-weight: 500;
-      color: #F4F7FB;
-    }
-
-    .flow-step code {
-      font-family: var(--font-mono);
-      font-size: 11px;
-      color: #9EE6EA;
-      font-weight: 600;
-    }
-
-    .flow-arrow {
-      color: rgba(255, 255, 255, 0.55);
-      font-size: 13px;
+      left: 0;
+      top: 7px;
+      width: 6px;
+      height: 6px;
+      border-radius: 1px;
+      transform: rotate(45deg);
+      background-color: var(--brand-blue);
     }
 
     /* ==========================================================================
-       8. SECTION 4: KENAPA WEBSITE D2C SEPI (2x2 CONNECTED DIAGNOSTIC GRID)
+       7. SECTION 3: KENAPA WEBSITE TOKO ONLINE SEPI? (2x2 CONCISE GRID)
        ========================================================================== */
     .pitfalls-grid {
       display: grid;
@@ -874,10 +541,9 @@
     }
 
     .pitfall-item {
-      padding: 24px 28px;
+      padding: 20px 24px;
       border-bottom: 1px solid var(--border-soft);
       border-right: 1px solid var(--border-soft);
-      transition: background-color 180ms ease;
     }
 
     .pitfall-item:nth-child(2n) {
@@ -888,20 +554,16 @@
       border-bottom: none;
     }
 
-    .pitfall-item:hover {
-      background-color: #FAFBFD;
-    }
-
     .pitfall-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 12px;
+      margin-bottom: 8px;
     }
 
     .pitfall-diamond {
-      width: 9px;
-      height: 9px;
+      width: 8px;
+      height: 8px;
       transform: rotate(45deg);
       background-color: var(--brand-blue);
       border-radius: 1.5px;
@@ -909,39 +571,38 @@
 
     .pitfall-num {
       font-family: var(--font-mono);
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 600;
       color: var(--text-slate);
     }
 
     .pitfall-item h3 {
-      font-size: 16.5px;
+      font-size: 15.5px;
       font-weight: 600;
       color: var(--text-ink);
-      margin-bottom: 6px;
+      margin-bottom: 4px;
     }
 
     .pitfall-item p {
-      font-size: 14px;
-      line-height: 1.58;
+      font-size: 13.5px;
+      line-height: 1.5;
       color: var(--text-slate);
     }
 
     /* ==========================================================================
-       9. SECTION 5: DARI STRATEGI SAMPAI OPERASIONAL (3 PILAR + 4 FUNGSI UTAMA)
+       8. SECTION 4: LAYANAN KAMI (3 PILAR BAHASA PEDAGANG, POIN SINGKAT)
        ========================================================================== */
     .pillars-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      margin-bottom: 18px;
+      gap: 16px;
     }
 
     .pillar-card {
       background-color: var(--bg-surface);
       border: 1px solid var(--border-soft);
       border-radius: var(--radius-card);
-      padding: 22px 22px 20px;
+      padding: 20px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -968,36 +629,30 @@
       background-color: var(--brand-cyan);
     }
 
-    .pillar-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
+    .pillar-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--brand-navy);
+      background-color: var(--bg-ice);
+      border: 1px solid var(--border-soft);
+      border-radius: 6px;
+      padding: 3px 9px;
       margin-bottom: 12px;
     }
-
-    .pillar-code {
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      font-weight: 600;
-      letter-spacing: 0.05em;
-      color: var(--brand-navy);
-    }
-
-    .pillar-card--execute .pillar-code { color: var(--brand-blue); }
-    .pillar-card--enable .pillar-code { color: #196D8C; }
 
     .pillar-title-row {
       display: flex;
       align-items: center;
-      gap: 12px;
-      margin-bottom: 10px;
+      gap: 10px;
+      margin-bottom: 12px;
     }
 
     .pillar-icon {
-      width: 38px;
-      height: 38px;
-      border-radius: 9px;
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
       background-color: var(--bg-ice);
       border: 1px solid var(--border-soft);
       display: inline-flex;
@@ -1008,25 +663,17 @@
     }
 
     .pillar-card h3 {
-      font-size: 17px;
+      font-size: 16.5px;
       font-weight: 600;
-      line-height: 1.3;
+      line-height: 1.28;
       color: var(--text-ink);
-    }
-
-    .pillar-desc {
-      font-size: 13.5px;
-      line-height: 1.55;
-      color: var(--text-slate);
-      margin-bottom: 12px;
     }
 
     .pillar-list {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 7px;
-      margin-bottom: 16px;
+      gap: 8px;
       padding-top: 12px;
       border-top: 1px solid var(--bg-ice);
     }
@@ -1035,7 +682,7 @@
       position: relative;
       padding-left: 16px;
       font-size: 13.5px;
-      line-height: 1.5;
+      line-height: 1.48;
       color: var(--text-ink);
     }
 
@@ -1051,60 +698,13 @@
       background-color: var(--brand-blue);
     }
 
-    .pillar-foot {
-      background-color: var(--bg-ice);
-      border-radius: 8px;
-      padding: 9px 12px;
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--brand-navy);
-      text-align: center;
-    }
-
-    /* Tech Integration Strip */
-    .tech-strip {
-      background-color: var(--bg-surface);
-      border: 1px solid var(--border-soft);
-      border-radius: 10px;
-      padding: 12px 18px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px 16px;
-    }
-
-    .tech-strip-label {
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      font-weight: 600;
-      text-transform: uppercase;
-      color: var(--text-slate);
-    }
-
-    .tech-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .tech-pill {
-      font-size: 12.5px;
-      font-weight: 500;
-      color: var(--text-ink);
-      background-color: var(--bg-ice);
-      border: 1px solid var(--border-soft);
-      border-radius: 6px;
-      padding: 4px 10px;
-    }
-
     /* ==========================================================================
-       10. SECTION 6: FEATURED WORK / PORTFOLIO (3 CLIENT CASE STUDIES)
+       9. SECTION 5: HASIL KERJA / CONTOH TOKO (3 KARTU RINGKAS)
        ========================================================================== */
     .work-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
+      gap: 18px;
     }
 
     .work-card {
@@ -1115,85 +715,60 @@
       display: flex;
       flex-direction: column;
       box-shadow: var(--shadow-card);
-      transition: transform 180ms ease, box-shadow 180ms ease;
-    }
-
-    .work-card:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-elevated);
     }
 
     .work-preview {
       background: linear-gradient(180deg, var(--bg-ice) 0%, #E8EFF8 100%);
-      padding: 14px 14px 0;
+      padding: 12px 12px 0;
       border-bottom: 1px solid var(--border-soft);
     }
 
-    .work-preview-meta {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 10px;
-    }
-
-    .work-stat-pill {
-      font-family: var(--font-mono);
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--brand-navy);
-      background-color: #FFFFFF;
-      border: 1px solid var(--border-soft);
-      border-radius: 999px;
-      padding: 3px 9px;
-    }
-
-    /* Crisp Browser Mockup Mini-UI */
     .browser-frame {
       background-color: #FFFFFF;
       border: 1px solid var(--border-strong);
       border-bottom: none;
       border-radius: 8px 8px 0 0;
       overflow: hidden;
-      height: 152px;
+      height: 138px;
       display: flex;
       flex-direction: column;
     }
 
     .browser-bar {
-      height: 22px;
+      height: 20px;
       background-color: #F8FAFC;
       border-bottom: 1px solid var(--border-soft);
       display: flex;
       align-items: center;
-      padding: 0 9px;
-      gap: 5px;
+      padding: 0 8px;
+      gap: 4px;
     }
 
     .browser-dot {
-      width: 6px;
-      height: 6px;
+      width: 5.5px;
+      height: 5.5px;
       border-radius: 50%;
       background-color: #CBD5E1;
     }
 
     .browser-url {
-      margin-left: 6px;
+      margin-left: 5px;
       font-family: var(--font-mono);
-      font-size: 9.5px;
+      font-size: 9px;
       color: var(--text-slate);
       background: #FFFFFF;
       border: 1px solid var(--border-soft);
       border-radius: 4px;
-      padding: 1px 8px;
+      padding: 1px 7px;
     }
 
     .browser-screen {
       flex: 1;
-      padding: 12px 14px;
+      padding: 10px 12px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
     }
 
     .browser-screen--sambhojo {
@@ -1215,58 +790,44 @@
       max-width: 66%;
     }
 
-    .mock-kicker {
-      font-family: var(--font-mono);
-      font-size: 9px;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      opacity: 0.85;
-      margin-bottom: 3px;
-    }
-
     .mock-headline {
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 700;
       line-height: 1.25;
-      margin-bottom: 7px;
+      margin-bottom: 6px;
     }
 
     .mock-cta {
       display: inline-block;
-      font-size: 9.5px;
+      font-size: 9px;
       font-weight: 600;
-      padding: 3px 8px;
+      padding: 3px 7px;
       border-radius: 4px;
     }
 
     .mock-card-stack {
-      width: 72px;
+      width: 66px;
       background: rgba(255, 255, 255, 0.94);
       border-radius: 6px;
-      padding: 6px;
+      padding: 5px;
       box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
-      color: var(--text-ink);
     }
 
     .mock-thumb {
-      height: 36px;
+      height: 32px;
       border-radius: 4px;
-      margin-bottom: 5px;
+      margin-bottom: 4px;
     }
 
     .mock-lines {
-      height: 4px;
+      height: 3.5px;
       border-radius: 2px;
       background: #CBD5E1;
       margin-bottom: 3px;
     }
 
     .work-body {
-      padding: 18px 20px 20px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-      justify-content: space-between;
+      padding: 16px 18px 18px;
     }
 
     .work-title-row {
@@ -1274,78 +835,51 @@
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      margin-bottom: 6px;
+      margin-bottom: 10px;
     }
 
     .work-title-row h3 {
-      font-size: 17px;
+      font-size: 16.5px;
       font-weight: 600;
       color: var(--text-ink);
     }
 
     .work-type {
-      font-family: var(--font-mono);
       font-size: 11px;
       font-weight: 600;
-      color: var(--brand-blue);
+      color: var(--brand-navy);
       background-color: var(--bg-ice);
       padding: 2px 8px;
       border-radius: 4px;
     }
 
-    .work-summary {
-      font-size: 13.5px;
-      line-height: 1.56;
-      color: var(--text-slate);
-      margin-bottom: 14px;
-    }
-
-    .work-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 13.5px;
-      font-weight: 600;
-      color: var(--brand-navy);
-      transition: gap 160ms ease, color 160ms ease;
-    }
-
-    .work-link:hover {
-      color: var(--brand-blue);
-      gap: 9px;
-    }
-
     /* ==========================================================================
-       11. SECTION 7: 4-STEP WORKFLOW (ASSESS • BUILD • EXECUTE • ENABLE IN 1 VIEW)
+       10. SECTION 6: 4 LANGKAH MUDAH (RINGKAS & JELAS)
        ========================================================================== */
     .process-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
+      gap: 14px;
     }
 
     .process-step {
       background-color: var(--bg-surface);
       border: 1px solid var(--border-soft);
       border-radius: var(--radius-card);
-      padding: 20px;
-      position: relative;
+      padding: 18px;
       box-shadow: var(--shadow-xs);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
     }
 
     .process-step-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 14px;
+      margin-bottom: 10px;
     }
 
     .process-diamond {
-      width: 12px;
-      height: 12px;
+      width: 10px;
+      height: 10px;
       transform: rotate(45deg);
       border-radius: 2px;
       background-color: var(--brand-navy);
@@ -1357,60 +891,43 @@
 
     .process-index {
       font-family: var(--font-mono);
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 600;
       color: var(--text-slate);
     }
 
     .process-step h3 {
-      font-size: 18px;
+      font-size: 16px;
       font-weight: 600;
       color: var(--text-ink);
-      margin-bottom: 4px;
-    }
-
-    .process-role {
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      font-weight: 500;
-      color: var(--brand-navy);
-      margin-bottom: 10px;
+      margin-bottom: 6px;
     }
 
     .process-step p {
       font-size: 13.5px;
-      line-height: 1.56;
+      line-height: 1.5;
       color: var(--text-slate);
-      margin-bottom: 12px;
-    }
-
-    .process-deliverable {
-      padding-top: 10px;
-      border-top: 1px dashed var(--border-soft);
-      font-size: 12px;
-      font-weight: 500;
-      color: var(--text-ink);
     }
 
     /* ==========================================================================
-       12. SECTION 8: COCOK UNTUK SIAPA (QUALIFICATION + 3-DIAMOND ARCHITECTURE)
+       11. SECTION 7: COCOK UNTUK SIAPA?
        ========================================================================== */
     .fit-layout {
       display: grid;
-      grid-template-columns: 1.28fr 0.72fr;
-      gap: 32px;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+      gap: 28px;
       align-items: stretch;
     }
 
     .fit-columns {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 16px;
+      gap: 14px;
     }
 
     .fit-box {
       border-radius: var(--radius-card);
-      padding: 20px;
+      padding: 18px;
       border: 1px solid var(--border-soft);
     }
 
@@ -1427,12 +944,9 @@
       font-family: var(--font-mono);
       font-size: 12px;
       font-weight: 600;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
-      margin-bottom: 14px;
-      display: flex;
-      align-items: center;
-      gap: 7px;
+      margin-bottom: 12px;
     }
 
     .fit-box--yes .fit-heading { color: #065F46; }
@@ -1442,15 +956,14 @@
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 11px;
+      gap: 9px;
     }
 
     .fit-list li {
-      display: flex;
-      align-items: flex-start;
-      gap: 9px;
+      position: relative;
+      padding-left: 20px;
       font-size: 13.5px;
-      line-height: 1.52;
+      line-height: 1.48;
       color: var(--text-ink);
     }
 
@@ -1459,21 +972,21 @@
     }
 
     .fit-mark {
+      position: absolute;
+      left: 0;
+      top: 0;
       font-weight: 700;
       font-size: 13px;
-      line-height: 1.4;
-      flex-shrink: 0;
     }
 
     .fit-mark--yes { color: var(--status-success); }
     .fit-mark--no { color: var(--status-error); }
 
-    /* Architectural 3-Diamond Card (Light Theme version of Page 5 visual) */
     .synergy-card {
       background: linear-gradient(180deg, var(--bg-ice) 0%, #E9F0FA 100%);
       border: 1px solid var(--border-soft);
       border-radius: var(--radius-lg);
-      padding: 24px;
+      padding: 20px;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -1483,24 +996,15 @@
 
     .synergy-svg {
       width: 100%;
-      max-width: 260px;
+      max-width: 220px;
       margin: auto 0;
     }
 
     .synergy-caption {
       width: 100%;
-      padding-top: 14px;
+      padding-top: 12px;
       border-top: 1px solid var(--border-soft);
       text-align: center;
-    }
-
-    .synergy-pillars-label {
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      color: var(--brand-navy);
-      margin-bottom: 4px;
     }
 
     .synergy-sub {
@@ -1510,7 +1014,7 @@
     }
 
     /* ==========================================================================
-       13. SECTION 9 & 10: CLOSING CTA & FOOTER (MIDNIGHT ACCENT #061528)
+       12. CLOSING CONSULTATION CTA & FOOTER (MIDNIGHT ACCENT #061528)
        ========================================================================== */
     .closing-dark {
       background-color: var(--bg-midnight);
@@ -1522,24 +1026,22 @@
     .closing-dots-bg {
       position: absolute;
       inset: 0;
-      background-image: radial-gradient(rgba(79, 166, 204, 0.18) 1px, transparent 1px);
+      background-image: radial-gradient(rgba(79, 166, 204, 0.16) 1px, transparent 1px);
       background-size: 22px 22px;
-      mask-image: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.7) 50%, rgba(0, 0, 0, 1) 100%);
-      -webkit-mask-image: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.7) 50%, rgba(0, 0, 0, 1) 100%);
       pointer-events: none;
     }
 
     .audit-cta-section {
       position: relative;
       z-index: 1;
-      padding: 56px 0 48px;
+      padding: 48px 0 44px;
       border-bottom: 1px solid rgba(220, 230, 242, 0.12);
     }
 
     .audit-grid {
       display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
-      gap: 36px;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 32px;
       align-items: center;
     }
 
@@ -1547,48 +1049,37 @@
       font-family: var(--font-mono);
       font-size: 12px;
       font-weight: 600;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
       color: var(--brand-aqua);
-      margin-bottom: 10px;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
+      margin-bottom: 8px;
     }
 
     .audit-title {
-      font-size: clamp(1.55rem, 2.5vw, 2.15rem);
+      font-size: clamp(1.5rem, 2.4vw, 2.05rem);
       font-weight: 600;
       line-height: 1.24;
       letter-spacing: -0.02em;
       color: #FFFFFF;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
 
     .audit-title span {
       color: var(--brand-aqua);
     }
 
-    .audit-copy {
-      font-size: 14.5px;
-      line-height: 1.62;
-      color: #C7D5E8;
-      margin-bottom: 18px;
-    }
-
     .audit-perks {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      margin-bottom: 20px;
+      gap: 9px;
     }
 
     .audit-perks li {
       position: relative;
       padding-left: 22px;
-      font-size: 13.5px;
-      line-height: 1.52;
+      font-size: 14px;
+      line-height: 1.48;
       color: #E2ECF7;
     }
 
@@ -1600,38 +1091,32 @@
       font-weight: 700;
     }
 
-    /* Quick Business Audit Form Card */
+    /* Simple 4-Field Merchant Form */
     .audit-form-card {
       background-color: var(--bg-midnight-card);
       border: 1px solid rgba(220, 230, 242, 0.16);
       border-radius: var(--radius-lg);
-      padding: 24px;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.28);
+      padding: 22px;
+      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.24);
     }
 
     .audit-form-title {
-      font-size: 16.5px;
+      font-size: 16px;
       font-weight: 600;
       color: #FFFFFF;
-      margin-bottom: 4px;
-    }
-
-    .audit-form-sub {
-      font-size: 12.5px;
-      color: #9FB2CC;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .form-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 12px;
+      gap: 10px;
     }
 
     .form-field {
       display: flex;
       flex-direction: column;
-      gap: 5px;
+      gap: 4px;
     }
 
     .form-field--full {
@@ -1644,18 +1129,17 @@
       color: #DCE6F2;
     }
 
-    .form-field input,
-    .form-field select {
+    .form-field input {
       width: 100%;
       min-width: 0;
       max-width: 100%;
-      min-height: 42px;
+      min-height: 44px;
       padding: 9px 12px;
       border-radius: var(--radius-btn);
       border: 1px solid rgba(220, 230, 242, 0.22);
-      background-color: rgba(6, 21, 40, 0.75);
+      background-color: rgba(6, 21, 40, 0.8);
       color: #FFFFFF;
-      font-size: 13.5px;
+      font-size: 14px;
       -webkit-appearance: none;
       appearance: none;
     }
@@ -1664,31 +1148,15 @@
       color: #6E84A3;
     }
 
-    .form-field input:focus,
-    .form-field select:focus {
+    .form-field input:focus {
       outline: none;
       border-color: var(--brand-cyan);
       box-shadow: 0 0 0 2px rgba(79, 166, 204, 0.25);
     }
 
-    .select-wrap {
-      position: relative;
-    }
-
-    .select-wrap::after {
-      content: '▾';
-      position: absolute;
-      right: 12px;
-      top: 50%;
-      transform: translateY(-50%);
-      color: #9FB2CC;
-      pointer-events: none;
-      font-size: 12px;
-    }
-
     .form-submit-btn {
       width: 100%;
-      margin-top: 14px;
+      margin-top: 12px;
       background-color: var(--brand-blue);
       color: #FFFFFF;
       border: none;
@@ -1707,7 +1175,7 @@
     .form-note {
       font-size: 11.5px;
       color: #8EA3C0;
-      margin-top: 10px;
+      margin-top: 8px;
       text-align: center;
     }
 
@@ -1715,35 +1183,34 @@
     .site-footer {
       position: relative;
       z-index: 1;
-      padding: 40px 0 32px;
+      padding: 34px 0 28px;
     }
 
     .footer-grid {
       display: grid;
       grid-template-columns: 1.4fr 1fr 0.7fr;
-      gap: 32px;
-      padding-bottom: 28px;
+      gap: 28px;
+      padding-bottom: 24px;
       border-bottom: 1px solid rgba(220, 230, 242, 0.12);
     }
 
     .footer-logo svg {
-      width: 168px;
+      width: 164px;
       height: auto;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .footer-tagline {
-      font-size: 14px;
+      font-size: 13.5px;
       color: #B6C6DC;
-      max-width: 38ch;
-      margin-bottom: 12px;
+      max-width: 36ch;
+      margin-bottom: 8px;
     }
 
     .footer-origin {
       font-family: var(--font-mono);
       font-size: 11.5px;
       color: var(--brand-aqua);
-      letter-spacing: 0.04em;
     }
 
     .footer-col-title {
@@ -1753,19 +1220,19 @@
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: #FFFFFF;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .footer-list {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 7px;
     }
 
     .footer-list a,
     .footer-list span {
-      font-size: 14px;
+      font-size: 13.5px;
       color: #B6C6DC;
       transition: color 150ms ease;
     }
@@ -1775,19 +1242,19 @@
     }
 
     .footer-bottom {
-      padding-top: 20px;
+      padding-top: 18px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      font-size: 12.5px;
+      gap: 10px;
+      font-size: 12px;
       color: #8EA3C0;
     }
 
     .footer-legal {
       display: flex;
-      gap: 18px;
+      gap: 16px;
     }
 
     .footer-legal a:hover {
@@ -1795,29 +1262,28 @@
     }
 
     /* ==========================================================================
-       14. RESPONSIVE BREAKPOINTS (TABLET & MOBILE SINGLE-VIEWPORT CLARITY)
+       13. RESPONSIVE BREAKPOINTS (SHORT & EASY TO SKIM ON MOBILE HP)
        ========================================================================== */
-    @media (max-width: 992px) {
+    @media (max-width: 960px) {
       .hero-grid,
       .problem-grid,
       .fit-layout,
       .audit-grid {
-        grid-template-columns: 1fr;
-        gap: 28px;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
       }
 
       .pillars-grid,
       .work-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
       }
 
       .process-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
-      .hero-network-bg {
-        width: 100%;
-        opacity: 0.45;
+      .hero-visual {
+        display: none;
       }
     }
 
@@ -1827,11 +1293,11 @@
       }
 
       .section {
-        padding: 42px 0;
+        padding: 36px 0;
       }
 
       .nav-inner {
-        height: 60px;
+        height: 58px;
       }
 
       .nav-links,
@@ -1844,64 +1310,43 @@
       }
 
       .brand-logo svg {
-        width: 144px;
-        height: auto;
+        width: 142px;
       }
 
       .hero {
-        padding: 20px 0 32px;
-      }
-
-      .eyebrow {
-        font-size: 10.5px;
-        letter-spacing: 0.05em;
-        flex-wrap: wrap;
+        padding: 24px 0 32px;
       }
 
       .hero-title {
-        font-size: 1.62rem;
+        font-size: 1.6rem;
         line-height: 1.22;
-        margin-bottom: 10px;
       }
 
       .hero-lead {
         font-size: 14px;
-        line-height: 1.56;
-        margin-bottom: 16px;
+        margin-bottom: 14px;
       }
 
-      .hero-ctas {
-        flex-direction: column;
-        gap: 9px;
-        margin-bottom: 16px;
+      .hero-points {
+        gap: 8px;
+        margin-bottom: 20px;
       }
 
-      .hero-ctas .btn {
+      .hero-points li {
+        font-size: 13.5px;
+      }
+
+      .hero-cta-row .btn {
         width: 100%;
-        min-height: 44px;
       }
 
-      .hero-segments {
-        padding-top: 12px;
-        gap: 6px 14px;
-        font-size: 12.5px;
+      .diamond-visual-box,
+      .synergy-card {
+        display: none;
       }
 
-      .kpi-pair {
-        grid-template-columns: 1fr 1fr;
-        gap: 10px;
-      }
-
-      .kpi-card {
-        padding: 12px 13px;
-      }
-
-      .kpi-value {
-        font-size: 21px;
-      }
-
-      .kpi-meta {
-        font-size: 10.5px;
+      .section-head {
+        margin-bottom: 20px;
       }
 
       .segment-cards,
@@ -1915,29 +1360,11 @@
 
       .pitfall-item {
         border-right: none;
-        padding: 20px;
+        padding: 16px 18px;
       }
 
       .pitfall-item:nth-last-child(2) {
         border-bottom: 1px solid var(--border-soft);
-      }
-
-      .statement-banner {
-        padding: 24px 20px;
-      }
-
-      .flow-arrow {
-        display: none;
-      }
-
-      .simulator-result {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-
-      .sim-mini-cta {
-        width: 100%;
-        text-align: center;
       }
     }
 
@@ -1954,11 +1381,11 @@
 <body>
 
   <!-- ========================================================================
-       HEADER / NAVBAR (PRIMARY LIGHT-BG LOCKUP)
+       HEADER / NAVBAR
        ======================================================================== -->
   <header class="site-header">
     <div class="container nav-inner">
-      <a href="#beranda" class="brand-logo" aria-label="Kanabaru - Commerce Growth Partner">
+      <a href="#beranda" class="brand-logo" aria-label="Kanabaru Beranda">
         <!-- Official Kanabaru Primary Lockup SVG (Light Background) -->
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="64.0 32.0 699.6 216.0" role="img" aria-label="kanabaru commerce growth partner">
           <defs>
@@ -1979,17 +1406,17 @@
 
       <nav aria-label="Navigasi Utama">
         <ul class="nav-links">
-          <li><a href="#beranda" class="is-active">Beranda</a></li>
+          <li><a href="#beranda">Beranda</a></li>
           <li><a href="#layanan">Layanan</a></li>
-          <li><a href="#portofolio">Portofolio</a></li>
+          <li><a href="#hasil-kerja">Hasil Kerja</a></li>
           <li><a href="#cara-kerja">Cara Kerja</a></li>
-          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#cocok">Kriteria</a></li>
           <li><a href="#kontak">Kontak</a></li>
         </ul>
       </nav>
 
       <div class="nav-actions">
-        <a href="#audit" class="btn btn--primary btn--desktop-only">Audit Bisnis Gratis</a>
+        <a href="#konsultasi" class="btn btn--primary btn--desktop-only">Konsultasi Gratis</a>
         <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Buka menu navigasi">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
             <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -2003,45 +1430,22 @@
     <div class="mobile-drawer" id="mobileDrawer">
       <ul>
         <li><a href="#beranda">Beranda</a></li>
-        <li><a href="#layanan">Layanan (Build, Execute, Enable)</a></li>
-        <li><a href="#portofolio">Portofolio Klien</a></li>
-        <li><a href="#cara-kerja">Alur Kerja</a></li>
-        <li><a href="#tentang">Kriteria Klien</a></li>
+        <li><a href="#layanan">Layanan Kami</a></li>
+        <li><a href="#hasil-kerja">Contoh Toko</a></li>
+        <li><a href="#cara-kerja">Cara Kerja</a></li>
+        <li><a href="#cocok">Cocok Untuk Siapa</a></li>
         <li><a href="#kontak">Kontak</a></li>
       </ul>
-      <a href="#audit" class="btn btn--primary" style="width: 100%;">Klaim Audit Bisnis Gratis</a>
+      <a href="#konsultasi" class="btn btn--primary" style="width: 100%;">Konsultasi Gratis</a>
     </div>
   </header>
 
   <main>
     <!-- ======================================================================
-         1. HERO SECTION (FITS 1 VIEWPORT + OFFICIAL BRAND HEADLINE + SIMULATOR)
+         1. HERO SECTION (TO-THE-POINT, POIN SINGKAT, TANPA SIMULATOR)
          ====================================================================== -->
     <section class="hero" id="beranda">
-      <!-- Subtle Light Constellation Network Supergraphic -->
-      <svg class="hero-network-bg" viewBox="0 0 700 540" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <g stroke="#3E7DC2" stroke-opacity="0.16" stroke-width="1">
-          <line x1="120" y1="40" x2="310" y2="120" />
-          <line x1="310" y1="120" x2="540" y2="75" />
-          <line x1="310" y1="120" x2="430" y2="270" />
-          <line x1="540" y1="75" x2="640" y2="230" />
-          <line x1="430" y1="270" x2="640" y2="230" />
-          <line x1="430" y1="270" x2="240" y2="390" />
-          <line x1="430" y1="270" x2="570" y2="440" />
-          <line x1="240" y1="390" x2="570" y2="440" />
-          <line x1="120" y1="220" x2="310" y2="120" />
-          <line x1="120" y1="220" x2="240" y2="390" />
-        </g>
-        <circle cx="310" cy="120" r="4" fill="#34459A" fill-opacity="0.35" />
-        <circle cx="540" cy="75" r="5" fill="#4FA6CC" fill-opacity="0.45" />
-        <circle cx="430" cy="270" r="4.5" fill="#3E7DC2" fill-opacity="0.35" />
-        <circle cx="640" cy="230" r="4" fill="#7CCBCB" fill-opacity="0.6" />
-        <circle cx="240" cy="390" r="4" fill="#34459A" fill-opacity="0.28" />
-        <circle cx="570" cy="440" r="5" fill="#4FA6CC" fill-opacity="0.35" />
-      </svg>
-
       <div class="container hero-grid">
-        <!-- Left Copy Column -->
         <div>
           <div class="eyebrow">
             <span class="three-diamonds" aria-hidden="true">
@@ -2049,106 +1453,98 @@
               <span class="diamond-dot diamond-dot--blue"></span>
               <span class="diamond-dot diamond-dot--aqua"></span>
             </span>
-            COMMERCE GROWTH PARTNER • D2C E-COMMERCE
+            PARTNER TOKO ONLINE MANDIRI
           </div>
 
           <h1 class="hero-title">
-            Bebas Komisi Marketplace,<br />
-            <span class="brand-highlight">Miliki Toko Online</span> <span class="cyan-highlight">Mandiri.</span>
+            Bebas Potongan Marketplace,<br />
+            <span class="brand-highlight">Punya Toko Online</span> <span class="cyan-highlight">Sendiri.</span>
           </h1>
 
           <p class="hero-lead">
-            Kami membangun, mengoperasikan, dan mendampingi ekosistem website penjualan (D2C) milik brand Anda sendiri. Pangkas potongan komisi <strong>8–12%+</strong> menjadi biaya tetap yang terukur, perluas jangkauan toko fisik ke seluruh Indonesia, dan kuasai <strong>100% database pelanggan</strong> di WhatsApp CRM.
+            Kami bangunkan dan kelolakan website toko online resmi yang langsung siap terima pesanan dari HP pembeli.
           </p>
 
-          <div class="hero-ctas">
-            <a href="#audit" class="btn btn--primary">
-              Audit Bisnis Gratis
+          <ul class="hero-points">
+            <li><strong>Untung utuh</strong> tanpa potongan komisi 8–12% di setiap barang terjual</li>
+            <li><strong>Pasar makin luas</strong>, toko fisik bisa kirim pesanan ke seluruh Indonesia</li>
+            <li><strong>Nomor WA pembeli tersimpan</strong> jadi milik Anda untuk promosi beli ulang</li>
+          </ul>
+
+          <div class="hero-cta-row">
+            <a href="#konsultasi" class="btn btn--primary">
+              Konsultasi Gratis
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
                 <polyline points="12 5 19 12 12 19"></polyline>
               </svg>
             </a>
-            <a href="#layanan" class="btn btn--secondary">Lihat Ekosistem Layanan</a>
-          </div>
-
-          <div class="hero-segments">
-            <span class="hero-segment-item">
-              <span class="hero-segment-check" aria-hidden="true">✓</span>
-              Seller Shopee, Tokopedia &amp; TikTok Shop
-            </span>
-            <span class="hero-segment-item">
-              <span class="hero-segment-check" aria-hidden="true">✓</span>
-              Bisnis Ritel &amp; Toko Fisik (Go-Digital Nasional)
-            </span>
+            <span class="hero-cta-note">Ngobrol 30 menit via WA / Zoom, tanpa biaya.</span>
           </div>
         </div>
 
-        <!-- Right UI Kit Column: KPI Cards + Interactive D2C Commission Savings Simulator -->
-        <div class="hero-panel">
-          <div class="kpi-pair">
-            <div class="kpi-card">
-              <div class="kpi-label">Efisiensi Komisi Platform</div>
-              <div class="kpi-value">8–12%+</div>
-              <div class="kpi-meta">Variable → Fixed Cost</div>
-            </div>
-            <div class="kpi-card kpi-card--cyan">
-              <div class="kpi-label">Kepemilikan Data Pembeli</div>
-              <div class="kpi-value">100%</div>
-              <div class="kpi-meta">Google Sheets &amp; WA CRM</div>
-            </div>
-          </div>
+        <!-- Clean Right Network Graphic (Matching original website concept in Light Theme) -->
+        <div class="hero-visual" aria-hidden="true">
+          <svg viewBox="0 0 440 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g stroke="#3E7DC2" stroke-opacity="0.22" stroke-width="1.2">
+              <line x1="60" y1="55" x2="205" y2="95" />
+              <line x1="205" y1="95" x2="345" y2="65" />
+              <line x1="205" y1="95" x2="145" y2="205" />
+              <line x1="205" y1="95" x2="310" y2="195" />
+              <line x1="345" y1="65" x2="310" y2="195" />
+              <line x1="145" y1="205" x2="310" y2="195" />
+              <line x1="145" y1="205" x2="245" y2="290" />
+              <line x1="310" y1="195" x2="245" y2="290" />
+              <line x1="60" y1="55" x2="145" y2="205" />
+            </g>
+            <circle cx="60" cy="55" r="4" fill="#34459A" fill-opacity="0.4" />
+            <circle cx="205" cy="95" r="5" fill="#34459A" />
+            <circle cx="310" cy="195" r="5" fill="#4FA6CC" />
+            <circle cx="245" cy="290" r="4" fill="#7CCBCB" />
 
-          <div class="simulator-card" aria-label="Simulator Penghematan Komisi D2C">
-            <div class="simulator-top">
-              <span class="simulator-tag">Simulator Penghematan D2C</span>
-              <span class="badge badge--capi">✓ Server-Side CAPI Ready</span>
-            </div>
+            <!-- Node 1: Keranjang Belanja -->
+            <g transform="translate(317, 37)">
+              <circle cx="28" cy="28" r="26" fill="#FFFFFF" stroke="#BFD2EA" stroke-width="1.5" />
+              <path d="M19 21H22L24.2 31.2H34.5L36.5 24H23" stroke="#34459A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="25" cy="35" r="1.6" fill="#34459A" />
+              <circle cx="33.5" cy="35" r="1.6" fill="#34459A" />
+            </g>
 
-            <div class="simulator-control">
-              <div class="simulator-row">
-                <label for="omzetSlider">Omzet penjualan per bulan:</label>
-                <strong id="omzetDisplay">Rp 100.000.000</strong>
-              </div>
-              <input type="range" id="omzetSlider" class="sim-slider" min="30" max="500" step="10" value="100" />
-              <div class="sim-presets" role="group" aria-label="Pilihan cepat omzet">
-                <button type="button" class="sim-preset-btn" data-val="50">Rp 50 Jt</button>
-                <button type="button" class="sim-preset-btn is-active" data-val="100">Rp 100 Jt</button>
-                <button type="button" class="sim-preset-btn" data-val="250">Rp 250 Jt</button>
-                <button type="button" class="sim-preset-btn" data-val="500">Rp 500 Jt</button>
-              </div>
-            </div>
+            <!-- Node 2: Pembayaran Otomatis -->
+            <g transform="translate(117, 177)">
+              <circle cx="28" cy="28" r="26" fill="#FFFFFF" stroke="#BFD2EA" stroke-width="1.5" />
+              <rect x="18" y="21" width="20" height="14" rx="2.5" stroke="#3E7DC2" stroke-width="1.8" />
+              <line x1="18" y1="25.5" x2="38" y2="25.5" stroke="#3E7DC2" stroke-width="1.8" />
+            </g>
 
-            <div class="simulator-result">
-              <div>
-                <div class="sim-saving-amount" id="savingDisplay">Rp 10.000.000 / bln</div>
-                <div class="sim-saving-caption">Estimasi potongan 10% komisi yang kembali menjadi margin &amp; budget akuisisi Anda</div>
-              </div>
-              <a href="#audit" class="sim-mini-cta">Hitung Detail</a>
-            </div>
-          </div>
+            <!-- Node 3: Pengiriman Kurir -->
+            <g transform="translate(282, 167)">
+              <circle cx="28" cy="28" r="26" fill="#FFFFFF" stroke="#BFD2EA" stroke-width="1.5" />
+              <rect x="17" y="22" width="14" height="10" rx="1.5" stroke="#4FA6CC" stroke-width="1.8" />
+              <path d="M31 25H35.5L38 28.2V32H31V25Z" stroke="#4FA6CC" stroke-width="1.8" stroke-linejoin="round" />
+              <circle cx="21.5" cy="33.5" r="1.8" fill="#34459A" />
+              <circle cx="34.5" cy="33.5" r="1.8" fill="#34459A" />
+            </g>
+          </svg>
         </div>
       </div>
     </section>
 
     <!-- ======================================================================
-         2. PROBLEM & DUAL TARGET MARKET (ICE SURFACE #F4F7FB)
+         2. MASALAH & SOLUSI (POIN PER POIN UNTUK 2 TIPE PEDAGANG)
          ====================================================================== -->
     <section class="section section--ice">
       <div class="container problem-grid">
-        <!-- Left: Signature 45-Degree Isometric Diamond Visual (Light Edition) -->
-        <div class="diamond-visual-box">
+        <div class="diamond-visual-box" aria-hidden="true">
           <div class="diamond-svg-wrap">
-            <svg viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi Kanal Website Mandiri Kanabaru">
+            <svg viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg">
               <rect x="130" y="16" width="161" height="161" rx="8" transform="rotate(45 130 16)" stroke="#DCE6F2" stroke-width="1.5" stroke-dasharray="4 4" fill="#F8FAFD"/>
-              <rect x="130" y="42" width="124" height="124" rx="8" transform="rotate(45 130 42)" stroke="#BFD2EA" stroke-width="1.5" fill="#FFFFFF"/>
-              <rect x="130" y="68" width="88" height="88" rx="8" transform="rotate(45 130 68)" fill="#EEF4FC" stroke="#3E7DC2" stroke-opacity="0.35" stroke-width="1.5"/>
-              <!-- Corner Accent Diamonds -->
-              <rect x="130" y="37" width="8" height="8" transform="rotate(45 130 37)" fill="#34459A"/>
-              <rect x="223" y="126" width="8" height="8" transform="rotate(45 223 126)" fill="#4FA6CC"/>
-              <rect x="130" y="215" width="8" height="8" transform="rotate(45 130 215)" fill="#7CCBCB"/>
-              <rect x="37" y="126" width="8" height="8" transform="rotate(45 37 126)" fill="#3E7DC2"/>
-              <!-- Storefront Icon (24px grid, 2px stroke Navy) -->
+              <rect x="130" y="44" width="121" height="121" rx="8" transform="rotate(45 130 44)" stroke="#BFD2EA" stroke-width="1.5" fill="#FFFFFF"/>
+              <rect x="130" y="70" width="85" height="85" rx="8" transform="rotate(45 130 70)" fill="#EEF4FC" stroke="#3E7DC2" stroke-opacity="0.35" stroke-width="1.5"/>
+              <rect x="130" y="39" width="8" height="8" transform="rotate(45 130 39)" fill="#34459A"/>
+              <rect x="221" y="126" width="8" height="8" transform="rotate(45 221 126)" fill="#4FA6CC"/>
+              <rect x="130" y="213" width="8" height="8" transform="rotate(45 130 213)" fill="#7CCBCB"/>
+              <rect x="39" y="126" width="8" height="8" transform="rotate(45 39 126)" fill="#3E7DC2"/>
               <g transform="translate(108, 108)" stroke="#34459A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M5 9L8 4H36L39 9" />
                 <path d="M5 9V13C5 15.2 6.8 17 9 17C11.2 17 13 15.2 13 13C13 15.2 14.8 17 17 17C19.2 17 21 15.2 21 13C21 15.2 22.8 17 25 17C27.2 17 29 15.2 29 13C29 15.2 30.8 17 33 17C35.2 17 37 15.2 37 13V9" fill="#E8EEF9"/>
@@ -2158,35 +1554,35 @@
             </svg>
           </div>
           <div class="channel-harmony-note">
-            <span>Marketplace &amp; Toko Fisik</span>
-            <strong>+ Rumah Aman D2C</strong>
+            Toko lama tetap jalan + <strong>Tambah Toko Sendiri</strong>
           </div>
         </div>
 
-        <!-- Right: Concrete Financial & Operational Narrative -->
         <div>
-          <div class="eyebrow">REALITA PERTUMBUHAN BISNIS</div>
+          <div class="eyebrow">KENAPA PERLU TOKO SENDIRI?</div>
           <h2 class="section-title">
-            Potongan platform terus naik. <span class="accent">Toko fisik terbatas jarak.</span>
+            Potongan aplikasi makin tinggi. <span class="accent">Toko fisik terbatas lokasi.</span>
           </h2>
           <p class="section-subtitle">
-            Memiliki website toko online sendiri bukan berarti menutup akun marketplace atau meninggalkan toko fisik Anda. Website D2C adalah kanal tambahan sekaligus aset <strong>"rumah aman"</strong> yang bebas komisi per transaksi, bebas risiko akun ditutup sepihak, dan 100% berada dalam kendali bisnis Anda.
+            Buka website sendiri bukan berarti menutup marketplace atau toko fisik Anda, tapi menambah cabang online yang 100% Anda pegang sendiri:
           </p>
 
           <div class="segment-cards">
             <div class="segment-card">
-              <div class="segment-tag">01 • Seller Marketplace &amp; UMKM</div>
-              <h3>Selamatkan Margin 8–12%+</h3>
-              <p>
-                Setiap Rp 100 juta omzet di marketplace memotong Rp 8–12 juta lebih untuk biaya admin dan promo wajib, tanpa akses ke nomor kontak pembeli untuk <em>repeat order</em>.
-              </p>
+              <h3>Bagi Penjual Marketplace</h3>
+              <ul class="clean-bullets">
+                <li>Hemat potongan komisi jutaan rupiah tiap bulan</li>
+                <li>Aman jika akun marketplace mendadak dibatasi</li>
+                <li>Pegang sendiri daftar nomor WA pelanggan</li>
+              </ul>
             </div>
             <div class="segment-card segment-card--retail">
-              <div class="segment-tag">02 • Bisnis Ritel &amp; Toko Fisik</div>
-              <h3>Jangkau Pasar Nasional Mandiri</h3>
-              <p>
-                Produk dan reputasi toko fisik Anda sudah terbukti. Kini saatnya melayani pengiriman luar kota dan <em>local pickup</em> langsung lewat website resmi tanpa perang harga.
-              </p>
+              <h3>Bagi Pemilik Toko Fisik</h3>
+              <ul class="clean-bullets">
+                <li>Terima pesanan luar kota tanpa perang harga</li>
+                <li>Katalog rapi, pembeli tinggal pilih lewat HP</li>
+                <li>Bisa dikirim kurir atau ambil di toko</li>
+              </ul>
             </div>
           </div>
         </div>
@@ -2194,48 +1590,17 @@
     </section>
 
     <!-- ======================================================================
-         3. PHILOSOPHY STATEMENT BANNER (TRUST-FIRST STRUCTURED ECOSYSTEM)
-         ====================================================================== -->
-    <div class="statement-wrap">
-      <div class="container">
-        <div class="statement-banner">
-          <svg class="statement-waves" viewBox="0 0 1100 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M-40 160 C 220 60, 480 220, 760 100 C 920 35, 1040 90, 1160 60" stroke="#7CCBCB" stroke-width="1.5" />
-            <path d="M-40 190 C 240 90, 510 240, 790 130 C 950 65, 1060 115, 1160 85" stroke="#FFFFFF" stroke-width="1" />
-            <path d="M-40 120 C 190 30, 450 180, 730 70 C 890 10, 1020 65, 1160 35" stroke="#4FA6CC" stroke-width="1.2" />
-          </svg>
-          <div class="statement-content">
-            <div class="statement-quote">
-              “Saatnya beralih dari sekadar menyewa lapak ke <span>memiliki aset penjualan sendiri</span> dengan sistem yang terukur dari trafik pertama hingga pembelian berulang.”
-            </div>
-            <div class="ecosystem-flow" aria-label="Alur Filosofi Trust-First Structured Ecosystem">
-              <span class="flow-step"><code>01</code> Fondasi Web D2C</span>
-              <span class="flow-arrow" aria-hidden="true">→</span>
-              <span class="flow-step"><code>02</code> Server-Side Tracking</span>
-              <span class="flow-arrow" aria-hidden="true">→</span>
-              <span class="flow-step"><code>03</code> Organik &amp; SEO</span>
-              <span class="flow-arrow" aria-hidden="true">→</span>
-              <span class="flow-step"><code>04</code> Meta &amp; Google Ads</span>
-              <span class="flow-arrow" aria-hidden="true">→</span>
-              <span class="flow-step"><code>05</code> Retensi WhatsApp CRM</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ======================================================================
-         4. DIAGNOSTIC 2x2: KENAPA BANYAK WEBSITE D2C AKHIRNYA SEPI
+         3. KENAPA BANYAK WEBSITE TOKO ONLINE SEPI? (4 POIN LANGSUNG INTI)
          ====================================================================== -->
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow">DIAGNOSA UMUM</div>
+          <div class="eyebrow">MASALAH YANG SERING TERJADI</div>
           <h2 class="section-title">
-            Kenapa banyak website toko online <span class="accent-cyan">berakhir sepi pembeli?</span>
+            Kenapa banyak website toko online <span class="accent-cyan">sepi pembeli?</span>
           </h2>
           <p class="section-subtitle">
-            Masalahnya jarang terletak pada kualitas produk Anda. Mayoritas website gagal menghasilkan omzet karena hanya dibuat seperti brosur profil, bukan dibangun sebagai ekosistem penjualan utuh.
+            Biasanya bukan salah produknya, tapi karena 4 hal ini belum disiapkan:
           </p>
           <div class="section-divider"></div>
         </div>
@@ -2246,10 +1611,8 @@
               <span class="pitfall-diamond" aria-hidden="true"></span>
               <span class="pitfall-num">01</span>
             </div>
-            <h3>Desain cantik, tapi alur checkout menghambat</h3>
-            <p>
-              Website dirancang tanpa riset konversi <em>mobile-first</em>. Halaman lambat dimuat di layar HP dan langkah pengisian alamat berbelit, sehingga pengunjung batal membayar.
-            </p>
+            <h3>Ribet saat dipakai belanja di HP</h3>
+            <p>Web lambat dibuka dan cara pesannya berbelit, sehingga pembeli batal bayar.</p>
           </article>
 
           <article class="pitfall-item">
@@ -2257,10 +1620,8 @@
               <span class="pitfall-diamond" aria-hidden="true"></span>
               <span class="pitfall-num">02</span>
             </div>
-            <h3>Pelacakan iklan (Tracking) jadi urusan belakangan</h3>
-            <p>
-              Tanpa pemasangan GA4, GTM, dan <em>Meta Conversions API (Server-Side)</em> sejak awal, anggaran iklan terbuang untuk algoritma yang salah membaca data pembeli asli.
-            </p>
+            <h3>Pasang iklan tapi boncos</h3>
+            <p>Uang iklan habis tanpa pencatatan akurat mana iklan yang benar-benar menghasilkan pembeli.</p>
           </article>
 
           <article class="pitfall-item">
@@ -2268,10 +1629,8 @@
               <span class="pitfall-diamond" aria-hidden="true"></span>
               <span class="pitfall-num">03</span>
             </div>
-            <h3>Pembeli lama tidak punya alasan pindah ke web</h3>
-            <p>
-              Tidak ada strategi penawaran eksklusif, penangkap kontak pengunjung yang batal <em>checkout</em>, maupun alur automasi ke WhatsApp CRM untuk memicu pembelian ulang.
-            </p>
+            <h3>Pembeli lama lepas begitu saja</h3>
+            <p>Nomor WA pembeli tidak tersimpan rapi, sehingga sulit dihubungi lagi untuk beli ulang.</p>
           </article>
 
           <article class="pitfall-item">
@@ -2279,17 +1638,15 @@
               <span class="pitfall-diamond" aria-hidden="true"></span>
               <span class="pitfall-num">04</span>
             </div>
-            <h3>Pembayaran, ongkir, dan operasional belum menyatu</h3>
-            <p>
-              QRIS, Virtual Account, hitung ongkir otomatis se-Indonesia, serta SOP sinkronisasi stok toko fisik belum tersambung rapi, membuat tim admin kewalahan memproses pesanan.
-            </p>
+            <h3>Cek bayaran &amp; ongkir masih manual</h3>
+            <p>Admin kewalahan hitung ongkir dan cek bukti transfer satu per satu saat pesanan ramai.</p>
           </article>
         </div>
       </div>
     </section>
 
     <!-- ======================================================================
-         5. EKOSISTEM LAYANAN: DARI STRATEGI SAMPAI OPERASIONAL (BUILD • EXECUTE • ENABLE)
+         4. LAYANAN KAMI (3 PILIHAN JELAS TANPA ISTILAH TEKNIS)
          ====================================================================== -->
     <section class="section section--ice" id="layanan">
       <div class="container">
@@ -2300,147 +1657,105 @@
               <span class="diamond-dot diamond-dot--blue"></span>
               <span class="diamond-dot diamond-dot--aqua"></span>
             </span>
-            EKOSISTEM LAYANAN KANABARU
+            SOLUSI KANABARU
           </div>
           <h2 class="section-title">
-            Dari fondasi website <span class="accent">sampai mesin omzet harian.</span>
+            Dari pembuatan toko <span class="accent">sampai mendatangkan pembeli.</span>
           </h2>
           <p class="section-subtitle">
-            Kami menyediakan layanan end-to-end yang fleksibel: terima beres dikerjakan tim spesialis kami (<em>Done-For-You</em>) atau pendampingan strategis bagi tim internal Anda (<em>Done-With-You</em>).
+            Bisa terima beres kami yang kerjakan semua, atau kami bantu bimbing tim toko Anda.
           </p>
           <div class="section-divider"></div>
         </div>
 
         <div class="pillars-grid">
-          <!-- PILAR 01: BUILD -->
+          <!-- Layanan 1 -->
           <article class="pillar-card">
             <div>
-              <div class="pillar-header">
-                <span class="pillar-code">PILAR 01 • BUILD</span>
-                <span class="badge badge--dfy">Done-For-You</span>
-              </div>
+              <span class="pillar-tag">01 • TERIMA BERES</span>
               <div class="pillar-title-row">
                 <span class="pillar-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
                     <polyline points="9 22 9 12 15 12 15 22"></polyline>
                   </svg>
                 </span>
-                <h3>Website D2C &amp; Integrasi Operasional</h3>
+                <h3>Bangun Toko Online Siap Jualan</h3>
               </div>
-              <p class="pillar-desc">
-                Pembangunan toko online resmi berbasis WordPress/WooCommerce yang cepat, aman, dan langsung siap menerima transaksi.
-              </p>
               <ul class="pillar-list">
-                <li>Desain UI/UX <em>mobile-first</em> berfokus kelancaran checkout</li>
-                <li>Payment Gateway lokal (QRIS, Virtual Account, E-Wallet, COD)</li>
-                <li>Kalkulasi ongkir otomatis se-Indonesia &amp; opsi <em>local pickup</em></li>
-                <li>Migrasi data toko lama &amp; digitalisasi katalog ritel fisik</li>
-                <li>Pemeliharaan rutin (<em>maintenance</em>), backup &amp; keamanan SSL</li>
+                <li>Tampilan rapi, cepat, dan mudah dipakai belanja dari HP</li>
+                <li>Bayar otomatis via QRIS, Transfer Bank, E-Wallet, atau COD</li>
+                <li>Hitung ongkir kurir otomatis ke seluruh Indonesia</li>
+                <li>Kami bantu pindahkan &amp; rapikan katalog foto produk Anda</li>
               </ul>
             </div>
-            <div class="pillar-foot">Fondasi aset digital milik Anda 100%</div>
           </article>
 
-          <!-- PILAR 02: EXECUTE -->
+          <!-- Layanan 2 -->
           <article class="pillar-card pillar-card--execute">
             <div>
-              <div class="pillar-header">
-                <span class="pillar-code">PILAR 02 • EXECUTE</span>
-                <span class="badge badge--dfy">Done-For-You</span>
-              </div>
+              <span class="pillar-tag">02 • TERIMA BERES</span>
               <div class="pillar-title-row">
                 <span class="pillar-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
                     <polyline points="17 6 23 6 23 12"></polyline>
                   </svg>
                 </span>
-                <h3>Organic SEO, Paid Ads &amp; Data CRM</h3>
+                <h3>Jalankan Iklan &amp; Datangkan Pembeli</h3>
               </div>
-              <p class="pillar-desc">
-                Tim lintas disiplin kami mengelola akuisisi trafik, akurasi pelacakan konversi, hingga retensi pelanggan setiap bulan.
-              </p>
               <ul class="pillar-list">
-                <li><em>Server-Side Tracking</em> akurat (GA4, GTM, Meta CAPI)</li>
-                <li><em>Organic Growth Engine</em>: Technical SEO &amp; artikel pencari beli</li>
-                <li><em>Performance Scaling</em>: kampanye Meta Ads &amp; Google Ads</li>
-                <li>Aliran data checkout otomatis ke Google Sheets &amp; WhatsApp CRM</li>
-                <li>Paket <em>360° Commerce Partner</em> dengan laporan ROAS &amp; margin</li>
+                <li>Kelola iklan Instagram, Facebook, dan Google yang tepat sasaran</li>
+                <li>Bantu toko Anda muncul saat orang mencari produk di Google</li>
+                <li>Nomor WA pembeli otomatis masuk ke daftar pelanggan Anda</li>
+                <li>Laporan bulanan yang jelas: biaya iklan vs hasil penjualan</li>
               </ul>
             </div>
-            <div class="pillar-foot">Eksekusi aktif pencetak penjualan &amp; ROAS</div>
           </article>
 
-          <!-- PILAR 03: ENABLE -->
+          <!-- Layanan 3 -->
           <article class="pillar-card pillar-card--enable">
             <div>
-              <div class="pillar-header">
-                <span class="pillar-code">PILAR 03 • ENABLE</span>
-                <span class="badge badge--dwy">Done-With-You</span>
-              </div>
+              <span class="pillar-tag">03 • PENDAMPINGAN TIM</span>
               <div class="pillar-title-row">
                 <span class="pillar-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="12" cy="12" r="10"></circle>
                     <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
                   </svg>
                 </span>
-                <h3>Mentorship &amp; Fractional CMO</h3>
+                <h3>Bimbing Admin &amp; Tim Toko Anda</h3>
               </div>
-              <p class="pillar-desc">
-                Pendampingan terarah bagi perusahaan yang sudah memiliki admin, programmer, atau tim iklan internal namun butuh arahan ahli.
-              </p>
               <ul class="pillar-list">
-                <li>Asistensi teknis arsitektur web &amp; setup tracking tingkat lanjut</li>
-                <li>Bimbingan strategi <em>content pillar</em>, kalender konten &amp; riset SEO</li>
-                <li>Audit akun iklan (Meta &amp; Google Ads) agar tidak boncos saat scaling</li>
-                <li>Peran <em>Fractional CMO</em> penyelarasan tim web, konten, dan iklan</li>
-                <li>Pelatihan admin &amp; SOP pemrosesan order dari toko fisik ke online</li>
+                <li>Cocok jika Anda sudah punya admin atau staf iklan sendiri</li>
+                <li>Cek dan perbaiki iklan yang kurang menghasilkan</li>
+                <li>Latih admin cara urus pesanan website dan stok harian</li>
+                <li>Bantu susun panduan kerja agar toko online jalan sendiri</li>
               </ul>
             </div>
-            <div class="pillar-foot">Kemandirian tim internal jangka panjang</div>
           </article>
-        </div>
-
-        <!-- Integrated Tech Ecosystem Bar -->
-        <div class="tech-strip">
-          <span class="tech-strip-label">Ekosistem Integrasi Resmi:</span>
-          <div class="tech-pills">
-            <span class="tech-pill">WordPress &amp; WooCommerce</span>
-            <span class="tech-pill">Midtrans &amp; Xendit (QRIS / VA)</span>
-            <span class="tech-pill">Biteship &amp; Ekspedisi Nasional</span>
-            <span class="tech-pill">Meta CAPI &amp; GA4 Server-Side</span>
-            <span class="tech-pill">Google Sheets &amp; WhatsApp CRM</span>
-          </div>
         </div>
       </div>
     </section>
 
     <!-- ======================================================================
-         6. FEATURED WORK / PORTOFOLIO KLIEN
+         5. CONTOH TOKO YANG PERNAH DIKERJAKAN
          ====================================================================== -->
-    <section class="section" id="portofolio">
+    <section class="section" id="hasil-kerja">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow">FEATURED WORK</div>
+          <div class="eyebrow">CONTOH HASIL KERJA</div>
           <h2 class="section-title">
-            Implementasi nyata <span class="accent">tim founder kami.</span>
+            Toko yang pernah dikerjakan <span class="accent">tim founder kami.</span>
           </h2>
-          <p class="section-subtitle">
-            Contoh website penjualan yang dirancang sesuai karakter bisnis klien, mulai dari brand kuliner ratusan ribu pembeli di marketplace hingga supplier ritel daerah.
-          </p>
           <div class="section-divider"></div>
         </div>
 
         <div class="work-grid">
-          <!-- Case 1: SamBhojo -->
+          <!-- Case 1 -->
           <article class="work-card">
-            <div class="work-preview">
-              <div class="work-preview-meta">
-                <span class="work-stat-pill">300 rb+ pembeli marketplace</span>
-              </div>
-              <div class="browser-frame" aria-hidden="true">
+            <div class="work-preview" aria-hidden="true">
+              <div class="browser-frame">
                 <div class="browser-bar">
                   <span class="browser-dot"></span>
                   <span class="browser-dot"></span>
@@ -2449,7 +1764,6 @@
                 </div>
                 <div class="browser-screen browser-screen--sambhojo">
                   <div class="mock-copy">
-                    <div class="mock-kicker">Kuliner Nusantara</div>
                     <div class="mock-headline">Sensasi Sambal Asli Nusantara, Praktis Tanpa Repot Ngulek.</div>
                     <span class="mock-cta" style="background:#DC2626;color:#FFF;">Pesan Sekarang</span>
                   </div>
@@ -2462,26 +1776,21 @@
               </div>
             </div>
             <div class="work-body">
-              <div>
-                <div class="work-title-row">
-                  <h3>SamBhojo</h3>
-                  <span class="work-type">D2C STORE</span>
-                </div>
-                <p class="work-summary">
-                  Membangun rumah transaksi resmi bagi brand sambal populer di marketplace agar pembelian paket bundling dan data pelanggan loyal terkumpul langsung.
-                </p>
+              <div class="work-title-row">
+                <h3>SamBhojo</h3>
+                <span class="work-type">Toko Online Resmi</span>
               </div>
-              <a href="#audit" class="work-link">↗ Pelajari studi kasus serupa</a>
+              <ul class="clean-bullets">
+                <li>Brand sambal dengan 300 ribu+ pembeli di marketplace</li>
+                <li>Punya web sendiri untuk jualan paket hemat bebas komisi</li>
+              </ul>
             </div>
           </article>
 
-          <!-- Case 2: Batu Snackey -->
+          <!-- Case 2 -->
           <article class="work-card">
-            <div class="work-preview">
-              <div class="work-preview-meta">
-                <span class="work-stat-pill">1.000 kg kapasitas / bulan</span>
-              </div>
-              <div class="browser-frame" aria-hidden="true">
+            <div class="work-preview" aria-hidden="true">
+              <div class="browser-frame">
                 <div class="browser-bar">
                   <span class="browser-dot"></span>
                   <span class="browser-dot"></span>
@@ -2490,7 +1799,6 @@
                 </div>
                 <div class="browser-screen browser-screen--snackey">
                   <div class="mock-copy">
-                    <div class="mock-kicker">Oleh-Oleh Khas Batu</div>
                     <div class="mock-headline">Cara Baru Menikmati Camilan Buah dan Sayur Asli.</div>
                     <span class="mock-cta" style="background:#65A30D;color:#FFF;">Lihat Katalog</span>
                   </div>
@@ -2503,26 +1811,21 @@
               </div>
             </div>
             <div class="work-body">
-              <div>
-                <div class="work-title-row">
-                  <h3>Batu Snackey</h3>
-                  <span class="work-type">D2C &amp; SUPPLIER</span>
-                </div>
-                <p class="work-summary">
-                  Digitalisasi katalog produsen keripik buah dan oleh-oleh untuk melayani pesanan eceran maupun grosir luar kota secara otomatis tanpa perantara.
-                </p>
+              <div class="work-title-row">
+                <h3>Batu Snackey</h3>
+                <span class="work-type">Grosir &amp; Oleh-Oleh</span>
               </div>
-              <a href="#audit" class="work-link">↗ Pelajari studi kasus serupa</a>
+              <ul class="clean-bullets">
+                <li>Produsen camilan dengan kapasitas 1.000 kg per bulan</li>
+                <li>Mudahkan pembeli eceran &amp; grosir luar kota pesan langsung</li>
+              </ul>
             </div>
           </article>
 
-          <!-- Case 3: Shiny Frozen -->
+          <!-- Case 3 -->
           <article class="work-card">
-            <div class="work-preview">
-              <div class="work-preview-meta">
-                <span class="work-stat-pill">Ritel Frozen Food Go-Digital</span>
-              </div>
-              <div class="browser-frame" aria-hidden="true">
+            <div class="work-preview" aria-hidden="true">
+              <div class="browser-frame">
                 <div class="browser-bar">
                   <span class="browser-dot"></span>
                   <span class="browser-dot"></span>
@@ -2531,9 +1834,8 @@
                 </div>
                 <div class="browser-screen browser-screen--shiny">
                   <div class="mock-copy">
-                    <div class="mock-kicker">Ritel Lokal</div>
                     <div class="mock-headline">Katalog Frozen Food Lengkap, Pesan Instan &amp; Kurir Lokal.</div>
-                    <span class="mock-cta" style="background:#0284C7;color:#FFF;">Checkout WA</span>
+                    <span class="mock-cta" style="background:#0284C7;color:#FFF;">Pesan via WA</span>
                   </div>
                   <div class="mock-card-stack">
                     <div class="mock-thumb" style="background:linear-gradient(135deg,#38BDF8,#818CF8);"></div>
@@ -2544,16 +1846,14 @@
               </div>
             </div>
             <div class="work-body">
-              <div>
-                <div class="work-title-row">
-                  <h3>Shiny Frozen</h3>
-                  <span class="work-type">WHATSAPP C/O</span>
-                </div>
-                <p class="work-summary">
-                  Memudahkan toko frozen food fisik menerima pesanan online harian dengan katalog rapi dan ringkasan keranjang belanja otomatis ke WhatsApp admin.
-                </p>
+              <div class="work-title-row">
+                <h3>Shiny Frozen</h3>
+                <span class="work-type">Katalog ke WA</span>
               </div>
-              <a href="#audit" class="work-link">↗ Pelajari studi kasus serupa</a>
+              <ul class="clean-bullets">
+                <li>Toko frozen food fisik yang baru mulai jualan online</li>
+                <li>Pembeli pilih barang di web, rincian pesanan masuk ke WA admin</li>
+              </ul>
             </div>
           </article>
         </div>
@@ -2561,168 +1861,132 @@
     </section>
 
     <!-- ======================================================================
-         7. 4-STEP WORKFLOW: ASSESS • BUILD • EXECUTE • ENABLE (SINGLE VIEWPORT)
+         6. CARA KERJA (4 LANGKAH BAHASA SEHARI-HARI)
          ====================================================================== -->
     <section class="section section--ice" id="cara-kerja">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow">ALUR KERJA TERSTRUKTUR</div>
+          <div class="eyebrow">CARA KERJA</div>
           <h2 class="section-title">
-            Empat tahap membangun <span class="accent">kanal penjualan yang mandiri.</span>
+            4 langkah mudah <span class="accent">mulai bersama kami.</span>
           </h2>
-          <p class="section-subtitle">
-            Setiap proyek diawali dari hitungan unit economics yang jujur, bukan sekadar langsung membuat tampilan website.
-          </p>
           <div class="section-divider"></div>
         </div>
 
         <div class="process-grid">
           <article class="process-step">
-            <div>
-              <div class="process-step-head">
-                <span class="process-diamond" aria-hidden="true"></span>
-                <span class="process-index">TAHAP 01</span>
-              </div>
-              <h3>Assess</h3>
-              <div class="process-role">Audit &amp; Simulasi Margin</div>
-              <p>
-                Kami membedah struktur komisi, margin produk (COGS &amp; AOV), serta kesiapan katalog atau stok toko fisik Anda untuk menghitung proyeksi efisiensi D2C.
-              </p>
+            <div class="process-step-head">
+              <span class="process-diamond" aria-hidden="true"></span>
+              <span class="process-index">LANGKAH 01</span>
             </div>
-            <div class="process-deliverable">Output: Roadmap &amp; Kalkulasi Biaya</div>
+            <h3>Cek Hitungan Usaha</h3>
+            <p>Kami bantu hitung biaya potongan yang bisa dihemat dan cek kesiapan produk toko Anda.</p>
           </article>
 
           <article class="process-step">
-            <div>
-              <div class="process-step-head">
-                <span class="process-diamond" aria-hidden="true"></span>
-                <span class="process-index">TAHAP 02</span>
-              </div>
-              <h3>Build</h3>
-              <div class="process-role">Infrastruktur &amp; Tracking</div>
-              <p>
-                Website D2C diluncurkan lengkap dengan pembayaran QRIS/VA, ekspedisi otomatis, <em>Server-Side Tracking</em> (Meta CAPI &amp; GA4), dan koneksi WhatsApp CRM.
-              </p>
+            <div class="process-step-head">
+              <span class="process-diamond" aria-hidden="true"></span>
+              <span class="process-index">LANGKAH 02</span>
             </div>
-            <div class="process-deliverable">Output: Website Siap Transaksi &amp; QA</div>
+            <h3>Bangun Toko Online</h3>
+            <p>Kami siapkan website lengkap dengan katalog, pembayaran otomatis, dan hitung ongkir.</p>
           </article>
 
           <article class="process-step">
-            <div>
-              <div class="process-step-head">
-                <span class="process-diamond" aria-hidden="true"></span>
-                <span class="process-index">TAHAP 03</span>
-              </div>
-              <h3>Execute</h3>
-              <div class="process-role">Akuisisi &amp; Retensi</div>
-              <p>
-                Tim kami mengaktifkan konten SEO organik untuk membangun kepercayaan, menjalankan iklan Meta &amp; Google Ads terukur, serta mengelola alur <em>repeat order</em>.
-              </p>
+            <div class="process-step-head">
+              <span class="process-diamond" aria-hidden="true"></span>
+              <span class="process-index">LANGKAH 03</span>
             </div>
-            <div class="process-deliverable">Output: Laporan ROAS, CPA &amp; Database</div>
+            <h3>Datangkan Pembeli</h3>
+            <p>Kami jalankan iklan dan promosi agar pesanan mulai masuk dan nomor WA pembeli terkumpul.</p>
           </article>
 
           <article class="process-step">
-            <div>
-              <div class="process-step-head">
-                <span class="process-diamond" aria-hidden="true"></span>
-                <span class="process-index">TAHAP 04</span>
-              </div>
-              <h3>Enable</h3>
-              <div class="process-role">SOP &amp; Serah Terima Tim</div>
-              <p>
-                Kami melatih tim admin dan CS internal Anda menggunakan dashboard pesanan, sinkronisasi stok, serta SOP pengemasan agar operasional berjalan mandiri.
-              </p>
+            <div class="process-step-head">
+              <span class="process-diamond" aria-hidden="true"></span>
+              <span class="process-index">LANGKAH 04</span>
             </div>
-            <div class="process-deliverable">Output: SOP Operasional &amp; Training</div>
+            <h3>Latih Admin Toko</h3>
+            <p>Kami ajari admin Anda cara memproses pesanan harian sampai toko lancar berjalan sendiri.</p>
           </article>
         </div>
       </div>
     </section>
 
     <!-- ======================================================================
-         8. COCOK UNTUK SIAPA (TRANSPARENT QUALIFICATION + 3-DIAMOND MOTIF)
+         7. COCOK UNTUK SIAPA?
          ====================================================================== -->
-    <section class="section" id="tentang">
+    <section class="section" id="cocok">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow">KESESUAIAN KOLABORASI</div>
+          <div class="eyebrow">KRITERIA KERJA SAMA</div>
           <h2 class="section-title">
             Cocok untuk <span class="accent">siapa?</span>
           </h2>
           <p class="section-subtitle">
-            Sebagai mitra pertumbuhan bisnis, kami menyeleksi kesiapan klien di awal agar investasi yang Anda keluarkan menghasilkan pertumbuhan profit yang masuk akal.
+            Kami jujur sejak awal supaya investasi Anda benar-benar menghasilkan:
           </p>
           <div class="section-divider"></div>
         </div>
 
         <div class="fit-layout">
           <div class="fit-columns">
-            <!-- COCOK -->
             <div class="fit-box fit-box--yes">
-              <div class="fit-heading">
-                <span aria-hidden="true">✓</span> TEPAT UNTUK BISNIS ANDA JIKA
-              </div>
+              <div class="fit-heading">✓ COCOK JIKA USAHA ANDA</div>
               <ul class="fit-list">
                 <li>
                   <span class="fit-mark fit-mark--yes" aria-hidden="true">✓</span>
-                  <span>Penjualan sudah berjalan stabil, baik di marketplace (Shopee, Tokopedia, TikTok Shop) maupun di toko ritel fisik.</span>
+                  Penjualan sudah jalan rutin di marketplace atau di toko fisik
                 </li>
                 <li>
                   <span class="fit-mark fit-mark--yes" aria-hidden="true">✓</span>
-                  <span>Ingin memangkas potongan komisi berulang serta memegang 100% data kontak pembeli untuk hubungan jangka panjang.</span>
+                  Ingin hemat potongan komisi dan punya daftar nomor WA pembeli sendiri
                 </li>
                 <li>
                   <span class="fit-mark fit-mark--yes" aria-hidden="true">✓</span>
-                  <span>Memiliki produk yang sudah teruji kualitasnya, stok terjaga, dan siap melakukan digitalisasi katalog produk.</span>
+                  Produk, foto barang, dan stok sudah siap dijual
                 </li>
                 <li>
                   <span class="fit-mark fit-mark--yes" aria-hidden="true">✓</span>
-                  <span>Siap bertumbuh secara bertahap dan terukur sambil tetap menjaga saluran penjualan yang sudah berjalan saat ini.</span>
+                  Siap tumbuh bertahap sambil toko yang lama tetap berjalan
                 </li>
               </ul>
             </div>
 
-            <!-- BELUM COCOK -->
             <div class="fit-box fit-box--no">
-              <div class="fit-heading">
-                <span aria-hidden="true">✕</span> BELUM TEPAT JIKA SAAT INI
-              </div>
+              <div class="fit-heading">✕ BELUM COCOK JIKA</div>
               <ul class="fit-list">
                 <li>
                   <span class="fit-mark fit-mark--no" aria-hidden="true">✕</span>
-                  <span>Hanya mencari jasa pembuat tampilan website termurah tanpa kebutuhan integrasi pembayaran, data tracking, dan pemasaran.</span>
+                  Hanya mencari jasa bikin website paling murah asal jadi
                 </li>
                 <li>
                   <span class="fit-mark fit-mark--no" aria-hidden="true">✕</span>
-                  <span>Mengharapkan lonjakan penjualan instan dalam hitungan hari tanpa proses pembangunan kepercayaan brand dan optimasi data.</span>
+                  Mengharapkan penjualan langsung meledak dalam hitungan hari
                 </li>
                 <li>
                   <span class="fit-mark fit-mark--no" aria-hidden="true">✕</span>
-                  <span>Berharap kanal D2C berjalan otomatis tanpa kesediaan tim admin memproses pesanan dan pengiriman pelanggan.</span>
+                  Tidak ada yang mengurus pengiriman barang saat pesanan masuk
                 </li>
                 <li>
                   <span class="fit-mark fit-mark--no" aria-hidden="true">✕</span>
-                  <span>Belum memiliki produk nyata yang terbukti diminati pasar.</span>
+                  Belum punya produk yang terbukti laku di pasaran
                 </li>
               </ul>
             </div>
           </div>
 
-          <!-- Right Visual: 3-Diamond Architecture Card (Light Isometric Grid) -->
-          <aside class="synergy-card" aria-label="Filosofi Tiga Pilar Kanabaru">
-            <svg class="synergy-svg" viewBox="0 0 280 230" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram Sinergi Build Execute Enable">
-              <rect x="140" y="10" width="142" height="142" transform="rotate(45 140 10)" stroke="#C3D4E8" stroke-width="1.2" stroke-dasharray="3 3" />
-              <rect x="140" y="34" width="108" height="108" transform="rotate(45 140 34)" stroke="#9FB8D9" stroke-width="1.2" />
-              <rect x="140" y="58" width="74" height="74" transform="rotate(45 140 58)" stroke="#3E7DC2" stroke-opacity="0.4" stroke-width="1.2" fill="#FFFFFF" fill-opacity="0.7" />
-              <!-- 3 Signature Malang Spectrum Diamonds -->
-              <rect x="140" y="132" width="22" height="22" rx="3" transform="rotate(45 140 132)" fill="#34459A" />
-              <rect x="118" y="154" width="22" height="22" rx="3" transform="rotate(45 118 154)" fill="#3E7DC2" />
-              <rect x="162" y="154" width="22" height="22" rx="3" transform="rotate(45 162 154)" fill="#7CCBCB" />
+          <aside class="synergy-card" aria-hidden="true">
+            <svg class="synergy-svg" viewBox="0 0 280 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="140" y="10" width="136" height="136" transform="rotate(45 140 10)" stroke="#C3D4E8" stroke-width="1.2" stroke-dasharray="3 3" />
+              <rect x="140" y="34" width="102" height="102" transform="rotate(45 140 34)" stroke="#9FB8D9" stroke-width="1.2" />
+              <rect x="140" y="58" width="68" height="68" transform="rotate(45 140 58)" stroke="#3E7DC2" stroke-opacity="0.4" stroke-width="1.2" fill="#FFFFFF" fill-opacity="0.7" />
+              <rect x="140" y="128" width="20" height="20" rx="3" transform="rotate(45 140 128)" fill="#34459A" />
+              <rect x="120" y="148" width="20" height="20" rx="3" transform="rotate(45 120 148)" fill="#3E7DC2" />
+              <rect x="160" y="148" width="20" height="20" rx="3" transform="rotate(45 160 148)" fill="#7CCBCB" />
             </svg>
             <div class="synergy-caption">
-              <div class="synergy-pillars-label">BUILD • EXECUTE • ENABLE</div>
-              <p class="synergy-sub">Sinergi teknis, pemasaran berbasis data, dan operasional dari Malang untuk bisnis lokal Indonesia.</p>
+              <p class="synergy-sub">Dibangun dari Malang untuk kemandirian pedagang &amp; toko lokal Indonesia.</p>
             </div>
           </aside>
         </div>
@@ -2731,82 +1995,53 @@
   </main>
 
   <!-- ========================================================================
-       9 & 10. CLOSING AUDIT CTA & FOOTER (MIDNIGHT ACCENT #061528 + REVERSED LOGO)
+       8. KONSULTASI GRATIS & FOOTER (MIDNIGHT ACCENT #061528)
        ======================================================================== -->
-  <div class="closing-dark" id="audit">
+  <div class="closing-dark" id="konsultasi">
     <div class="closing-dots-bg" aria-hidden="true"></div>
 
-    <!-- Conversion Audit Section -->
-    <section class="audit-cta-section" aria-labelledby="auditHeading">
+    <section class="audit-cta-section" aria-labelledby="ctaHeading">
       <div class="container audit-grid">
         <div>
-          <div class="audit-eyebrow">
-            <span class="three-diamonds" aria-hidden="true">
-              <span class="diamond-dot" style="background:#4FA6CC;"></span>
-              <span class="diamond-dot" style="background:#7CCBCB;"></span>
-              <span class="diamond-dot" style="background:#FFFFFF;"></span>
-            </span>
-            LANGKAH BERIKUTNYA • TANPA KOMITMEN AWAL
-          </div>
-          <h2 class="audit-title" id="auditHeading">
-            Saatnya brand Anda meraih <span>kemandirian saluran penjualan.</span>
+          <div class="audit-eyebrow">LANGKAH AWAL • GRATIS</div>
+          <h2 class="audit-title" id="ctaHeading">
+            Ngobrol dulu 30 menit, <span>hitung potensi untung toko Anda.</span>
           </h2>
-          <p class="audit-copy">
-            Jadwalkan sesi <strong>Discovery &amp; Audit Bisnis Gratis (30 menit)</strong> bersama konsultan Kanabaru. Cukup bagikan link toko marketplace, akun Instagram, atau profil Google Maps toko fisik Anda.
-          </p>
           <ul class="audit-perks">
-            <li><span>✓</span> Simulasi perbandingan komisi marketplace vs biaya tetap website D2C</li>
-            <li><span>✓</span> Evaluasi potensi ekspansi pasar online nasional &amp; kesiapan katalog</li>
-            <li><span>✓</span> Rekomendasi paket <em>Done-For-You</em> atau <em>Done-With-You</em> paling efisien</li>
+            <li><span>✓</span> Dibantu hitung berapa potongan biaya yang bisa Anda hemat</li>
+            <li><span>✓</span> Dicek kesiapan produk toko Anda untuk jualan di web sendiri</li>
+            <li><span>✓</span> Diskusi santai tanpa paksaan harus langsung pakai jasa kami</li>
           </ul>
-          <a href="https://wa.me/6285335862929?text=Halo%20Tim%20Kanabaru%2C%20saya%20ingin%20berkonsultasi%20untuk%20Audit%20Bisnis%20%26%20Website%20D2C%20Gratis." target="_blank" rel="noopener noreferrer" class="btn btn--ghost-light">
-            Atau Chat Langsung via WhatsApp →
-          </a>
         </div>
 
-        <!-- High-Converting Audit Request Form -->
         <div class="audit-form-card">
-          <div class="audit-form-title">Klaim Sesi Audit Bisnis Gratis</div>
-          <p class="audit-form-sub">Tim kami akan menyiapkan draf hitungan efisiensi sebelum sesi diskusi.</p>
-
-          <form id="auditForm">
+          <div class="audit-form-title">Jadwalkan Konsultasi Gratis via WhatsApp</div>
+          <form id="consultForm">
             <div class="form-grid">
               <div class="form-field">
-                <label for="clientName">Nama Lengkap</label>
-                <input type="text" id="clientName" name="clientName" placeholder="Contoh: Budi Santoso" required />
+                <label for="clientName">Nama Anda</label>
+                <input type="text" id="clientName" name="clientName" placeholder="Contoh: Budi" required />
               </div>
               <div class="form-field">
-                <label for="brandName">Nama Brand / Toko</label>
-                <input type="text" id="brandName" name="brandName" placeholder="Contoh: Kopi Arjuna" required />
+                <label for="brandName">Nama Toko / Usaha</label>
+                <input type="text" id="brandName" name="brandName" placeholder="Contoh: Sambal Bu Rini" required />
               </div>
               <div class="form-field">
-                <label for="businessType">Kondisi Bisnis Saat Ini</label>
-                <div class="select-wrap">
-                  <select id="businessType" name="businessType">
-                    <option value="Seller Marketplace (Shopee/Tokopedia/TikTok)">Seller Marketplace Aktif</option>
-                    <option value="Bisnis Ritel / Toko Fisik (Ingin Go-Digital)">Bisnis Ritel / Toko Fisik</option>
-                    <option value="Marketplace + Toko Fisik">Marketplace + Toko Fisik</option>
-                    <option value="Sudah Punya Website (Butuh Optimasi Ads/CAPI)">Sudah Punya Web (Optimasi)</option>
-                  </select>
-                </div>
-              </div>
-              <div class="form-field">
-                <label for="whatsappNum">Nomor WhatsApp Aktif</label>
+                <label for="whatsappNum">Nomor WhatsApp</label>
                 <input type="tel" id="whatsappNum" name="whatsappNum" placeholder="0812xxxx" required />
               </div>
-              <div class="form-field form-field--full">
-                <label for="storeLink">Link Toko Marketplace / Instagram / Google Maps</label>
-                <input type="text" id="storeLink" name="storeLink" placeholder="https://shopee.co.id/namatoko atau @namabrand" />
+              <div class="form-field">
+                <label for="storeLink">Link Toko / IG / Maps (Opsional)</label>
+                <input type="text" id="storeLink" name="storeLink" placeholder="@namatoko" />
               </div>
             </div>
-            <button type="submit" class="form-submit-btn">Kirim &amp; Jadwalkan Audit Gratis →</button>
-            <p class="form-note">Data Anda 100% rahasia (dilindungi standar NDA Kanabaru).</p>
+            <button type="submit" class="form-submit-btn">Chat Tim Kanabaru di WhatsApp →</button>
+            <p class="form-note">Data toko Anda aman dan dijaga kerahasiaannya.</p>
           </form>
         </div>
       </div>
     </section>
 
-    <!-- Footer (Secondary Reversed Lockup per Slide 6 & Slide 9 Rule #04) -->
     <footer class="site-footer" id="kontak">
       <div class="container">
         <div class="footer-grid">
@@ -2830,51 +2065,46 @@
               </svg>
             </a>
             <p class="footer-tagline">
-              Mitra pertumbuhan e-commerce D2C yang membantu bisnis lokal dan ritel Indonesia membangun aset penjualan mandiri, efisien, dan berdaulat data.
+              Partner pembuatan dan pengelolaan website toko online sendiri untuk pedagang marketplace dan pemilik toko fisik.
             </p>
-            <div class="footer-origin">BUILD • EXECUTE • ENABLE | Malang, Jawa Timur</div>
+            <div class="footer-origin">Malang, Jawa Timur, Indonesia</div>
           </div>
 
           <div>
             <div class="footer-col-title">Kontak</div>
             <ul class="footer-list">
+              <li><a href="https://wa.me/6285335862929" target="_blank" rel="noopener noreferrer">+62 853-3586-2929 (WhatsApp)</a></li>
               <li><a href="mailto:kontak@kanabaru.com">kontak@kanabaru.com</a></li>
               <li><a href="mailto:halo@kanabaru.com">halo@kanabaru.com</a></li>
-              <li><a href="https://wa.me/6285335862929" target="_blank" rel="noopener noreferrer">+62 853-3586-2929 (WhatsApp)</a></li>
-              <li><span>Malang, Jawa Timur, Indonesia</span></li>
             </ul>
           </div>
 
           <div>
-            <div class="footer-col-title">Tautan</div>
+            <div class="footer-col-title">Menu</div>
             <ul class="footer-list">
               <li><a href="#beranda">Beranda</a></li>
               <li><a href="#layanan">Layanan</a></li>
-              <li><a href="#portofolio">Portofolio</a></li>
+              <li><a href="#hasil-kerja">Hasil Kerja</a></li>
               <li><a href="#cara-kerja">Cara Kerja</a></li>
-              <li><a href="#tentang">Tentang</a></li>
-              <li><a href="#audit">Audit Gratis</a></li>
+              <li><a href="#cocok">Kriteria</a></li>
+              <li><a href="#konsultasi">Konsultasi Gratis</a></li>
             </ul>
           </div>
         </div>
 
         <div class="footer-bottom">
-          <span>© 2026 Kanabaru • Commerce Growth Partner. Seluruh hak cipta dilindungi.</span>
+          <span>© 2026 Kanabaru. Seluruh hak cipta dilindungi.</span>
           <div class="footer-legal">
-            <a href="#audit">Kebijakan Privasi</a>
-            <a href="#audit">Syarat &amp; Ketentuan</a>
+            <a href="#konsultasi">Kebijakan Privasi</a>
+            <a href="#konsultasi">Syarat &amp; Ketentuan</a>
           </div>
         </div>
       </div>
     </footer>
   </div>
 
-  <!-- ========================================================================
-       MINIMAL VANILLA JS (MOBILE MENU, D2C SAVINGS SIMULATOR, AUDIT FORM WA)
-       ======================================================================== -->
   <script>
     (function () {
-      // 1. Mobile Navigation Drawer
       var menuBtn = document.getElementById('mobileMenuBtn');
       var drawer = document.getElementById('mobileDrawer');
       if (menuBtn && drawer) {
@@ -2890,57 +2120,20 @@
         });
       }
 
-      // 2. Interactive D2C Commission Savings Simulator (Avg 10% Marketplace Take Rate)
-      var slider = document.getElementById('omzetSlider');
-      var omzetDisplay = document.getElementById('omzetDisplay');
-      var savingDisplay = document.getElementById('savingDisplay');
-      var presetBtns = document.querySelectorAll('.sim-preset-btn');
-
-      function formatIDR(millions) {
-        var amount = millions * 1000000;
-        return 'Rp ' + amount.toLocaleString('id-ID');
-      }
-
-      function updateSimulator(valMillions) {
-        var omzetM = Number(valMillions);
-        var savingM = Math.round(omzetM * 0.10 * 10) / 10;
-        omzetDisplay.textContent = formatIDR(omzetM);
-        savingDisplay.textContent = formatIDR(savingM) + ' / bln';
-        presetBtns.forEach(function (btn) {
-          btn.classList.toggle('is-active', Number(btn.getAttribute('data-val')) === omzetM);
-        });
-      }
-
-      if (slider) {
-        slider.addEventListener('input', function (e) {
-          updateSimulator(e.target.value);
-        });
-        presetBtns.forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            var val = btn.getAttribute('data-val');
-            slider.value = val;
-            updateSimulator(val);
-          });
-        });
-      }
-
-      // 3. Consultative Business Audit Form -> Pre-filled WhatsApp Consultation
-      var auditForm = document.getElementById('auditForm');
-      if (auditForm) {
-        auditForm.addEventListener('submit', function (e) {
+      var consultForm = document.getElementById('consultForm');
+      if (consultForm) {
+        consultForm.addEventListener('submit', function (e) {
           e.preventDefault();
           var name = document.getElementById('clientName').value.trim();
           var brand = document.getElementById('brandName').value.trim();
-          var type = document.getElementById('businessType').value;
           var wa = document.getElementById('whatsappNum').value.trim();
           var link = document.getElementById('storeLink').value.trim() || '-';
 
           var message =
-            'Halo Tim Kanabaru, saya ingin klaim sesi *Audit Bisnis & Website D2C Gratis*.\n\n' +
+            'Halo Tim Kanabaru, saya ingin Konsultasi Gratis untuk toko online sendiri.\n\n' +
             '• Nama: ' + name + '\n' +
-            '• Brand/Toko: ' + brand + '\n' +
-            '• Kategori: ' + type + '\n' +
-            '• WhatsApp: ' + wa + '\n' +
+            '• Nama Toko: ' + brand + '\n' +
+            '• No WA: ' + wa + '\n' +
             '• Link Toko/IG/Maps: ' + link;
 
           var waUrl = 'https://wa.me/6285335862929?text=' + encodeURIComponent(message);
