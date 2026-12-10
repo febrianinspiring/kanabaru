@@ -473,31 +473,49 @@
       font-weight: 600;
     }
 
-    .segment-cards {
+    .own-web-benefits {
+      list-style: none;
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 14px;
+      gap: 12px 18px;
       margin-top: 18px;
     }
 
-    .segment-card {
+    .own-web-benefits li {
       background-color: var(--bg-surface);
       border: 1px solid var(--border-soft);
-      border-left: 4px solid var(--brand-navy);
       border-radius: 10px;
-      padding: 16px;
+      padding: 13px 15px 13px 36px;
+      position: relative;
+      font-size: 13.5px;
+      line-height: 1.48;
+      color: var(--text-slate);
       box-shadow: var(--shadow-xs);
     }
 
-    .segment-card--retail {
-      border-left-color: var(--brand-cyan);
+    .own-web-benefits li::before {
+      content: '✓';
+      position: absolute;
+      left: 13px;
+      top: 14px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background-color: #E8EEF9;
+      color: var(--brand-navy);
+      font-size: 10.5px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
     }
 
-    .segment-card h3 {
-      font-size: 15px;
-      font-weight: 600;
+    .own-web-benefits li strong {
+      display: block;
       color: var(--text-ink);
-      margin-bottom: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 2px;
     }
 
     .clean-bullets {
@@ -1349,7 +1367,7 @@
         margin-bottom: 20px;
       }
 
-      .segment-cards,
+      .own-web-benefits,
       .pitfalls-grid,
       .process-grid,
       .fit-columns,
@@ -1461,15 +1479,9 @@
             <span class="brand-highlight">Punya Toko Online</span> <span class="cyan-highlight">Sendiri.</span>
           </h1>
 
-          <p class="hero-lead">
+          <p class="hero-lead" style="margin-bottom: 24px;">
             Miliki dan kelola website toko online Anda yang sudah dilengkapi fitur checkout dan bayar otomatis semudah di marketplace.
           </p>
-
-          <ul class="hero-points">
-            <li><strong>Profit 100% milik Anda</strong>, bebas dari potongan admin marketplace</li>
-            <li><strong>Data pembeli tersimpan rapi</strong>, siap untuk follow up beli ulang via WhatsApp</li>
-            <li><strong>Dibantu datangkan pembeli</strong>, bukan cuma dibikinkan website lalu ditinggal</li>
-          </ul>
 
           <div class="hero-cta-row">
             <a href="#konsultasi" class="btn btn--primary">
@@ -1559,48 +1571,56 @@
         </div>
 
         <div>
-          <div class="eyebrow">KENAPA PERLU TOKO SENDIRI?</div>
+          <div class="eyebrow">KEUNTUNGAN PUNYA WEBSITE SENDIRI</div>
           <h2 class="section-title">
-            Potongan aplikasi makin tinggi. <span class="accent">Toko fisik terbatas lokasi.</span>
+            Miliki toko online sendiri, <span class="accent">untung utuh dan kendali penuh.</span>
           </h2>
           <p class="section-subtitle">
-            Buka website sendiri bukan berarti menutup marketplace atau toko fisik Anda, tapi menambah cabang online yang 100% Anda pegang sendiri:
+            Buka website sendiri bukan berarti menutup toko lama Anda, tapi menambah cabang penjualan yang keuntungannya Anda pegang sendiri:
           </p>
 
-          <div class="segment-cards">
-            <div class="segment-card">
-              <h3>Bagi Penjual Marketplace</h3>
-              <ul class="clean-bullets">
-                <li>Hemat potongan komisi jutaan rupiah tiap bulan</li>
-                <li>Aman jika akun marketplace mendadak dibatasi</li>
-                <li>Pegang sendiri daftar nomor WA pelanggan</li>
-              </ul>
-            </div>
-            <div class="segment-card segment-card--retail">
-              <h3>Bagi Pemilik Toko Fisik</h3>
-              <ul class="clean-bullets">
-                <li>Terima pesanan luar kota tanpa perang harga</li>
-                <li>Katalog rapi, pembeli tinggal pilih lewat HP</li>
-                <li>Bisa dikirim kurir atau ambil di toko</li>
-              </ul>
-            </div>
-          </div>
+          <ul class="own-web-benefits">
+            <li>
+              <strong>Tanpa Potongan Biaya Admin</strong>
+              Untung penjualan lebih utuh, bebas dari potongan komisi aplikasi lain.
+            </li>
+            <li>
+              <strong>Data Pembeli 100% Milik Anda</strong>
+              Nomor WA pembeli tersimpan rapi, siap digunakan untuk follow up beli ulang.
+            </li>
+            <li>
+              <strong>Bebas Atur Harga &amp; Promo</strong>
+              Tidak ada paksaan ikut perang harga atau aturan diskon aplikasi lain.
+            </li>
+            <li>
+              <strong>Tampil Lebih Terpercaya</strong>
+              Pakai alamat website nama brand Anda sendiri, lebih dipercaya calon pembeli.
+            </li>
+            <li>
+              <strong>Siap Kirim Se-Indonesia</strong>
+              Pembeli tinggal pilih produk lewat HP, bayar otomatis, dan ongkir terhitung langsung.
+            </li>
+            <li>
+              <strong>Aman dari Risiko Akun Dibatasi</strong>
+              Toko online sepenuhnya aset Anda sendiri, tidak bergantung aturan pihak lain.
+            </li>
+          </ul>
         </div>
       </div>
     </section>
 
     <!-- ======================================================================
-         3. KELEBIHAN BERSAMA KANABARU (6 POIN: BUKAN CUMA BIKIN WEB)
+         3. KELEBIHAN KANABARU DIBANDING AGENSI LAIN (PARTNER, BUKAN SEKADAR VENDOR)
          ====================================================================== -->
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow">KELEBIHAN BERSAMA KANABARU</div>
+          <div class="eyebrow">KENAPA HARUS KANABARU?</div>
           <h2 class="section-title">
-            Bukan sekadar bikin website, <span class="accent-cyan">tapi dibantu sampai laku.</span>
+            Bukan sekadar jasa bikin website, <span class="accent-cyan">tapi partner jualan Anda.</span>
           </h2>
           <p class="section-subtitle">
-            Kebanyakan jasa website hanya membuatkan toko lalu selesai. Di Kanabaru, Anda mendapatkan 6 keuntungan ini:
+            Agensi lain biasanya berhenti setelah website jadi. Kanabaru hadir mendampingi proses pemasaran hingga toko Anda rutin menerima pesanan:
           </p>
           <div class="section-divider"></div>
         </div>
@@ -1611,8 +1631,8 @@
               <span class="pitfall-diamond" aria-hidden="true"></span>
               <span class="pitfall-num">01</span>
             </div>
-            <h3>Tanpa Potongan Biaya Admin</h3>
-            <p>Untung penjualan lebih utuh, bebas dari potongan komisi marketplace.</p>
+            <h3>Dibantu Datangkan Pembeli</h3>
+            <p>Kami tidak meninggalkan Anda setelah web selesai. Tim kami ikut menjalankan promosi dan iklan agar website Anda benar-benar ramai pesanan.</p>
           </article>
 
           <article class="pitfall-item">
@@ -1620,8 +1640,8 @@
               <span class="pitfall-diamond" aria-hidden="true"></span>
               <span class="pitfall-num">02</span>
             </div>
-            <h3>Data Pembeli 100% Milik Anda</h3>
-            <p>Nomor WA pembeli tersimpan rapi, siap digunakan untuk follow up beli ulang.</p>
+            <h3>Promosi Lebih Terukur &amp; Hemat</h3>
+            <p>Kami pasang pencatatan akurat agar setiap rupiah iklan jelas hasilnya—tahu mana promosi yang mendatangkan pembeli dan mana yang perlu dihentikan.</p>
           </article>
 
           <article class="pitfall-item">
@@ -1629,8 +1649,8 @@
               <span class="pitfall-diamond" aria-hidden="true"></span>
               <span class="pitfall-num">03</span>
             </div>
-            <h3>Dibantu Datangkan Pembeli</h3>
-            <p>Kami bantu jalankan promosi dan iklan agar website Anda benar-benar menghasilkan pesanan.</p>
+            <h3>Pembeli Lama Diajak Beli Ulang</h3>
+            <p>Kontak pembeli otomatis tersimpan rapi ke WhatsApp agar Anda mudah menyapa pelanggan lama saat ada produk baru atau promo rutin.</p>
           </article>
 
           <article class="pitfall-item">
@@ -1638,8 +1658,8 @@
               <span class="pitfall-diamond" aria-hidden="true"></span>
               <span class="pitfall-num">04</span>
             </div>
-            <h3>Pendampingan Sampai Jalan Sendiri</h3>
-            <p>Tim Anda kami bimbing cara kelola pesanan dan promosi agar penjualan tetap rutin masuk.</p>
+            <h3>Pendampingan Sampai Tim Anda Bisa</h3>
+            <p>Kami latih admin dan tim toko Anda cara memproses order serta mengelola promosi agar penjualan langsung di website tetap berjalan terus-menerus.</p>
           </article>
 
           <article class="pitfall-item">
@@ -1647,8 +1667,8 @@
               <span class="pitfall-diamond" aria-hidden="true"></span>
               <span class="pitfall-num">05</span>
             </div>
-            <h3>Terima Beres dari Nol</h3>
-            <p>Tidak perlu pusing urusan teknis; Anda cukup fokus siapkan stok dan kirim pesanan.</p>
+            <h3>Hitung Untung Rugi Sejak Awal</h3>
+            <p>Kami duduk sebagai partner membedah modal dan target untung toko Anda sebelum mulai, bukan asal menawarkan paket pembuatan website.</p>
           </article>
 
           <article class="pitfall-item">
@@ -1656,8 +1676,8 @@
               <span class="pitfall-diamond" aria-hidden="true"></span>
               <span class="pitfall-num">06</span>
             </div>
-            <h3>Bebas Atur Harga &amp; Tampil Terpercaya</h3>
-            <p>Pakai alamat website nama brand sendiri, tanpa paksaan perang harga dari aplikasi lain.</p>
+            <h3>Terima Beres dari Nol</h3>
+            <p>Pembuatan web, pembayaran otomatis (QRIS, Transfer, COD), hitung ongkir, hingga rapikan foto katalog produk kami siapkan semuanya.</p>
           </article>
         </div>
       </div>
